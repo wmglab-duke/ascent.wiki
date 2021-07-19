@@ -17,7 +17,7 @@
     c.  If multiple samples from other animals are available, they could
         be used to generate a representative nerve model, knowing the
         range of morphological metrics across individuals using the
-        `scripts/mock_morphology_generator.py` script.
+        `scripts/mock_morphology_generator.py` script ([Link Text](WikiPage)).
     
     d.  Lastly, published data could be used.
 
