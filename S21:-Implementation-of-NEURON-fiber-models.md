@@ -1,15 +1,15 @@
-### Myelinated Fiber Models
+### 1.1.1 Myelinated fiber models
 
 The `CreateAxon_Myel.hoc` file is loaded in `Wrapper.hoc` if the user
 chooses either `“MRG_DISCRETE”` or `“MRG_INTERPOLATION”`. The length of
 each section in NEURON varies depending on both the diameter and the
 “FiberGeometry” mode chosen in ***Sim***.
 
-#### MRG Discrete Diameter (as previously published)
+### 1.1.2 MRG discrete diameter (as previously published)
 
 The “FiberGeometry” mode `“MRG_DISCRETE”` in ***Sim*** instructs the
 program to simulate a double cable structure for mammalian myelinated
-fibers (*19*, *42*). In the pipeline, we refer to this model as
+fibers (*33*, *34*). In the pipeline, we refer to this model as
 `“MRG_DISCRETE”` since the model’s geometric parameters were originally
 published for a *discrete* list of fiber diameters: 1, 2, 5.7, 7.3, 8.7,
 10, 11.5, 12.8, 14.0, 15.0, and 16.0 μm. Since the MRG fiber model has
@@ -20,7 +20,7 @@ the index of the discrete diameter in “diameters”. The parameters are
 used by the Fiberset class to create `fibersets/` (i.e., coordinates to
 probe `potentials/` from COMSOL) for MRG fibers.
 
-#### MRG Interpolated Diameters
+### 1.1.3 MRG interpolated diameters
 
 The “FiberGeometry” mode `“MRG_INTERPOLATION”` in ***Sim*** instructs the
 program to simulate a double cable structure for mammalian myelinated
@@ -35,7 +35,7 @@ The parameters in the `“MRG_INTERPOLATION”` JSON Object in
 `fibersets/` (i.e., coordinates at which to sample `potentials/` from
 COMSOL) for interpolated MRG fibers. Since the parameter values relate
 to fiber “diameter” as a continuous variable, the expressions for all
-the dimensions that change with fiber diameter are stored as a String
+the dimensions that change with fiber diameter, as shown in Figure A, are stored as a String
 that is computed using Python’s built-in `“eval()”` function.
 
 We compared fiber activation thresholds between the originally published
