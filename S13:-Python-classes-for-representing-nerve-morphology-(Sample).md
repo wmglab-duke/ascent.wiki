@@ -253,7 +253,7 @@ method which saves the Python object to file.
 ###  1.7 Deformable
 
 If “DeformationMode” in ***Sample*** (“deform”) is set to NONE, then the
-Deformable class takes no action. However, if “DeformationMode” in
+Deformable class takes no action ([S8 Text]()). However, if “DeformationMode” in
 ***Sample*** is set to PHYSICS, then Deformable’s `deform()` method
 simulates the change in nerve cross section that occurs when a nerve is
 placed in a cuff electrode. Specifically, the outer boundary of a
@@ -261,17 +261,21 @@ Slide’s Nerve mask is transformed into a user-defined final geometry
 based on the “ReshapeNerveMode” in ***Sample*** (i.e., CIRCLE) while
 maintaining the cross-sectional area. Meanwhile, the fascicles (i.e.,
 outers) are repositioned within the new nerve cross section in a
-physics-based way using Pymunk (*56*), a 2D physics library, in which
+physics-based way using Pymunk ([53](https://github.com/wmglab-duke/ascent/wiki/References)), a 2D physics library, in which
 each fascicle is treated as rigid body with no elasticity as it is
 slowly “pushed” into place by both surrounding fascicles and the nerve
-boundary (**Fig. S15**).
+boundary (Figure A).
+
+![Inline image](uploads/1c83c0b093212df340597c3339d9023b/Picture16.jpg)
+
+Figure A. Snapshots at 0%, 50%, and 100% (left-to-right) of the deformation process powered by the pygame package ([50](https://github.com/wmglab-duke/ascent/wiki/References)). The deformation process is shown for two minimum fascicle separation constraints: 10 µm (top row) and 20 µm (bottom row). The geometry at 0% deformation is shown after the fascicles have been spread out to the minimum separation constraint.
 
 The `deform()` method updates the nerve boundary to
 intermediately-deformed nerve traces between the nerve’s
 `“boundary_start”` (i.e., the Trace’s profile in segmented image) and
 `“boundary_end”` (i.e., the Trace’s profile after accommodation to the
 cuff’s inner diameter, which is determined by the “ReshapeNerveMode”
-(`“reshape_nerve”`) while the fascicle contents are allowed to
+(`“reshape_nerve”`, [S8 Text]()) while the fascicle contents are allowed to
 rearrange in a physics-space. By default, all fascicles have the same
 “mass”, but their moment of inertia is calculated for each fascicle
 based on its geometry (see Trace’s `pymunk_poly()` method). Each fascicle
@@ -289,14 +293,14 @@ Deformable’s convenience constructor, `from_slide()`, is automatically
 called in Sample’s `populate()` method, where a slide is deformed to user
 specification. The `from_slide()` method takes three input arguments: The
 Slide object from which to construct the current Deformable object, the
-“ReshapeNerveMode” (e.g., CIRCLE), and the minimum distance between
+“ReshapeNerveMode” (e.g., CIRCLE, [S8 Text]()), and the minimum distance between
 fascicles. If only inners are provided, virtual outers interact during
 nerve deformation to account for the thickness of the perineurium. Each
 inner’s perineurium thickness is defined by the
 “PerineuriumThicknessMode” in ***Sample***
-(`“ci_perineurium_thickness”`), which specifies the linear
+(`“ci_perineurium_thickness”`, [S8 Text]()), which specifies the linear
 relationship between inner diameter and perineurium thickness defined in
-`config/system/ci_peri_thickness.json` (**Table S4**). Deformable’s
+`config/system/ci_peri_thickness.json` ([S8 Text]()). Deformable’s
 `from_slide()` method uses Deformable’s `deform_steps()` method to
 calculate the intermediately-deformed nerve traces between the
 `boundary_start` and the `boundary_end`, which contain the same number of
@@ -311,7 +315,7 @@ intermediately-deformed nerve traces between the `boundary_start` and
 `boundary_end` by adding linearly-spaced portions of each point pair’s
 vector to `boundary_start`. Note also that by defining `“deform_ratio”`
 (value between 0 and 1) in ***Sample***, the user can optionally
-indicate a partial deformation of the Nerve.
+indicate a partial deformation of the Nerve ([S8 Text]()).
 
 Enforcing a minimum fascicle separation that is extremely large (e.g.,
 20 µm) can cause inaccurate deformation, as fascicles may be unable to
@@ -326,7 +330,7 @@ space. At regular intervals in physics simulation time, the nerve
 boundary is updated to the next Trace in the list of
 intermediately-deformed nerve traces created by `deform_steps()`. This
 number of Trace steps defaults to 36, but can be optionally set in
-***Sample*** with the `“morph_count”` parameter by the user. It is
+***Sample*** with the `“morph_count”` parameter by the user ([S8 Text]()). It is
 important to note that too few Trace steps can result in fascicles lying
 outside of the nerve during deformation, while too many Trace steps can
 be unnecessarily time-intensive. We’ve set the default to 36 because it
@@ -335,7 +339,7 @@ and types that we have tested.
 
 The user may also visualize nerve deformation by setting the
 `“deform_animate”` argument to true in `sample.populate()` (called in
-Runner’s `run()` method). Visualizing sample deformation can be helpful
+Runner’s `run()` method) ([S8 Text]()). Visualizing sample deformation can be helpful
 for debugging, but increases computational load and slows down the
 deformation process significantly. When performing deformation on many
 slides, we advise setting this flag to false.
