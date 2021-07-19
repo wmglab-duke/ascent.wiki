@@ -9,7 +9,7 @@ Fig. 2), termed “contact impedance” in COMSOL (if ***Model’s***
 `“use_ci”` parameter is true), which relates the normal component of
 the current density through the surface
 $`(\overrightarrow{n} \cdot \overrightarrow{J_{1}})`$ to the drop in electric
-potentials <img src="https://render.githubusercontent.com/render/math?math=(V_{1}-V_{2})> and the sheet resistance $`(\rho_{s})`$:
+potentials ![f3] and the sheet resistance ![f4]:
 
 ![f1]
 
@@ -36,3 +36,5 @@ modes:
 
 [f1]: https://chart.apis.google.com/chart?cht=tx&chl=\overrightarrow{n}\cdot\overrightarrow{J_{1}}=\frac{1}{\rho_{s}}(V_{1}-V_{2})
 [f2]: https://chart.apis.google.com/chart?cht=tx&chl=\rho_{s}=\frac{d_{s}}{\sigma_{s}}
+[f3]: https://chart.apis.google.com/chart?cht=tx&chl=(V_{1}-V_{2})
+[f4]: https://chart.apis.google.com/chart?cht=tx&chl=(\rho_{s})
