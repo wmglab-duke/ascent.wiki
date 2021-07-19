@@ -54,15 +54,6 @@ Comparison of our piecewise polynomial fits to published MRG fiber parameters co
 
 
 
-![Inline image](uploads/31a429e9458ddd4b07295fe678ea8d97/Picture17.jpg)
-
-**Fig. S16.**
-Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner diameter cuffs. Inner diameter (ID) displacement is defined from the center of the circle of the outer diameter (OD) to the center of the semi-circle for the inner diameter.
-
-![Inline image](uploads/747bd48c061bdcb72a15ec008a31009c/Picture18.jpg)
-
-**Fig. S17.**
-Micro-Leads cuff measurements taken for 100 µm inner diameter cuffs. Inner diameter (ID) displacement is defined from the center of the circle of the outer diameter (OD) to the center of the semi-circle for the inner diameter.
 
 ![Inline image](uploads/140d3e9696048ceabd3321cc26941efc/Picture19.jpg)
 
