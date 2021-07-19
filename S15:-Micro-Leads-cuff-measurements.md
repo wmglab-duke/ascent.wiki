@@ -9,16 +9,7 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
 <thead>
   <tr>
     <th colspan="8" class="tg-0lax">Cross-Sectional Measurements</th>
-    <th class="tg-0lax">Cross</th>
-    <th class="tg-0lax"></th>
-    <th class="tg-0lax"></th>
-    <th class="tg-0lax"></th>
-    <th class="tg-0lax"></th>
-    <th class="tg-0lax"></th>
-    <th class="tg-0lax">Long</th>
-    <th class="tg-0lax"></th>
-    <th class="tg-0lax"></th>
-    <th class="tg-0lax"></th>
+    <th colspan="3" class="tg-0lax">Longitudinal Measurements</th>
   </tr>
 </thead>
 <tbody>
