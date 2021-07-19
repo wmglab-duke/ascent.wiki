@@ -84,7 +84,7 @@ the stimulation frequency are calculated in Runner’s
 `compute_electrical_parameters()` method and saved to ***Model*** before
 the handoff() method is called. Our pipeline supports calculation of the
 frequency-dependent conductivity of the perineurium based on
-measurements from the frog sciatic nerve ([57](Ref Link)) using the
+measurements from the frog sciatic nerve ([57](https://github.com/wmglab-duke/ascent/wiki/References)) using the
 `rho_weerasuriya()` method in the Python Waveform class. See Fig. 12 for
 identification of tissue types in a compound nerve cross section (i.e.,
 epineurium, perineurium, endoneurium).
