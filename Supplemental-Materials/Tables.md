@@ -95,17 +95,6 @@ multifascicular dummy nerve, and human cervical vagus nerve.
 </table>
 
 
-**Table S4.**
-
-Previously published relationships between fascicle diameter and
-perineurium thickness.
-
-|             |                                                              |                |
-| ----------- | ------------------------------------------------------------ | -------------- |
-| **Species** | **peri\_thk:** ***f*(species, d<sub>fasc</sub>)** | **References** |
-| Rat         | peri\_thk = 0.01292\*d<sub>fasc</sub> + 1.367 \[um\]         | (*30*)         |
-| Pig         | peri\_thk = 0.02547\*d<sub>fasc</sub> + 3.440 \[um\]         | (*30*)         |
-| Human       | peri\_thk = 0.03702\*d<sub>fasc</sub> + 10.50 \[um\]         | (*30*)         |
 
 
 **Table S5.**
