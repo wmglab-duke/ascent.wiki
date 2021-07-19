@@ -5,14 +5,6 @@ Neuro cuffs (Somerville, MA) (Figure A, Table A).
 
 Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner diameter cuffs. Inner diameter (ID) displacement is defined from the center of the circle of the outer diameter (OD) to the center of the semi-circle for the inner diameter.
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg .tg-0lax{text-align:left;vertical-align:top}
-</style>
 <table class="tg">
 <thead>
   <tr>
@@ -44,17 +36,17 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
     <td class="tg-0lax"></td>
   </tr>
   <tr>
-    <td class="tg-0lax">200 </td>
+    <td class="tg-0lax">200</td>
+    <td class="tg-0lax">6 bipolar</td>
     <td class="tg-0lax">1080</td>
     <td class="tg-0lax">210</td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
+    <td class="tg-0lax">135</td>
+    <td class="tg-0lax">15</td>
+    <td class="tg-0lax">175</td>
+    <td class="tg-0lax">30</td>
+    <td class="tg-0lax">295</td>
+    <td class="tg-0lax">590</td>
+    <td class="tg-0lax">305</td>
   </tr>
   <tr>
     <td class="tg-0lax"></td>
