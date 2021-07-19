@@ -135,7 +135,7 @@ has a `morphology_data()` method which uses Trace’s `area()` and `ellipse()`
 methods to return the area and the best-fit ellipse centroid, axes, and
 rotation of each outer and inner as a JSON Object to ***Sample*** ([S8 Text]()).
 
-###  Slide
+###  1.4 Slide
 
 The Slide class represents the morphology of a single transverse cross
 section of a nerve sample (i.e., nerve and fascicle boundaries). An
@@ -152,12 +152,12 @@ defined:
   - A list of instance(s) of the Fascicle class.
 
   - “NerveMode” from ***Sample*** (“nerve”) (i.e., `PRESENT` as in the
-    case of nerves with epineurium (`n.tif`) or `NOT_PRESENT`).
+    case of nerves with epineurium (`n.tif`) or `NOT_PRESENT` otherwise, [S8 Text]()).
 
   - An instance of the Nerve class if nerve mode is `PRESENT`.
 
   - A Boolean for whether or not to reposition fascicles within the
-    nerve from “ReshapeNerveMode” in ***Sample***.
+    nerve from “ReshapeNerveMode” in ***Sample*** ([S8 Text]()).
 
   - A list of exceptions.
 
@@ -177,7 +177,7 @@ The Slide class validates, manipulates, and writes its contents.
 
   - In Slide’s `reshaped_nerve()` method, Slide returns the deformed
     boundary of Nerve based on the “ReshapeNerveMode” in ***Sample***
-    (`“reshape_nerve”`) (e.g., CIRCLE).
+    (`“reshape_nerve”`, ([S8 Text]())) (e.g., CIRCLE).
 
   - Using the methods of Nerve and Fascicle, which are both
     manifestations of Trace, Slide has its own methods `plot()`, `scale()`,
