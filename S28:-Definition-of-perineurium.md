@@ -13,8 +13,8 @@ potentials ![f3] and the sheet resistance ![f4]:
 
 ![f1]
 
-The sheet resistance $`(\rho_{s})`$ is defined as the sheet thickness
-$`(d_{s})`$ divided by the material bulk conductivity $`(\sigma_{s})`$:
+The sheet resistance ![f4] is defined as the sheet thickness
+![f6] divided by the material bulk conductivity ![f7]:
 
 ![f2]
 
@@ -39,3 +39,5 @@ modes:
 [f3]: https://chart.apis.google.com/chart?cht=tx&chl=(V_{1}-V_{2})
 [f4]: https://chart.apis.google.com/chart?cht=tx&chl=(\rho_{s})
 [f5]: https://chart.apis.google.com/chart?cht=tx&chl=(\overrightarrow{n}\cdot\overrightarrow{J_{1}})
+[f6]: https://chart.apis.google.com/chart?cht=tx&chl=(\d_{s})
+[f7]: https://chart.apis.google.com/chart?cht=tx&chl=(\sigma_{s})
