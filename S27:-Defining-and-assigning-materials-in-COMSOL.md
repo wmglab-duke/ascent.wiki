@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 Materials are defined in the COMSOL “Materials” node for each material
 “function” indicated in the “preset” cuff configuration file (i.e.,
 cuff “insulator”, contact “conductor”, contact “recess”, and cuff
@@ -8,9 +6,9 @@ epineurium). Material properties for each function are assigned in
 ***Model*’s** “conductivities” JSON Object by either referencing
 materials in the default materials library
 (`config/system/materials.json`) by name, or with explicit definitions
-of a materials name and conductivity as a JSON Object.
+of a materials name and conductivity as a JSON Object ([S8 Text](Link to S8)).
 
-### ModelWrapper.addMaterialDefinitions()
+### 1.1 ModelWrapper.addMaterialDefinitions()
 
 The user is unlikely to interface directly with the
 `addMaterialDefinitions()` method in Java as it operates behind the
@@ -24,7 +22,7 @@ a new material if it does not yet exist as `“mat<#>”` using Part’s
 `defineMaterial()` method, and adds the identifier (e.g., “mat1”) to the
 `IdentifierManager`.
 
-### Part.defineMaterial()
+### 1.2 Part.defineMaterial()
 
 The user is unlikely to interface directly with the `defineMaterial()`
 method in Java as it operates behind the scenes to add a new material to
@@ -47,7 +45,7 @@ anisotropic, the material value is assigned a string “anisotropic” which
 tells the program to look for independent `“sigma_x”`, `“sigma_y”`, and
 `“sigma_z”` values in the material JSON Object.
 
-### ModelWrapper.addCuffPartMaterialAssignment()
+### 1.3 ModelWrapper.addCuffPartMaterialAssignment()
 
 The user is unlikely to interface directly with the
 `addCuffPartMaterialAssignment()` method in Java as it operates behind the
@@ -58,7 +56,7 @@ function in the “preset” cuff configuration file, the method creates a
 COMSOL Material Link to assign a previously defined selection in a cuff
 part instance to a defined material.
 
-### ModelWrapper.addCuffPartMaterialAssignments()
+### 1.4 ModelWrapper.addCuffPartMaterialAssignments()
 
 The user is unlikely to interface directly with the
 `addCuffMaterialAssignments()` method in Java as it operates behind the
@@ -76,17 +74,17 @@ part instances in “preset” cuff files in a nested order (i.e., the
 outermost domains first, knowing that domains nested in space within
 them will overwrite earlier domain assignments).
 
-### Adding and Assigning Default Material Properties
+### 1.5 Adding and Assigning Default Material Properties
 
 Default material properties defined in `config/system/materials.json`
-are listed in **Table S3**. To accommodate automation of
+are listed in Table A. To accommodate automation of
 frequency-dependent material properties (for a single frequency, i.e.,
 sinusoid), parameters for material conductivity that are dependent on
 the stimulation frequency are calculated in Runner’s
 `compute_electrical_parameters()` method and saved to ***Model*** before
 the handoff() method is called. Our pipeline supports calculation of the
 frequency-dependent conductivity of the perineurium based on
-measurements from the frog sciatic nerve (*47*) using the
-`rho_weerasuriya()` method in the Python Waveform class. See Fig. 5 for
+measurements from the frog sciatic nerve ([57](Ref Link)) using the
+`rho_weerasuriya()` method in the Python Waveform class. See Fig. 12 for
 identification of tissue types in a compound nerve cross section (i.e.,
 epineurium, perineurium, endoneurium).
