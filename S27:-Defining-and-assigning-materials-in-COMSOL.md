@@ -88,3 +88,18 @@ measurements from the frog sciatic nerve ([57](https://github.com/wmglab-duke/as
 `rho_weerasuriya()` method in the Python Waveform class. See Fig. 12 for
 identification of tissue types in a compound nerve cross section (i.e.,
 epineurium, perineurium, endoneurium).
+
+Table A. Default material conductivities.
+
+|               |                              |                        |
+| ------------- | ---------------------------- | ---------------------- |
+| **Material**  | **Conductivity**             | **References**         |
+| silicone      | 10^-12 \[S/m\]               | (*33*)                 |
+| platinum      | 9.43 ⨉ 10^6 \[S/m\]          | (*34*)                 |
+| endoneurium   | {1/6, 1/6, 1/1.75} \[S/m\]   | (*35*, *36*)       |
+| epineurium    | 1/6.3 \[S/m\]                | (*10*, *37*, *60*) |
+| muscle        | {0.086, 0.086, 0.35} \[S/m\] | (*38*)             |
+| fat           | 1/30 \[S/m\]                 | (*39*)             |
+| encapsulation | 1/6.3 \[S/m\]                | (*37*)                 |
+| saline        | 1.76 \[S/m\]                 | (*40*)                 |
+| perineurium   | 1/1149 \[S/m\]               | (*36*, *47*)           |
