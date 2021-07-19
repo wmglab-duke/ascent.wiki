@@ -51,10 +51,7 @@ Parameterized definitions of conventional waveforms included in the ASCENT pipel
 **Fig. S10.**
 Comparison of our piecewise polynomial fits to published MRG fiber parameters compared to the Bucksot et al. 2019’s interpolation(11). Single quadratic fits were used for all parameters except for internode length, which has a linear fit below 5.643 µm (using MRG data at 2 and 5.7 µm) and a single quadratic fit at diameters greater than or equal to 5.643 µm (using MRG data >= 5.7 µm); 5.643 µm is the fiber diameter at which the linear and quadratic fits intersected. The fiber diameter is the diameter of the myelin. “Paranode 1” is the MYSA section, “paranode 2” is the FLUT section, and “internode” is the STIN section. The axon diameter is the same for the node of Ranvier and MYSA (“node diameter”), as well as for the FLUT and STIN (“axon diameter”). The node and MYSA lengths are fixed at 1 and 3 μm, respectively, for all fiber diameters.
 
-![Inline image](uploads/0f81dcebee604a443aeaac6c13b2325c/Picture13.jpg)
 
-**Fig. S12.**
-Comparison of thresholds between the originally published models and the interpolation of the MRG fiber diameters (evaluated at the original diameters). Thresholds are expected to vary between the originally published models and the interpolated fiber geometries given their slightly different ultrastructure parameters (Fig. S10). Used original MRG thresholds as reference.
 
 ![Inline image](uploads/99665495c70d91756ac80b8d9ee13a35/Picture14.jpg)
 
