@@ -3,7 +3,7 @@ cervical vagus nerve and is provided as an illustrative example.
 
 The outer boundaries of the model (assigned to electrical ground) were
 initially set to dimensions that are known to be excessively large in
-both length (100 mm) and radius (20 mm) (**Fig. S13**). For testing of
+both length (100 mm) and radius (20 mm) (Figure A). For testing of
 convergence of the model length and diameter, we carefully controlled
 the mesh parameters such that any changes in the threshold to excite
 model nerve fibers positioned in the finite element model are attributed
@@ -39,10 +39,10 @@ model were chosen for further studies.
 
 Lastly, the length was again converged with 10 µm diameter myelinated
 model axons using the previously found model radius and mesh density to
-ensure that the model length incorporated a sufficient number of nodes
+ensure that the model length incorporated enough nodes
 of Ranvier for convergence of threshold for all native fiber diameters.
 A conservative estimate for the largest myelinated fiber diameter found
-in the cervical level of a rat vagus nerve is 10 µm (*48*). The largest
+in the cervical level of a rat vagus nerve is 10 µm ([60]()). The largest
 diameter nerve fiber native to this region is of interest in our
 convergence studies because it will have the fewest number of nodes per
 unit length (based on INL=100\*D). We found that the FEM length needed
