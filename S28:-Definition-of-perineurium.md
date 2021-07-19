@@ -15,9 +15,9 @@ potentials <img src="https://render.githubusercontent.com/render/math?math=(V_{1
 
 The sheet resistance $`(\rho_{s})`$ is defined as the sheet thickness
 $`(d_{s})`$ divided by the material bulk conductivity $`(\sigma_{s})`$:
-```math
-\rho_{s} = \frac{d_{s}}{\sigma_{s}}
-```
+
+![f2]
+
 The “rho\_perineurium” parameter in ***Model*** can take either of two
 modes:
 
@@ -35,3 +35,4 @@ modes:
 
 
 [f1]: https://chart.apis.google.com/chart?cht=tx&chl=\overrightarrow{n}\cdot\overrightarrow{J_{1}}=\frac{1}{\rho_{s}}(V_{1}-V_{2})
+[f2]: https://chart.apis.google.com/chart?cht=tx&chl=\rho_{s} = \frac{d_{s}}{\sigma_{s}}
