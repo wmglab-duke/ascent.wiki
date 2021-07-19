@@ -91,15 +91,14 @@ epineurium, perineurium, endoneurium).
 
 Table A. Default material conductivities.
 
-|               |                              |                        |
 | ------------- | ---------------------------- | ---------------------- |
 | **Material**  | **Conductivity**             | **References**         |
-| silicone      | 10^-12 \[S/m\]               | (*33*)                 |
-| platinum      | 9.43 ⨉ 10^6 \[S/m\]          | (*34*)                 |
-| endoneurium   | {1/6, 1/6, 1/1.75} \[S/m\]   | (*35*, *36*)       |
-| epineurium    | 1/6.3 \[S/m\]                | (*10*, *37*, *60*) |
-| muscle        | {0.086, 0.086, 0.35} \[S/m\] | (*38*)             |
-| fat           | 1/30 \[S/m\]                 | (*39*)             |
-| encapsulation | 1/6.3 \[S/m\]                | (*37*)                 |
-| saline        | 1.76 \[S/m\]                 | (*40*)                 |
-| perineurium   | 1/1149 \[S/m\]               | (*36*, *47*)           |
+| silicone      | 10^-12 \[S/m\]               | ([24](https://github.com/wmglab-duke/ascent/wiki/References))                 |
+| platinum      | 9.43 ⨉ 10^6 \[S/m\]          | ([25](https://github.com/wmglab-duke/ascent/wiki/References))                 |
+| endoneurium   | {1/6, 1/6, 1/1.75} \[S/m\]   | ([26,27](https://github.com/wmglab-duke/ascent/wiki/References))       |
+| epineurium    | 1/6.3 \[S/m\]                | ([10,28,59](https://github.com/wmglab-duke/ascent/wiki/References))) |
+| muscle        | {0.086, 0.086, 0.35} \[S/m\] | ([29](https://github.com/wmglab-duke/ascent/wiki/References))             |
+| fat           | 1/30 \[S/m\]                 | ([30](https://github.com/wmglab-duke/ascent/wiki/References))             |
+| encapsulation | 1/6.3 \[S/m\]                | ([28](https://github.com/wmglab-duke/ascent/wiki/References))                 |
+| saline        | 1.76 \[S/m\]                 | ([31](https://github.com/wmglab-duke/ascent/wiki/References))                 |
+| perineurium   | 1/1149 \[S/m\]               | ([27,57](https://github.com/wmglab-duke/ascent/wiki/References))           |
