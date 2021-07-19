@@ -18,6 +18,18 @@ The sheet resistance ![f4] is defined as the sheet thickness
 
 ![f2]
 
+Our previously published work quantified the relationship between fascicle diameter and perineurium thickness ([21](https://github.com/wmglab-duke/ascent/wiki/References))(Table A).
+
+Table A. Previously published relationships between fascicle diameter and
+perineurium thickness.
+
+| **Species** | **peri\_thk:** ***f*(species, d<sub>fasc</sub>)** | **References** |
+| ----------- | ------------------------------------------------------------ | -------------- |
+| Rat         | peri\_thk = 0.01292\*d<sub>fasc</sub> + 1.367 \[um\]         | (*30*)         |
+| Pig         | peri\_thk = 0.02547\*d<sub>fasc</sub> + 3.440 \[um\]         | (*30*)         |
+| Human       | peri\_thk = 0.03702\*d<sub>fasc</sub> + 10.50 \[um\]         | (*30*)         |
+
+
 The “rho\_perineurium” parameter in ***Model*** can take either of two
 modes:
 
