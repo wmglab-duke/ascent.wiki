@@ -96,7 +96,7 @@ Table A. Default material conductivities.
 | silicone      | 10^-12 \[S/m\]               | ([24](https://github.com/wmglab-duke/ascent/wiki/References))                 |
 | platinum      | 9.43 ⨉ 10^6 \[S/m\]          | ([25](https://github.com/wmglab-duke/ascent/wiki/References))                 |
 | endoneurium   | {1/6, 1/6, 1/1.75} \[S/m\]   | ([26,27](https://github.com/wmglab-duke/ascent/wiki/References))       |
-| epineurium    | 1/6.3 \[S/m\]                | ([10,28,59](https://github.com/wmglab-duke/ascent/wiki/References))) |
+| epineurium    | 1/6.3 \[S/m\]                | ([10,28,59](https://github.com/wmglab-duke/ascent/wiki/References)) |
 | muscle        | {0.086, 0.086, 0.35} \[S/m\] | ([29](https://github.com/wmglab-duke/ascent/wiki/References))             |
 | fat           | 1/30 \[S/m\]                 | ([30](https://github.com/wmglab-duke/ascent/wiki/References))             |
 | encapsulation | 1/6.3 \[S/m\]                | ([28](https://github.com/wmglab-duke/ascent/wiki/References))                 |
