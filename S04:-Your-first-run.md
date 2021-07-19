@@ -11,9 +11,9 @@ use indices that are consistent with the indices of ***Sample***,
     must match “sample” parameter in ***Sample***) with binary masks of
     neural tissue boundaries using either:
     
-    a.  Segmented histology, or
+    a.  Segmented histology ([S11 Text](Link to S11 Please)), or
     
-    b.  Running the `mock_morphology_generator.py` script
+    b.  Running the `mock_morphology_generator.py` script ([S12 Text](Link to S12 Please)).
         
        i.  Copy `mock_sample.json` from `config/templates/` to
             `config/user/mock_samples/` as `<mock_sample_index>.json`
@@ -34,7 +34,7 @@ use indices that are consistent with the indices of ***Sample***,
     particular, change “sample” to match `<NAME>`, the
     `“scale_bar_length”` parameter for `s.tif` (i.e., length in microns
     of your scale bar, which is oriented horizontally), and
-    `“mask\_input”` in ***Sample*** accordingly. You have now created
+    `“mask\_input”` in ***Sample*** accordingly ([S8 Text](Link to S8 Please)). You have now created
     the directory for your first sample: `sample #<sample_index>`.
 
 3.  ***For each Model:*** User copies `model.json` from `config/templates/`
@@ -46,16 +46,16 @@ use indices that are consistent with the indices of ***Sample***,
         saves it as `config/system/cuffs/<preset_str>.json`.
     
     b.  The `<preset_str>.json` file name must be assigned to the
-        “preset” parameter in ***Model.***
+        “preset” parameter in ***Model*** ([S8 Text](Link to S8 Please)).
 
 4.  ***For each Sim:*** User copies `sim.json` from `config/templates/` to
     `config/user/sims/` as `<sim_index>.json` and edits its contents to
-    inform the NEURON simulations.
+    inform the NEURON simulations ([S8 Text](Link to S8 Please)).
 
 5.  ***Run:*** User copies `run.json` from `config/templates/` to
     `config/user/runs/` as `<run_index>.json` and edits the indices for
     the created ***Sample***, ***Model(s)***, and ***Sim(s)***
-    configurations.
+    configurations ([S8](Link to S8 Please)).
 
 6.  The pipeline is run from the project path (i.e., the path to the
     root of the ASCENT pipeline, which is defined in
@@ -64,11 +64,11 @@ use indices that are consistent with the indices of ***Sample***,
     ***Run*** indices (if multiple ***Sample*** indices, one ***Run***
     for each). The pipeline outputs ready-to-submit NEURON simulations
     and associated ***Run file(s)*** to the `“ASCENT_NSIM_EXPORT_PATH”`
-    directory as defined in `config/system/env.json`. NEURON simulations
+    directory as defined in `config/system/env.json` ([S8 Text](Link to S8 Please)). NEURON simulations
     are run locally or submitted to a computer cluster with the command
     `“python submit.py <run indices>”` from the export directory.
 
-### Task Given to Beta Testers
+### 1.1 Task given to beta testers
 
 We sent the pipeline code, manuscript, and the following task to beta
 testers (both within our lab at Duke and externally). Following this
