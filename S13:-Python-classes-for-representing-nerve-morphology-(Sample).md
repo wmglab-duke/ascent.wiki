@@ -187,14 +187,14 @@ The Slide class validates, manipulates, and writes its contents.
     to which the Trace contours are saved to file in `samples/<sample
     index>/slides/`.
 
-*Note that the sample data hierarchy is capable of containing more than
+*Note that the sample data hierarchy can contain more than
 a single Slide instance (the default being 0 as the cassette index and 0
-as the section index, hence the 0/0 seen in* **Fig. S14** *even though
+as the section index, hence the 0/0 seen in [S3 Text](https://github.com/wmglab-duke/ascent/wiki/S03:-ASCENT-data-hierarchy) Figure A) even though
 the pipeline data processing assumes that only a single Slide exists.
 This will allow the current data hierarchy to be backwards compatible if
 multi-Slide samples are processed in the future.*
 
-###  Map
+###  1.5 Map
 
 Map is a Python class used to keep track of the relationship of the
 longitudinal position of all Slide instances for a Sample class. At
@@ -206,10 +206,10 @@ serial histological sections). If only one slide is provided, Map is
 generated automatically, and the user should have little need to
 interact with this class.
 
-###  Sample
+###  1.6 Sample
 
 The Sample class is initialized within Runner’s `run()` method by loading
-***Sample*** and ***Run*** configurations. First, Sample’s
+***Sample*** and ***Run*** configurations ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S07:-JSON-configuration-files), [S8 Text]()). First, Sample’s
 `build_file_structure()` method creates directories in `samples/` and
 populates them with the user’s file inputs from `input/<NAME>/;` the
 images are copied over for subsequent processing, as well as for
@@ -222,19 +222,19 @@ Fascicle(s) into an instance of Slide.
 Sample’s `scale()` method is used to convert Trace points from pixel
 coordinates to coordinates with units of distance based on the length of
 the horizontal scale bar as defined in ***Sample*** (micrometers) and
-the width of the scale bar (pixels) in the input binary image (`s.tif`).
+the width of the scale bar (pixels) in the input binary image (`s.tif`) ([S8 Text]()).
 The scale bar needs to be a perfectly horizontal line. Sample’s scale()
 method is also used within `populate()` to correct for shrinkage that may
 have occurred during the histological tissue processing. The percentage
 increase for shrinkage correction in the slide's 2D geometry is stored
-as a parameter “shrinkage” in Sample. Additionally, Slide has a
+as a parameter “shrinkage” in ***Sample*** ([S8 Text]()). Additionally, Slide has a
 `move_center()` method which is used to center Slide about a point within
 `populate()`. Note that Sample is centered with the centroid of the
 best-fit ellipse of the outermost Trace (Nerve if “NerveMode” in
 ***Sample*** (“nerve”) is `“PRESENT”`, outer Trace if “NerveMode” is
-`“NOT_PRESENT”`) at the origin (0,0,0). Change in rotational or
+`“NOT_PRESENT”`, [S8 Text]()) at the origin (0,0,0). Change in rotational or
 translational placement of the cuff around the nerve is accomplished by
-moving the cuff and keeping the nerve position fixed.
+moving the cuff and keeping the nerve position fixed ([S19 Text]()).
 
 Sample’s `populate()` method also manages operations for saving tissue
 boundaries of the Sample (Nerve and Fascicles) to CAD files
@@ -250,7 +250,7 @@ inners and outers, and Nerve) and saves the data under “Morphology” in
 Lastly, since Sample inherits `Saveable`, Sample has access to the `save()`
 method which saves the Python object to file.
 
-###  Deformable
+###  1.7 Deformable
 
 If “DeformationMode” in ***Sample*** (“deform”) is set to NONE, then the
 Deformable class takes no action. However, if “DeformationMode” in
