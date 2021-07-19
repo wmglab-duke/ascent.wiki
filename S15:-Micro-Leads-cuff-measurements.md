@@ -7,8 +7,8 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
 
 Table A. Cuff measurements (units: micrometer) for 200, 300, and 400 µm inner diameter Micro-Leads cuffs.
 
-<td colspan=8>Cross Sectional Measurements <td colspan=3>Longitudinal Measurements |     | |     |             |             |         |                     |                |               |                 |
-| ---------------------------- | ------------------------- | ---- | --- | -------------- | ----------- | ------- | ------------------- | -------------- | ------------- | --------------- |
+|<td colspan=7>Cross Sectional Measurements <td colspan=3>Longitudinal Measurements 
+| -
 | Cuff                         | \# cuffs measured         | OD   | ID  | ID displacement (x) | Peak (x) | Tangent (x) | Gap (y) | End insulation | Contact width | Contact spacing |
 | 200 µm                       | 6 bipolar                 | 1080 | 210 | 135                 | 15       | 175         | 30      | 295            | 590           | 305             |
 | 300 µm                       | 12 bipolar, 2 tripolar    | 1190 | 265 | 130                 | 30       | 255         | 40      | 415            | 680           | 390             |
@@ -24,8 +24,8 @@ Figure B. Micro-Leads cuff measurements taken for 100 µm inner diameter cuffs. 
 
 Table B. Cuff measurements (units: micrometer) for 100 µm inner diameter Micro-Leads cuffs.
 
-| <td colspan=8>Cross Sectional Measurements | <td colspan=3>Longitudinal Measurements |      |     |                |             |         |                     |                |               |                 |
-| ---------------------------- | ------------------------- | ---- | --- | -------------- | ----------- | ------- | ------------------- | -------------- | ------------- | --------------- |
+|<td colspan=7>Cross Sectional Measurements <td colspan=3>Longitudinal Measurements 
+| -
 | Cuff                         | \# cuffs measured         | OD   | ID  | Trapezoid base | Tangent (x) | Gap (y) | ID displacement (x) | End insulation | Contact width | Contact spacing |
 | 200 µm                       | 6                         | 1060 | 125 | 200            | 85          | 30      | 210                 | 160            | 320           | 150             |!!
 
