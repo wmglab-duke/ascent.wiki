@@ -109,24 +109,3 @@ Material conductivities used in Arle et al. 2016 (*16*) and ASCENT.
 | Endoneurium   | {0.08, 0.08, 0.05} \[S/m\]      | {0.167, 0.167, 0.571} \[S/m\]        |
 | Medium        | Fat: 0.04 \[S/m\]               | Muscle: {0.086, 0.086, 0.35} \[S/m\] |
 
-**Table S6.**
-
-Cuff measurements (units: micrometer) for 200, 300, and 400 µm inner
-diameter Micro-Leads cuffs.
-
-| Cross-Sectional Measurements | Longitudinal Measurements |      |     |                     |          |             |         |                |               |                 |
-| ---------------------------- | ------------------------- | ---- | --- | ------------------- | -------- | ----------- | ------- | -------------- | ------------- | --------------- |
-| Cuff                         | \# cuffs measured         | OD   | ID  | ID displacement (x) | Peak (x) | Tangent (x) | Gap (y) | End insulation | Contact width | Contact spacing |
-| 200 µm                       | 6 bipolar                 | 1080 | 210 | 135                 | 15       | 175         | 30      | 295            | 590           | 305             |
-| 300 µm                       | 12 bipolar, 2 tripolar    | 1190 | 265 | 130                 | 30       | 255         | 40      | 415            | 680           | 390             |
-| 400 µm                       | 4 bipolar                 | 1605 | 465 | 325                 | 0        | 200         | 35      | 535            | 745           | 475             |
-
-**Table S7.**
-
-Cuff measurements (units: micrometer) for 100 µm inner diameter
-Micro-Leads cuffs.
-
-| Cross Sectional Measurements | Longitudinal Measurements |      |     |                |             |         |                     |                |               |                 |
-| ---------------------------- | ------------------------- | ---- | --- | -------------- | ----------- | ------- | ------------------- | -------------- | ------------- | --------------- |
-| Cuff                         | \# cuffs measured         | OD   | ID  | Trapezoid base | Tangent (x) | Gap (y) | ID displacement (x) | End insulation | Contact width | Contact spacing |
-| 200 µm                       | 6                         | 1060 | 125 | 200            | 85          | 30      | 210                 | 160            | 320           | 150             |!!
