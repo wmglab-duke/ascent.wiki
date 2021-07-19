@@ -1,19 +1,17 @@
-[[_TOC_]]
-
 The nerve cross section includes the outer nerve trace (if present; not
 required for monofascicular nerves) and, for each fascicle, either a
 single “inner” perineurium trace or both “inner” and “outer” perineurium
 traces. We provide automated control to correct for tissue shrinkage
-during histological processes (*59*). Morphology metrics (e.g., nerve
+during histological processes ([59](https://github.com/wmglab-duke/ascent/wiki/References)) ([S8 Text]()). Morphology metrics (e.g., nerve
 and fascicle(s) cross-sectional areas and centroids, major and minor
 axis lengths, and rotations of the best-fit ellipses) are automatically
-reported in ***Sample.***
+reported in ***Sample*** ([S8 Text]()).
 
-###  Trace
+###  1.1 Trace
 
 Trace is the core Python class for handling a list of points that define
 a closed loop for a tissue boundary in a nerve cross section (see
-“Tissue Boundaries” in Fig. 5). Trace has built-in functionality for
+“Tissue Boundaries” in Fig 2). Trace has built-in functionality for
 transforming, reporting, displaying, saving, and performing calculations
 on its data contents and properties. Python classes Nerve, Fascicle, and
 Slide are all special instances or hierarchical collections of Trace.
@@ -80,14 +78,14 @@ Lastly, Trace has a few utility methods:
     (<https://www.comsol.com/fileformats>—ASCII with .txt extension
     containing column vectors for x- and y-coordinates—is supported).
 
-###  Nerve
+###  1.2 Nerve
 
 Nerve is the name of a special instance of Trace reserved for
 representing the outer nerve (epineurium) boundary. It functions as an
 alias for Trace. An instance of the Nerve class is created if the
-“NerveMode” in ***Sample*** (“nerve”) is “PRESENT”.
+“NerveMode” in ***Sample*** (“nerve”) is “PRESENT” ([S8 Text]())"
 
-###  Fascicle
+###  1.3 Fascicle
 
 Fascicle is a class that bundles together instance(s) of Trace to
 represent a single fascicle in a slide. Fascicle can be defined with
@@ -96,7 +94,7 @@ and one or more instances of Trace representing inner perineurium
 traces, or (2) an inner perineurium trace that is subsequently scaled to
 make a virtual outer using Trace’s methods `deepcopy()` and `offset()` and
 the perineurium thickness defined by the `“PerineuriumThicknessMode”` in
-***Sample*** (`“ci_perineurium_thickness”`). Upon instantiation,
+***Sample*** (`“ci_perineurium_thickness”`) ((S8 Text)[]). Upon instantiation,
 Fascicle automatically validates that each inner instance of Trace is
 fully within its outer instance of Trace and that no inner instance of
 Trace intersects another inner instance of Trace.
@@ -115,16 +113,16 @@ one level for outers.
 
   - If separate binary images were provided containing contours for
     inners (`i.tif`) and outers (`o.tif`), then the “MaskInputMode” in
-    ***Sample*** (`“mask_input”`) is `INNER_AND_OUTER_SEPARATE`; in this
+    ***Sample*** (`“mask_input”`, [S8 Text]()) is `INNER_AND_OUTER_SEPARATE`; in this
     case, the Fascicle class uses its `separate_to_list()` method.
 
   - If a single binary image was provided containing combined contours
     of inners and outers (`c.tif`), then the “MaskInputMode” in
-    ***Sample*** (`“mask_input”`) is `INNER_AND_OUTER_COMPILED`; in this
+    ***Sample*** (`“mask_input”`, [S8 Text]()) is `INNER_AND_OUTER_COMPILED`; in this
     case, the Fascicle class uses its `compiled_to_list()` method.
 
   - If only a binary image was provided for contours of inners (`i.tif`),
-    the “MaskInputMode” (`“mask_input”` in ***Sample)*** is INNERS; in
+    the “MaskInputMode” (`“mask_input”`, [S8 Text]()) in ***Sample*** is INNERS; in
     this case, Fascicle class uses its `inner_to_list()` method.
 
 Additionally, Fascicle has a `write()` method which saves a Fascicle’s
@@ -135,7 +133,7 @@ for COMSOL to define material boundaries in a nerve cross section
 containing column vectors for x- and y-coordinates). Lastly, Fascicle
 has a `morphology_data()` method which uses Trace’s `area()` and `ellipse()`
 methods to return the area and the best-fit ellipse centroid, axes, and
-rotation of each outer and inner as a JSON Object to ***Sample***.
+rotation of each outer and inner as a JSON Object to ***Sample*** ([S8 Text]()).
 
 ###  Slide
 
