@@ -91,9 +91,8 @@ epineurium, perineurium, endoneurium).
 
 Table A. Default material conductivities.
 
-|               |                              |                        |
-| ------------- | ---------------------------- | ---------------------- |
 | **Material**  | **Conductivity**             | **References**         |
+| ------------- | ---------------------------- | ---------------------- |
 | silicone      | 10^-12 \[S/m\]               | ([24](https://github.com/wmglab-duke/ascent/wiki/References))                 |
 | platinum      | 9.43 ⨉ 10^6 \[S/m\]          | ([25](https://github.com/wmglab-duke/ascent/wiki/References))                 |
 | endoneurium   | {1/6, 1/6, 1/1.75} \[S/m\]   | ([26,27](https://github.com/wmglab-duke/ascent/wiki/References))       |
