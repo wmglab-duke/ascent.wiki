@@ -34,7 +34,7 @@ modes:
     any corrections for temperature or frequency.
 
 
-[f1]: https://chart.apis.google.com/chart?cht=tx&chl=\overrightarrow{n}\cdot\overrightarrow{J_{1}}=\frac{1}{\rho_{s}}(V_{1}-V_{2})
+[f1]: https://chart.apis.google.com/chart?cht=tx&chl=\vv{n}\cdot\overrightarrow{J_{1}}=\frac{1}{\rho_{s}}(V_{1}-V_{2})
 [f2]: https://chart.apis.google.com/chart?cht=tx&chl=\rho_{s}=\frac{d_{s}}{\sigma_{s}}
 [f3]: https://chart.apis.google.com/chart?cht=tx&chl=(V_{1}-V_{2})
 [f4]: https://chart.apis.google.com/chart?cht=tx&chl=(\rho_{s})
