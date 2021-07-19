@@ -4,15 +4,15 @@ Format (i.e., `.tif`, or `.tiff`). All masks must be defined within the same
 field of view, be the same size, and be the same resolution. To convert
 between pixels of the input masks to dimensioned length (micrometers), a
 mask for the scale bar (`s.tif`) of known length (oriented horizontally)
-must be provided (see “Scale Bar” in Fig. 5) and the length of the scale
-bar must be indicated in ***Sample.***
+must be provided (see “Scale Bar” in Fig 2) and the length of the scale
+bar must be indicated in ***Sample*** ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S07:-JSON-configuration-files), [S8 Text]()).
 
 The user is required to set the “MaskInputMode” in ***Sample***
 (`“mask_input”`) to communicate the contents of the segmented histology
-files. Ideally, segmented images of boundaries for both the “outers”
+files ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S07:-JSON-configuration-files), [S8 Text]()). Ideally, segmented images of boundaries for both the “outers”
 (`o.tif`) and “inners” (`i.tif`) of the perineurium will be provided, either
 as two separate files (`o.tif` and `i.tif`) or combined in the same image
-(`c.tif`) (see “Inners”, “Outers”, and “Combined” in Fig. 5). However, if
+(`c.tif`) (see “Inners”, “Outers”, and “Combined” in Fig 2). However, if
 only inners are provided—which identify the outer edge of the
 endoneurium—a surrounding perineurium thickness is defined by the
 “PerineuriumThicknessMode” in ***Sample***
@@ -21,13 +21,13 @@ relating perineurium thickness to features of the inners (e.g., their
 diameter). It should be noted that defining nerve morphology with only
 inners does not allow the model to represent accurately fascicles
 containing multiple endoneurium inners within a single outer perineurium
-boundary (“peanut” fascicles; see an example in Fig. 5); in this case,
+boundary (“peanut” fascicles; see an example in Fig 2); in this case,
 each inner trace will be assumed to represent a single independent
 fascicle that does not share its perineurium with any other inners; more
 accurate representation requires segmentation of the “outers” as well.
 
 The user is required to set the “NerveMode” in ***Sample*** (“nerve”) to
-communicate the contents of the segmented histology files. The outer
+communicate the contents of the segmented histology files ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S07:-JSON-configuration-files), [S8 Text]()). The outer
 nerve boundary, if present, is defined with a separate mask (`n.tif`). In
 the case of a compound nerve with epineurium, the pipeline expects the
 outer boundary of the epineurium to be provided as the “nerve”. In the
@@ -46,7 +46,7 @@ monofascicular, `i.tif`, `o.tif`, or `c.tif`). By default, the 0º position of
 our cuffs correspond with the coordinate halfway along the arc length of
 the cuff inner diameter while the circular portion of a cuff’s diameter
 is centered at the origin (`“angle_to_contacts_deg”` in a “preset”
-cuff’s JSON file). If `a.tif` is provided, other cuff rotation methods
+cuff’s JSON file, ([S17 Text](), [S19 Text]())). If `a.tif` is provided, other cuff rotation methods
 (`“cuff_shift”` in ***Model***, which calculate `“pos_ang”`) are
 overridden.
 
@@ -76,6 +76,6 @@ naming convention in the `input/` directory.
 
   - Orientation: `a.tif` (optional).
 
-For an example of input files, see Fig. 5. The user must properly set
+For an example of input files, see Fig 2. The user must properly set
 the “MaskInputMode” in ***Sample*** (`“mask_input”`) for their provided
-segmented image morphology files.
+segmented image morphology files ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S07:-JSON-configuration-files), [S8 Text]()).
