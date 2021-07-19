@@ -5,7 +5,7 @@ with a thin layer approximation (Rm = rho\*peri\_thk), rather than as a
 thinly meshed domain, reduces mesh complexity and is a reasonable
 approximation (*36*). Therefore, perineurium can be modeled with a thin
 layer approximation (except with “peanut” fascicles; see an example in
-Fig. 5), termed “contact impedance” in COMSOL (if ***Model’s***
+Fig. 2), termed “contact impedance” in COMSOL (if ***Model’s***
 `“use_ci”` parameter is true), which relates the normal component of
 the current density through the surface
 $`(\overrightarrow{n} \cdot \overrightarrow{J_{1}})`$ to the drop in electric
