@@ -3,7 +3,7 @@ and has a profound impact on thresholds of activation and block. Our
 previous modeling work demonstrates that representing the perineurium
 with a thin layer approximation (Rm = rho\*peri\_thk), rather than as a
 thinly meshed domain, reduces mesh complexity and is a reasonable
-approximation (*36*). Therefore, perineurium can be modeled with a thin
+approximation ([27](https://github.com/wmglab-duke/ascent/wiki/References)). Therefore, perineurium can be modeled with a thin
 layer approximation (except with “peanut” fascicles; see an example in
 Fig. 2), termed “contact impedance” in COMSOL (if ***Model’s***
 `“use_ci”` parameter is true), which relates the normal component of
@@ -26,7 +26,7 @@ modes:
     a single value, not a spectrum, defined in ***Model*** as
     “frequency”) and temperature (using a Q10 adjustment, defined in
     ***Model*** as “temperature”) based on measurements of frog sciatic
-    perineurium (*36*, *47*). The equation is defined in
+    perineurium ([27,57](https://github.com/wmglab-duke/ascent/wiki/References)). The equation is defined in
     `src/core/Waveform.py` in the `rho_weerasuriya()` method.
 
   - “MANUAL”: Conductivity value assigned to the perineurium is as
