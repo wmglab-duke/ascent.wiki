@@ -7,15 +7,15 @@ provide a traceable history of the parameters used to generate data.
 
 For each JSON file, we provide a brief overview, a statement of where
 the file must be placed in the directory structure, and a description of
-its contents. Though JSON does not allow comments, users may want to add
+its contents. For a detailed description of each JSON file (i.e., which parameters are required or optional, known value data types, and known values), see [S8 Text](). Though JSON does not allow comments, users may want to add
 notes to a JSON file (e.g., to remember what a ***Sample***,
 ***Model***, or ***Sim*** file was used to accomplish). The user can
 simply add a key to the JSON file that is not in use (e.g., “notes”) and
 provide a value (`String`) with a message.
 
-###  User Configuration Files
+###  1.1 User configuration files
 
-#### run.json
+#### 1.1.1 run.json
 
 The `run.json` file is passed to `pipeline.py` to instruct the program
 which ***Sample***, ***Model(s)***, and ***Sim(s)*** to run. All
@@ -31,12 +31,12 @@ file reports which ***Model*** indices were generated successfully in
 COMSOL and indicates if the user is submitting the NEURON jobs to a
 SLURM cluster or locally.
 
-#### sample.json
+#### 1.1.2 sample.json
 
 An example ***Sample*** configuration file is stored in
 `config/templates/` for users to reference when defining their own
 input nerve morphology from histology or from the mock nerve morphology
-generator. A user’s `sample.json` file is saved in the
+generator ([S8 Text, S12 Text]()). A user’s `sample.json` file is saved in the
 `samples/<sample_index>/` directory. The file contains information
 about the sample’s properties and how to process the nerve morphology
 before placing the nerve in a cuff electrode. The pipeline’s processes
@@ -44,7 +44,7 @@ informed by ***Sample*** output the Python object `sample.obj`.
 
 The information in ***Sample*** must parallel how the sample morphology
 binary images are saved on the user’s machine (sample name, path to the
-sample, optional path to the corresponding `map.json`). The user must
+sample). The user must
 define the `“mask_input”` parameter in ***Sample*** to indicate which set
 of input masks will be used. ***Sample*** also contains parameters that
 determine how the morphology is processed before being represented in
@@ -63,7 +63,7 @@ coefficients for linear relationships between inner diameter and
 perineurium thickness (i.e., thk<sub>peri,inner</sub> =
 a\*(diameter<sub>inner</sub>) + b). In `ci_peri_thickness.json`, we
 provided a “PerineuriumThicknessMode” named `“GRINBERG_2008”`, which
-defines perineurium thickness as 3% of inner diameter (*46*), and
+defines perineurium thickness as 3% of inner diameter ([56](https://github.com/wmglab-duke/ascent/wiki/References)), and
 relationships for human, pig, and rat vagus nerve perineurium thickness
 (i.e., `“HUMAN_VN_INHOUSE_200601”`, `“PIG_VN_INHOUSE_200523”`, and
 `“RAT_VN_INHOUSE_200601”`) (*30*). As additional vagus nerve
