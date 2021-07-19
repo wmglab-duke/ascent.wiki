@@ -8,7 +8,7 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
 <table class="tg">
 <thead>
   <tr>
-    <th class="tg-0lax"></th>
+    <th colspan="8" class="tg-0lax">Cross-Sectional Measurements</th>
     <th class="tg-0lax">Cross</th>
     <th class="tg-0lax"></th>
     <th class="tg-0lax"></th>
@@ -24,16 +24,16 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
 <tbody>
   <tr>
     <td class="tg-0lax">Cuff</td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
+    <td class="tg-0lax"># cuff measured</td>
+    <td class="tg-0lax">OD</td>
+    <td class="tg-0lax">ID</td>
+    <td class="tg-0lax">ID Displacement (x)</td>
+    <td class="tg-0lax">Peak (x)</td>
+    <td class="tg-0lax">Tangent (x)</td>
+    <td class="tg-0lax">Gap (y)</td>
+    <td class="tg-0lax">End Insulation</td>
+    <td class="tg-0lax">Contact Width</td>
+    <td class="tg-0lax">Contact Spacing</td>
   </tr>
   <tr>
     <td class="tg-0lax">200</td>
