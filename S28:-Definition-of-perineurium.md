@@ -14,7 +14,7 @@ potentials ![f3] and the sheet resistance ![f4]:
 ![f1]
 
 The sheet resistance ![f4] is defined as the sheet thickness
-![f6] divided by the material bulk conductivity ![f7]:
+![f6] divided by the material bulk conductivity ![f7] :
 
 ![f2]
 
