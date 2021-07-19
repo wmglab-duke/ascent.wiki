@@ -1,10 +1,10 @@
-### Python Query Class
+### 1.1 Python Query class
 
 The general usage of Query is as follows:
 
 1.  In the context of a Python script, the user specifies the search
     criteria (think of these as “keywords” that filter your data) in the
-    form of a JSON configuration file (see `query_criteria.json`).
+    form of a JSON configuration file (see `query_criteria.json` in [S8 Text](Link to S8)).
 
 2.  These search criteria are used to construct a Query object, and the
     search for matching ***Sample***, ***Model***, and ***Sim***
@@ -20,7 +20,7 @@ arbitrary points in the data file structure as well as load saved Python
 objects (e.g., Sample and Simulation class instances).
 
 The Query class’s initializer takes one argument: a dictionary in the
-appropriate structure for query criteria *or* a string value containing
+appropriate structure for query criteria ([S8 Text](Link to S8)) *or* a string value containing
 the path (relative to the pipeline repository root) to the desired JSON
 configuration with the criteria. Put concisely, a user may filter
 results either manually by using known indices or automatically by using
@@ -54,7 +54,7 @@ class: `heatmaps()`, `barcharts_compare_models()`, and
 `barcharts_compare_samples()`. Since individual use cases for data
 analysis can differ greatly, these methods are not considered “core”
 functionality and can instead be treated as examples for how one might
-use the Query class. That being said, example uses of these Query
+use the Query class. Example uses of these Query
 convenience methods are included in `examples/analysis/`.
 
   - `plot_sample.py`
@@ -63,7 +63,7 @@ convenience methods are included in `examples/analysis/`.
 
   - `plot_waveform.py`
 
-### Video Generation for NEURON State Variables
+### 1.2 Video Generation for NEURON State Variables
 
 In `examples/analysis/` we provide a script, `plot_video.py`, that creates
 an animation of saved state variables as a function of space and time
@@ -85,4 +85,4 @@ Users need to determine an appropriate number of points along the fiber
 to record state variables. Users have the option to either record state
 variables at all Nodes of Ranvier (myelinated fibers) or segments
 (unmyelinated fibers), or at discrete locations along the length of the
-fiber.
+fiber ([S8 Text](Link to S8)).
