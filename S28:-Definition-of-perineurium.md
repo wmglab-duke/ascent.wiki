@@ -11,7 +11,7 @@ the current density through the surface
 $`(\overrightarrow{n} \cdot \overrightarrow{J_{1}})`$ to the drop in electric
 potentials <img src="https://render.githubusercontent.com/render/math?math=(V_{1}-V_{2})> and the sheet resistance $`(\rho_{s})`$:
 
-https://chart.apis.google.com/chart?cht=tx&chl=\overrightarrow{n}\cdot\overrightarrow{J_{1}}=\frac{1}{\rho_{s}}(V_{1}-V_{2})
+![f1]
 
 The sheet resistance $`(\rho_{s})`$ is defined as the sheet thickness
 $`(d_{s})`$ divided by the material bulk conductivity $`(\sigma_{s})`$:
@@ -33,3 +33,5 @@ modes:
     explicitly defined in either `materials.json` or ***Model*** without
     any corrections for temperature or frequency.
 
+
+[f1]: https://chart.apis.google.com/chart?cht=tx&chl=\overrightarrow{n}\cdot\overrightarrow{J_{1}}=\frac{1}{\rho_{s}}(V_{1}-V_{2})
