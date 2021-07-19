@@ -15,9 +15,9 @@ state variables. These configurations are organized hierarchically such
 that ***Sample*** does not depend on ***Model*** or ***Sim***, and
 ***Model*** does not depend on ***Sim***; thus, changes in ***Sim*** do
 not require changes in ***Model*** or ***Sample***, and changes in
-***Model*** do not require changes in ***Sample.***
+***Model*** do not require changes in ***Sample*** (Figure A).
 
-###  Batching and Sweeping of Parameters
+###  1.1 Batching and sweeping of parameters
 
 ASCENT enables the user to batch rapidly simulations to sweep cuff
 electrode placement on the nerve, material properties, stimulation
