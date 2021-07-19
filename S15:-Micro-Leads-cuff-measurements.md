@@ -40,7 +40,7 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
     <td class="tg-0lax">305</td>
   </tr>
   <tr>
-    <td class="tg-0lax"></td>
+    <td class="tg-0lax">300</td>
     <td class="tg-0lax"></td>
     <td class="tg-0lax"></td>
     <td class="tg-0lax"></td>
@@ -53,7 +53,7 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
     <td class="tg-0lax"></td>
   </tr>
   <tr>
-    <td class="tg-0lax"></td>
+    <td class="tg-0lax">400</td>
     <td class="tg-0lax"></td>
     <td class="tg-0lax"></td>
     <td class="tg-0lax"></td>
