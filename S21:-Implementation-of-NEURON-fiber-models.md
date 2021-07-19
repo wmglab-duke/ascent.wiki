@@ -9,7 +9,7 @@ each section in NEURON varies depending on both the diameter and the
 
 The “FiberGeometry” mode `“MRG_DISCRETE”` in ***Sim*** instructs the
 program to simulate a double cable structure for mammalian myelinated
-fibers (*33*, *34*). In the pipeline, we refer to this model as
+fibers ([*33*, *34*](https://github.com/wmglab-duke/ascent/wiki/References)). In the pipeline, we refer to this model as
 `“MRG_DISCRETE”` since the model’s geometric parameters were originally
 published for a *discrete* list of fiber diameters: 1, 2, 5.7, 7.3, 8.7,
 10, 11.5, 12.8, 14.0, 15.0, and 16.0 μm. Since the MRG fiber model has
@@ -26,7 +26,7 @@ The “FiberGeometry” mode `“MRG_INTERPOLATION”` in ***Sim*** instructs th
 program to simulate a double cable structure for mammalian myelinated
 fibers for any diameter fiber between 2 and 16 µm (throws an error if
 not in this range) by using an *interpolation* over the originally
-published fiber geometries (*19*, *42*). In the pipeline, we refer to
+published fiber geometries (*33*, *34*). In the pipeline, we refer to
 this model as `“MRG_INTERPOLATION”` since it enables the user to simulate
 any fiber diameter between the originally published diameters.
 
