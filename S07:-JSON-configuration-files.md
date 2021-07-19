@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 We store parameters in JSON configuration files because the JSON format
 is accessible, readable, and well-documented for metadata interchange.
 The configuration files inform the pipeline in its operations and
@@ -66,12 +64,12 @@ provided a “PerineuriumThicknessMode” named `“GRINBERG_2008”`, which
 defines perineurium thickness as 3% of inner diameter ([56](https://github.com/wmglab-duke/ascent/wiki/References)), and
 relationships for human, pig, and rat vagus nerve perineurium thickness
 (i.e., `“HUMAN_VN_INHOUSE_200601”`, `“PIG_VN_INHOUSE_200523”`, and
-`“RAT_VN_INHOUSE_200601”`) (*30*). As additional vagus nerve
+`“RAT_VN_INHOUSE_200601”`) ([21](https://github.com/wmglab-duke/ascent/wiki/References)). As additional vagus nerve
 morphometry data become available, users may define perineurium
 thickness with new models by adding the coefficients to this JSON
 file.***
 
-#### mock\_sample.json
+#### 1.1.3 mock\_sample.json
 
 The `mock_sample.json` file, which is stored in the file structure in
 `config/user/mock_samples/<mock_sample_index>/`, is used to
@@ -89,7 +87,7 @@ elliptical nerve with elliptical fascicles of diameter and eccentricity
 defined by a statistical distribution. Since the nerve morphology
 parameters are defined probabilistically, a “seed” parameter is required
 for the random number generator to enable reproducibility. The fascicles
-are placed in order of decreasing diameter at randomly chosen locations
+are placed at randomly chosen locations
 within the nerve using a disk point picking method; the fascicles are
 placed at a rotational orientation randomly chosen from
 0-360<sup>o</sup>. If a fascicle is placed in the nerve without
@@ -105,7 +103,7 @@ The program validates that the defined fascicle ellipses are at least
 `“min_fascicle_separation”` distance apart; otherwise, if the
 conditions are not met, the program throws an error.
 
-#### model.json
+#### 1.1.4 model.json
 
 An example ***Model*** configuration file is stored in
 `config/templates/` for users to reference when creating their own
@@ -119,7 +117,7 @@ physics), the meshing parameters (i.e., how the volume is discretized),
 and output statistics (e.g., time required to mesh, mesh element quality
 measures).
 
-#### sim.json
+#### 1.1.5 sim.json
 
 An example ***Sim*** configuration file is stored in
 `config/templates/` for users to reference when creating their own
@@ -133,12 +131,12 @@ resolution). Since users may want to sweep parameters at the ***Sim***
 configuration level (e.g., fiber types, fiber locations, waveforms), a
 pared down copy of ***Sim*** that contains a single value for each
 parameter (rather than a list) is saved within the corresponding
-`n_sims/` directory. These pared down files are provided for convenience,
+`n_sims/` directory ([S8 Text]()). These pared down files are provided for convenience,
 so that the user can inspect which parameters were used in a single
 NEURON simulation, and they do not hold any other function within the
 pipeline.
 
-#### query\_criteria.json
+#### 1.1.6 query\_criteria.json
 
 In data analysis, summary, and plotting, the user needs to inform the
 program which output data are of interest. The `query_criteria.json`
@@ -196,9 +194,9 @@ matches are included in the result if `“include_downstream”` is true
 (since the user did not specify criteria for ***Sim***). Otherwise, if
 `“include_downstream”` is false, no ***Sim*** indices are returned.
 
-###  config/system/
+###  1.2 config/system/
 
-#### env.json
+#### 1.2.1 env.json
 
 The `env.json` file stores the file paths for:
 
@@ -216,7 +214,7 @@ The `env.json` file stores the file paths for:
 When the pipeline is run, the key-value pairs are stored as environment
 variables so that they are globally accessible.
 
-#### exceptions.json
+#### 1.2.2 exceptions.json
 
 The `exceptions.json` file contains a list of exceptions that are
 intentionally thrown in the Python portion of the pipeline. Each error
@@ -228,7 +226,7 @@ onto `exceptions.json` that are called from Python code file (i.e.,
 `self.throw(<exception index>)`) will help give informative feedback to
 the user.
 
-#### materials.json
+#### 1.2.3 materials.json
 
 The `materials.json` file contains default values for material
 properties that can be assigned to each type of neural tissue, each
@@ -236,24 +234,24 @@ electrode material, the extraneural medium, and the medium between the
 nerve and inner cuff surface. The materials are referenced by using
 their labels in the “conductivities” JSON Object of ***Model***.
 
-#### fiber\_z.json
+#### 1.2.4 fiber\_z.json
 
 The `fiber_z.json` file defines z-coordinates to be sampled along the
 length of the FEM for different fiber types to be simulated in NEURON.
 In some instances, the section lengths are a single fixed value. In
-other instances, such as the MRG model (*19*), the section lengths are
+other instances, such as the MRG model ([34](https://github.com/wmglab-duke/ascent/wiki/References)), the section lengths are
 defined for each fiber diameter in a discrete list. Section lengths can
 also be a continuous function of a parameter, such as fiber diameter,
 defined as a mathematical relationship in the form of a string to be
 evaluated in Python. Additionally, the file contains instructions (e.g.,
 flags) that corresponds to fiber-type specific operations in NEURON.
 
-#### ci\_perineurium\_thickness.json
+#### 1.2.5 ci\_perineurium\_thickness.json
 
 In the case of fascicles with exactly one inner perineurium trace for
 each outer perineurium trace, to reduce the required computational
 resources, the pipeline can represent the perineurium using a thin layer
-approximation in COMSOL. Specifically, if ***Model’s*** `“use_ci”`
+approximation in COMSOL ([S28 Text](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium)). Specifically, if ***Model’s*** `“use_ci”`
 parameter is true, the perineurium is modeled as a surface with a sheet
 resistance (termed “contact impedance” in COMSOL) defined by the product
 of the resistivity and thickness. The thickness is calculated as half of
@@ -261,10 +259,10 @@ the difference between the effective circular diameters of the outer and
 inner perineurium traces. If each fascicle is only defined by a single
 trace (rather than inner and outer perineurium traces), the user chooses
 from a list of modes in ***Sample*** for assigning a perineurium
-thickness (e.g., 3% of fascicle diameter (*46*),
+thickness (e.g., 3% of fascicle diameter ([56](https://github.com/wmglab-duke/ascent/wiki/References)),
 `“ci_perineurium_thickness”` parameter in ***Sample***).
 
-#### mesh\_dependent\_model.json
+#### 1.2.6 mesh\_dependent\_model.json
 
 Since meshing can take substantial time and RAM, if the FEM has the same
 geometry and mesh parameters as a previous model, this JSON file allows
@@ -275,4 +273,4 @@ Boolean indicating true if the parameter value must match between two
 ***Model*** configurations to recycle a mesh, or false if a different
 parameter value would not prohibit a mesh be reused. The
 `mesh_dependent_model.json` file is used by our `ModelSearcher` Java
-utility class.
+utility class  ([S26 Text]()).
