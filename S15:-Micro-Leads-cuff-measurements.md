@@ -27,7 +27,7 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
     <td class="tg-0lax">Contact Spacing</td>
   </tr>
   <tr>
-    <td class="tg-0lax">200 &mu m</td>
+    <td class="tg-0lax">200 &mu; m</td>
     <td class="tg-0lax">6 bipolar</td>
     <td class="tg-0lax">1080</td>
     <td class="tg-0lax">210</td>
