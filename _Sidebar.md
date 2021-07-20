@@ -7,7 +7,7 @@
 - [S6 Enums](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)
 - [S7 JSON configuration files](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files)
 - [S8 JSON file parameter guide](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)
-- [S9 dsdf]()
+- [S9 Python utility classes](https://github.com/wmglab-duke/ascent/wiki/S9:-Python-utility-classes)
 - [S10 dsdf]()
 - [S11 Morphology files](https://github.com/wmglab-duke/ascent/wiki/S11:-Morphology-files)
 - [S12 dsdf]()
