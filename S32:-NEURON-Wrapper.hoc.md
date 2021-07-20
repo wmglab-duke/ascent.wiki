@@ -8,30 +8,30 @@ current amplitudes. For simulation of fiber response to set amplitudes,
 the user may save state variables at each compartment in NEURON to file
 at discrete times and/or locations.
 
-###  Create Fiber Model 
+###  1.1 Create fiber model 
 
 Based on the flag for “fiber\_type” set in ```launch.hoc``` (associated by a
-fiber type parameter in ```fiber_z.json``` and ```FiberGeometryMode```),
+fiber type parameter in ```fiber_z.json``` and ```FiberGeometryMode``` ([S8 Text]())),
 ```Wrapper.hoc``` loads the corresponding template for defining fiber geometry
 discretization, i.e., ```“GeometryBuilder.hoc”``` for myelinated fibers and
 ```“cFiberBuilder.hoc”``` for unmyelinated fibers. For all fiber types, the
 segments created and connected in NEURON have lengths that correspond to
 the coordinates of the input potentials.
 
-###  Intracellular Stimulus
+###  1.2 Intracellular stimulus
 
 For simulations of block threshold, an intracellular test pulse is
 delivered at one end of the fiber to test if the cuff electrode (i.e.,
 placed between the intracellular stimulus and the site of detecting
-action potentials) is blocking action potentials. The intracellular
+action potentials) is blocking action potentials ([S22 Text]()). The intracellular
 stimulation parameters are defined in ***Sim*** and are defined as
 parameters in NEURON within the ```launch.hoc``` file. The parameters in
 ***Sim*** control the pulse delay, pulse width, pulse repetition
 frequency, pulse amplitude, and node/section index of the intracellular
-stimulus. For simulating activation thresholds, the intracellular
+stimulus ([S8 Text]()). For simulating activation thresholds, the intracellular
 stimulation amplitude should be set to zero.
 
-###  Extracellular Stimulus
+###  1.3 Extracellular stimulus
 
 To simulate response of individual fibers to electrical stimulation, we
 use NEURON’s extracellular mechanisms to apply the electric potential
@@ -44,7 +44,7 @@ Analogously, we read in the potentials for the fiber being simulated
 from ```data/inputs/``` using the ```VeSpace_read()``` procedure within
 ```ExtracellularStim_Space.hoc```.
 
-###  Recording
+###  1.4 Recording
 
 The NEURON simulation code contains functionality ready to record and
 save to file the values of state variables at discrete spatial locations
@@ -54,3 +54,23 @@ fibers) for applied extracellular potential, intracellular stimulation
 amplitude, transmembrane potential, and gating parameters using
 ```Recording.hoc```. The recording tools are particularly useful for
 generating data to troubleshoot and visualize simulations.
+
+### 1.5 RunSim
+
+Our procedure ```RunSim``` is responsible for simulating the response of the
+model fiber to intracellular and extracellular stimulation. Before the
+simulation starts, the procedure adds action potential counters to look
+for a rise above a threshold transmembrane potential.
+
+So that each fiber reaches a steady-state before the simulation starts,
+the ```RunSim``` procedure initializes the fiber by stepping through large
+time steps with no extracellular potential applied to each compartment.
+```RunSim``` then loops over each time step, and, while updating the value of
+extracellular potential at each fiber segment, records the values of
+flagged state variables as necessary.
+
+At the end of ```RunSim’s``` loop over all time steps, if the user is
+searching for threshold current amplitudes, the method evaluates if the
+extracellular stimulation amplitude was above or below threshold, as
+indicated by the presence or absence of an action potential for
+activation and block thresholds, respectively.
