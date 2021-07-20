@@ -1,1 +1,1 @@
-Footer (Cool!)
+ASCENT Citation Goes Here (Maybe an Image also?)
