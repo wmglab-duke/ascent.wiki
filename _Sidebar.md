@@ -31,7 +31,7 @@
 - [S30 Python simulation class](https://github.com/wmglab-duke/ascent/wiki/S30:-Python-simulation-class)
 - [S31 dsdf]()
 - [S32 dsdf]()
-- [S33 dsdf]()
+- [S33 Data analysis tools](https://github.com/wmglab-duke/ascent/wiki/S33:-Data-analysis-tools)
 - [S34 dsdf]()
 - [S35 dsdf]()
 - [S36 dsdf]()
