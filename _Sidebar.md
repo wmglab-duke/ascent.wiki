@@ -18,7 +18,7 @@
 - [S17 Creating custom preset cuffs from instances of part primitives](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives)
 - [S18 Creating new part primitives](https://github.com/wmglab-duke/ascent/wiki/S18:-Creating-new-part-primitives)
 - [S19 Cuff placement on nerve](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)
-- [S20 dsdf]()
+- [S20 Fiberset](https://github.com/wmglab-duke/ascent/wiki/S20:-Fiberset)
 - [S21 dsdf]()
 - [S22 dsdf]()
 - [S23 dsdf]()
