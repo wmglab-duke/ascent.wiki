@@ -1,10 +1,4 @@
 
-![Inline image](uploads/3209b7b1f369a70a973385b635c801c9/Picture4.jpg)
-
-**Fig. S3.**
-
-Comparison of activation thresholds for the rat cervical vagus nerve implementation in ASCENT and Sim4Life.
-
 ![Inline image](uploads/2869942c6f0a8197e76ff97b8ad0133b/Picture5.jpg)
 **Fig. S4.**
 
