@@ -35,4 +35,4 @@
 - [S34 dsdf]()
 - [S35 dsdf]()
 - [S36 dsdf]()
-- [References]()
+- [References](https://github.com/wmglab-duke/ascent/wiki/References)
