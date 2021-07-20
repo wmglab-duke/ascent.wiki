@@ -74,7 +74,7 @@ parameters for control over the block threshold protocol are found in
 The user must be careful in setting the initial upper and lower bounds
 of the binary search for block thresholds. Especially for small diameter
 myelinated fibers, users must be aware of and check for re-excitation
-using a stimulation amplitude sweep [10]().
+using a stimulation amplitude sweep ([10]()).
 
 ###  1.3 Response to set amplitudes
 
