@@ -1,4 +1,4 @@
-- [Home](https://github.com/wmglab-duke/ascent/wiki/ASCENT-Wiki-Homepage)
+- [Home](https://github.com/wmglab-duke/ascent/wiki)
 - [S1 Metadata required to model an in vivo experiment using the ASCENT pipeline](https://github.com/wmglab-duke/ascent/wiki/S1:-Metadata-required-to-model-an-in-vivo-experiment-using-the-ASCENT-pipeline)
 - [S2 Installation](https://github.com/wmglab-duke/ascent/wiki/S2:-Installation)
 - [S3 ASCENT data hierarchy](https://github.com/wmglab-duke/ascent/wiki/S3:-ASCENT-data-hierarchy)
