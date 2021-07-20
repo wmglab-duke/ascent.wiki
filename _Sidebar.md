@@ -10,4 +10,5 @@
 - [S9 dsdf]()
 - [S10 dsdf]()
 - [S11 dsdf]()
+- [S30 Python simulation class](https://github.com/wmglab-duke/ascent/wiki/S30:-Python-simulation-class)
 - [References]()
