@@ -8,7 +8,7 @@ and “fill” (i.e., saline, mineral oil, or encapsulation tissue). The
 contents of the “preset” JSON file direct the Part class on which part
 primitives to add as well as their size, shape, placement, and material
 function (i.e., cuff “insulator”, contact “conductor”, contact “recess”,
-and cuff “fill”). **Fig. S18** shows some examples of “preset” cuffs
+and cuff “fill”). Fig 3B shows some examples of “preset” cuffs
 constructed from our library of COMSOL part primitives which are
 included in the pipeline repository in `config/system/cuffs/`. Users
 should not modify existing “preset” cuff files. Rather, a user should
@@ -16,11 +16,11 @@ use our “preset” cuffs as a guide in constructing their own custom
 cuffs, which require a unique file name. Once a cuff is defined as a
 “preset” in `config/system/cuffs/` as its own JSON file, the user may
 choose to place the cuff on a nerve in COMSOL using the “preset”
-parameter in ***Model***.
+parameter in ***Model*** ([S8 Text]()).
 
 We provide a COMSOL file in `examples/parts/sandbox.mph` that contains our
 library of “Geometry Parts” (i.e., part primitives) for users to
-assemble into their own cuffs in the COMSOL GUI. After a part primitive
+assemble into their own cuffs in the COMSOL GUI. See [S18 Text]() for instructions on how to add new part primitives. After a part primitive
 is defined in the “Geometry Parts” node in the COMSOL GUI, under
 “Component 1”, the user may secondary-click on the “Geometry 1” node -\>
 “Parts” and select a part primitive. Importantly, the order of
