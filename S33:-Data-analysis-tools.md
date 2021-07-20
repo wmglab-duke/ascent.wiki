@@ -63,7 +63,7 @@ convenience methods are included in `examples/analysis/`.
 
   - `plot_waveform.py`
 
-### 1.2 Video Generation for NEURON State Variables
+### 1.2 Video generation for NEURON state variables
 
 In `examples/analysis/` we provide a script, `plot_video.py`, that creates
 an animation of saved state variables as a function of space and time
