@@ -1,6 +1,4 @@
-[[_TOC_]]
-
-###  IdentifierManager
+###  1.1 IdentifierManager
 
 In working with highly customized COMSOL FEMs, we found it convenient to
 abstract away from the underlying COMSOL indexing to improve code
@@ -44,7 +42,7 @@ updating model materials and physics. Therefore, we developed
 saves an `IdentifierManager` to a JSON file and loads an `IdentifierManager`
 into Java from a JSON Object, respectively.
 
-###  JSONio
+###  1.2 JSONio
 
 `JSONio` is a convenient Java class used for reading and writing JSON
 Objects to file. The `read()` method takes an input String containing the
@@ -52,7 +50,7 @@ file path to read and returns a JSON Object to memory. The `write()`
 method takes an input String containing the file path for the saving
 destination and a JSON Object containing the data to write to file.
 
-###  ModelSearcher
+###  1.3 ModelSearcher
 
 The `ModelSearcher` class in Java is used to look for previously created
 FEM meshed geometries that can be repurposed. For example, if
@@ -75,7 +73,7 @@ Specifically, this class compares ***Model*** configurations to
 determine if their parameters are compatible to repurpose the geometry
 and mesh from a previously generated COMSOL model using the `meshMatch()`
 method. The `meshMatch()` method takes the inputs of a reference JSON
-(i.e., `config/templates/mesh_dependent_model.json`) containing
+(i.e., `config/templates/mesh_dependent_model.json`, see [S7 Text]() and [S8 Text]()) containing
 conditions for compatibility and a JSON Object for each of two
 ***Model*** configurations to compare. The parameter keys correspond
 one-to-one in ***Model*** and `mesh_dependent_model.json`. However, in
