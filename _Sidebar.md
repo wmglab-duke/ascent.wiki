@@ -25,7 +25,7 @@
 - [S24 dsdf]()
 - [S25 dsdf]()
 - [S26 dsdf]()
-- [S27 dsdf]()
+- [S27 Defining and assigning materials in COMSOL](https://github.com/wmglab-duke/ascent/wiki/S27:-Defining-and-assigning-materials-in-COMSOL)
 - [S28 dsdf]()
 - [S29 dsdf]()
 - [S30 Python simulation class](https://github.com/wmglab-duke/ascent/wiki/S30:-Python-simulation-class)
