@@ -1,4 +1,4 @@
-###  (Pre-Java)
+###  1.1 (Pre-Java)
 
 The user is unlikely to interface directly with Simulation’s
 `resolve_factors()` method as it operates behind the scenes. The method
@@ -10,7 +10,7 @@ The parameters over which the user has indicated to sweep in ***Sim***
 are saved to the Simulation class as a dictionary named “factors” with
 the path to each parameter in ***Sim***.
 
-The Python Waveform class is configured with ***Sim***, which contains
+The required parameters to define each type of waveform are in [S8 Text](). The Python Waveform class is configured with ***Sim***, which contains
 all parameters that define the Waveform. Since FEMs may have
 frequency-dependent conductivities, the parameter for frequency of
 stimulation is optionally defined in ***Model*** (for frequency-dependent
@@ -19,7 +19,7 @@ defined in ***Sim*** as `“pulse_repetition_freq”`. The
 `write_waveforms()` method instantiates a Python Waveform class for each
 `“wave_set”` (i.e., one combination of stimulation parameters).
 
-###  (Post-Java)
+###  1.2 (Post-Java)
 
 The unique combinations of ***Sim*** parameters are found with a
 Cartesian product from the listed values for individual parameters in
