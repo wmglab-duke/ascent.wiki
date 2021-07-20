@@ -21,7 +21,7 @@
 - [S20 Fiberset](https://github.com/wmglab-duke/ascent/wiki/S20:-Fiberset)
 - [S21 Implementation of NEURON fiber models](https://github.com/wmglab-duke/ascent/wiki/S21:-Implementation-of-NEURON-fiber-models)
 - [S22 dsdf]()
-- [S23 dsdf]()
+- [S23 ModelWrapper class](https://github.com/wmglab-duke/ascent/wiki/S23:-ModelWrapper-class)
 - [S24 Making geometries in COMSOL (Part class)](https://github.com/wmglab-duke/ascent/wiki/S24:-Making-geometries-in-COMSOL-(Part-class))
 - [S25 Control of medium surrounding nerve and cuff electrode](https://github.com/wmglab-duke/ascent/wiki/S25:-Control-of-medium-surrounding-nerve-and-cuff-electrode)
 - [S26 Java utility classes](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)
