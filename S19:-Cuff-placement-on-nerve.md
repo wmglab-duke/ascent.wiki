@@ -119,4 +119,4 @@ This JSON Object in `Purdue.json` will instruct the system to maintain
 added separation between the internal surface of the cuff and the nerve
 of:
 
-**(1)*sep\_wire\_P+(2)*r\_wire\_P**
+(1)\*sep\_wire\_P+(2)\*r\_wire\_P
