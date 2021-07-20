@@ -23,7 +23,7 @@
 - [S22 dsdf]()
 - [S23 dsdf]()
 - [S24 dsdf]()
-- [S25 dsdf]()
+- [S25 Control of medium surrounding nerve and cuff electrode](https://github.com/wmglab-duke/ascent/wiki/S25:-Control-of-medium-surrounding-nerve-and-cuff-electrode)
 - [S26 Java utility classes](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)
 - [S27 Defining and assigning materials in COMSOL](https://github.com/wmglab-duke/ascent/wiki/S27:-Defining-and-assigning-materials-in-COMSOL)
 - [S28 Definition of perineurium](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium)
