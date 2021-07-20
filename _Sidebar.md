@@ -14,7 +14,7 @@
 - [S13 Python classes for representing nerve morphology (Sample)](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample))
 - [S14 Creating sample specific nerve morphologies in COMSOL](https://github.com/wmglab-duke/ascent/wiki/S14:-Creating-sample-specific-nerve-morphologies-in-COMSOL)
 - [S15 Micro-Leads cuff measurements](https://github.com/wmglab-duke/ascent/wiki/S15:-Micro-Leads-cuff-measurements)
-- [S16 dsdf]()
+- [S16 Library of part primitives for electrode contacts and cuffs](https://github.com/wmglab-duke/ascent/wiki/S16:-Library-of-part-primitives-for-electrode-contacts-and-cuffs)
 - [S17 dsdf]()
 - [S18 dsdf]()
 - [S19 Cuff placement on nerve](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)
