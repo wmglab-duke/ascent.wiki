@@ -5,6 +5,8 @@ Neuro cuffs (Somerville, MA) (Figure A, Table A).
 
 Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner diameter cuffs. Inner diameter (ID) displacement is defined from the center of the circle of the outer diameter (OD) to the center of the semi-circle for the inner diameter.
 
+Table A. Cuff measurements (units: micrometer) for 200, 300, and 400 µm inner diameter Micro-Leads cuffs.
+
 <table class="tg">
 <thead>
   <tr>
@@ -27,7 +29,7 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
     <td class="tg-0lax">Contact Spacing</td>
   </tr>
   <tr>
-    <td class="tg-0lax">200 &mu; m</td>
+    <td class="tg-0lax">200 &mu;m</td>
     <td class="tg-0lax">6 bipolar</td>
     <td class="tg-0lax">1080</td>
     <td class="tg-0lax">210</td>
@@ -40,7 +42,7 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
     <td class="tg-0lax">305</td>
   </tr>
   <tr>
-    <td class="tg-0lax">300 &mu m</td>
+    <td class="tg-0lax">300 &mu;m</td>
     <td class="tg-0lax">12 bipolar, 2 tripolar</td>
     <td class="tg-0lax">1190</td>
     <td class="tg-0lax">265</td>
@@ -53,7 +55,7 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
     <td class="tg-0lax">390</td>
   </tr>
   <tr>
-    <td class="tg-0lax">400 &mu m</td>
+    <td class="tg-0lax">400 &mu;m</td>
     <td class="tg-0lax">4 bipolar</td>
     <td class="tg-0lax">1605</td>
     <td class="tg-0lax">465</td>
@@ -68,15 +70,6 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
 </tbody>
 </table>
 
-Table A. Cuff measurements (units: micrometer) for 200, 300, and 400 µm inner diameter Micro-Leads cuffs.
-
-|<td colspan=8>Cross Sectional Measurements <td colspan=3>Longitudinal Measurements
-| -------|---|--|--|--|---|---|---|---|---|---|
-| Cuff                         | \# cuffs measured         | OD   | ID  | ID displacement (x) | Peak (x) | Tangent (x) | Gap (y) | End insulation | Contact width | Contact spacing |
-| 200 µm                       | 6 bipolar                 | 1080 | 210 | 135                 | 15       | 175         | 30      | 295            | 590           | 305             |
-| 300 µm                       | 12 bipolar, 2 tripolar    | 1190 | 265 | 130                 | 30       | 255         | 40      | 415            | 680           | 390             |
-| 400 µm                       | 4 bipolar                 | 1605 | 465 | 325                 | 0        | 200         | 35      | 535            | 745           | 475             |
-
 We also collected and measured images of 100 µm Micro-Leads cuffs, which
 had a different cross section from the larger diameter cuffs, and are
 therefore reported separately (Figure B, Table B).
@@ -86,6 +79,43 @@ therefore reported separately (Figure B, Table B).
 Figure B. Micro-Leads cuff measurements taken for 100 µm inner diameter cuffs. Inner diameter (ID) displacement is defined from the center of the circle of the outer diameter (OD) to the center of the semi-circle for the inner diameter.
 
 Table B. Cuff measurements (units: micrometer) for 100 µm inner diameter Micro-Leads cuffs.
+
+<table class="tg">
+<thead>
+  <tr>
+    <th colspan="8" class="tg-0lax">Cross-Sectional Measurements</th>
+    <th colspan="3" class="tg-0lax">Longitudinal Measurements</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax">Cuff</td>
+    <td class="tg-0lax"># cuff measured</td>
+    <td class="tg-0lax">OD</td>
+    <td class="tg-0lax">ID</td>
+    <td class="tg-0lax">ID Displacement (x)</td>
+    <td class="tg-0lax">Peak (x)</td>
+    <td class="tg-0lax">Tangent (x)</td>
+    <td class="tg-0lax">Gap (y)</td>
+    <td class="tg-0lax">End Insulation</td>
+    <td class="tg-0lax">Contact Width</td>
+    <td class="tg-0lax">Contact Spacing</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">200 &mu;m</td>
+    <td class="tg-0lax">6</td>
+    <td class="tg-0lax">1060</td>
+    <td class="tg-0lax">125</td>
+    <td class="tg-0lax">200</td>
+    <td class="tg-0lax">85</td>
+    <td class="tg-0lax">30</td>
+    <td class="tg-0lax">210</td>
+    <td class="tg-0lax">180</td>
+    <td class="tg-0lax">320</td>
+    <td class="tg-0lax">150</td>
+  </tr>
+</tbody>
+</table>
 
 |<td colspan=7>Cross Sectional Measurements <td colspan=3>Longitudinal Measurements 
 | -
