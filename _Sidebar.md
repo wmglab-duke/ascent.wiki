@@ -19,7 +19,7 @@
 - [S18 Creating new part primitives](https://github.com/wmglab-duke/ascent/wiki/S18:-Creating-new-part-primitives)
 - [S19 Cuff placement on nerve](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)
 - [S20 Fiberset](https://github.com/wmglab-duke/ascent/wiki/S20:-Fiberset)
-- [S21 dsdf]()
+- [S21 Implementation of NEURON fiber models](https://github.com/wmglab-duke/ascent/wiki/S21:-Implementation-of-NEURON-fiber-models)
 - [S22 dsdf]()
 - [S23 dsdf]()
 - [S24 dsdf]()
