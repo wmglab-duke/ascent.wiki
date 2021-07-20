@@ -16,7 +16,7 @@
 - [S15 Micro-Leads cuff measurements](https://github.com/wmglab-duke/ascent/wiki/S15:-Micro-Leads-cuff-measurements)
 - [S16 Library of part primitives for electrode contacts and cuffs](https://github.com/wmglab-duke/ascent/wiki/S16:-Library-of-part-primitives-for-electrode-contacts-and-cuffs)
 - [S17 Creating custom preset cuffs from instances of part primitives](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives)
-- [S18 dsdf]()
+- [S18 Creating new part primitives](https://github.com/wmglab-duke/ascent/wiki/S18:-Creating-new-part-primitives)
 - [S19 Cuff placement on nerve](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)
 - [S20 dsdf]()
 - [S21 dsdf]()
