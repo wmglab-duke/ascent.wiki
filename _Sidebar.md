@@ -12,7 +12,7 @@
 - [S11 Morphology files](https://github.com/wmglab-duke/ascent/wiki/S11:-Morphology-files)
 - [S12 dsdf]()
 - [S13 dsdf]()
-- [S14 dsdf]()
+- [S14 Creating sample specific nerve morphologies in COMSOL](https://github.com/wmglab-duke/ascent/wiki/S14:-Creating-sample-specific-nerve-morphologies-in-COMSOL)
 - [S15 dsdf]()
 - [S16 dsdf]()
 - [S17 dsdf]()
