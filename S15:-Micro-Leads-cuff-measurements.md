@@ -41,29 +41,29 @@ Figure A. Micro-Leads cuff measurements taken for 200, 300, and 400 µm inner di
   </tr>
   <tr>
     <td class="tg-0lax">300</td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
+    <td class="tg-0lax">12 bipolar, 2 tripolar</td>
+    <td class="tg-0lax">1190</td>
+    <td class="tg-0lax">265</td>
+    <td class="tg-0lax">130</td>
+    <td class="tg-0lax">30</td>
+    <td class="tg-0lax">255</td>
+    <td class="tg-0lax">40</td>
+    <td class="tg-0lax">415</td>
+    <td class="tg-0lax">680</td>
+    <td class="tg-0lax">390</td>
   </tr>
   <tr>
     <td class="tg-0lax">400</td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
-    <td class="tg-0lax"></td>
+    <td class="tg-0lax">4 bipolar</td>
+    <td class="tg-0lax">1605</td>
+    <td class="tg-0lax">465</td>
+    <td class="tg-0lax">325</td>
+    <td class="tg-0lax">0</td>
+    <td class="tg-0lax">200</td>
+    <td class="tg-0lax">35</td>
+    <td class="tg-0lax">535</td>
+    <td class="tg-0lax">745</td>
+    <td class="tg-0lax">475</td>
   </tr>
 </tbody>
 </table>
