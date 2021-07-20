@@ -29,7 +29,7 @@
 - [S28 dsdf]()
 - [S29 dsdf]()
 - [S30 Python simulation class](https://github.com/wmglab-duke/ascent/wiki/S30:-Python-simulation-class)
-- [S31 dsdf]()
+- [S31 NEURON launch.hoc](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc)
 - [S32 NEURON Wrapper.hoc](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)
 - [S33 Data analysis tools](https://github.com/wmglab-duke/ascent/wiki/S33:-Data-analysis-tools)
 - [S34 Convergence analysis example](https://github.com/wmglab-duke/ascent/wiki/S34:-Convergence-analysis-example)
