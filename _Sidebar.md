@@ -26,7 +26,7 @@
 - [S25 dsdf]()
 - [S26 dsdf]()
 - [S27 Defining and assigning materials in COMSOL](https://github.com/wmglab-duke/ascent/wiki/S27:-Defining-and-assigning-materials-in-COMSOL)
-- [S28 dsdf]()
+- [S28 Definition of perineurium](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium)
 - [S29 Data interchange between COMSOL and NEURON](https://github.com/wmglab-duke/ascent/wiki/S29:-Data-interchange-between-COMSOL-and-NEURON)
 - [S30 Python simulation class](https://github.com/wmglab-duke/ascent/wiki/S30:-Python-simulation-class)
 - [S31 NEURON launch.hoc](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc)
