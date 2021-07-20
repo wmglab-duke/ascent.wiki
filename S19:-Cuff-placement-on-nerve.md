@@ -18,7 +18,7 @@ ASCENT has different `CuffShiftModes` (i.e., `“cuff_shift”` parameter in
 JSON Object in ***Model***) and default rotation around the nerve (i.e.,
 `“pos_ang”` in ***Model***). Runner’s `compute`_cuff_shift()` method is
 easily expandable for users to add their own `CuffShiftModes` to control
-cuff placement on the nerve.
+cuff placement on the nerve. See [S19 Text]().
 
 The default rotation and translation of the cuff are populated
 automatically by the `compute_cuff_shift()` method in the “cuff” JSON
@@ -29,9 +29,9 @@ For “naïve” `CuffShiftModes` (i.e.,
 `“NAÏVE_ROTATION_MIN_CIRCLE_BOUNDARY”,
 “NAÏVE_ROTATION_TRACE_BOUNDARY”`) the cuff is placed on the nerve
 with rotation according to the parameters used to instantiate the cuff
-from part primitives. If the user would like to rotate the cuff from
+from part primitives ([S16 Text](), [S17 Text](), [S18 Text]()). If the user would like to rotate the cuff from
 beyond this position, they may set the `“add_ang”` parameter in
-***Model***. For naïve `CuffShiftModes`, the cuff is shifted along the
+***Model*** ([S8 Text]()). For naïve `CuffShiftModes`, the cuff is shifted along the
 vector from (0,0) in the direction of the `“angle_to_contacts_deg”`
 parameter in the “preset” JSON file.
 `“NAÏVE_ROTATION_MIN_CIRCLE_BOUNDARY”` `CuffShiftMode` moves the cuff
@@ -48,7 +48,7 @@ For “automatic” `CuffShiftModes` (i.e.,
 `“AUTO_ROTATION_MIN_CIRCLE_BOUNDARY”,
 “AUTO_ROTATION_TRACE_BOUNDARY”`) the cuff is rotated around the
 nerve based on the size and position of the nerve’s fascicle(s) before
-the cuff is moved toward the nerve sample (**Fig. S21**). The point at
+the cuff is moved toward the nerve sample (Figure A). The point at
 the intersection of the vector from (0,0) in the direction of the
 `“angle_to_contacts_deg”` parameter in the “preset” JSON file with
 the cuff (i.e., cuff’s “center” in following text) is rotated to come
@@ -59,10 +59,10 @@ nerve to make (0,0), the center of the cuff, and ***Sample’s***
 method, which calculates the area and centroid of each inner and then
 averages the inners’ centroids weighted by each inner’s area) colinear.
 If the user would like to rotate the cuff from beyond this position, they may set the
-`“add_ang”` parameter in ***Model***. The user may override the
+`“add_ang”` parameter in ***Model*** ([S8 Text]()). The user may override the
 default “AUTO” rotation of the cuff on the nerve by adding an
 orientation mask (`a.tif`) to align a certain surface of the nerve sample
-with the cuff’s center. `“AUTO_ROTATION_MIN_CIRCLE_BOUNDARY”`
+with the cuff’s center ([S11 Text]()). `“AUTO_ROTATION_MIN_CIRCLE_BOUNDARY”`
 `CuffShiftMode` moves the cuff toward the nerve until the nerve’s minimum
 radius enclosing circle is within the distance of the
 `“thk_medium_gap_internal”` parameter for the cuff.
@@ -72,6 +72,10 @@ nerve an inner or outer, and same result as
 `“AUTO_ROTATION_MIN_CIRCLE_BOUNDARY”` for nerve’s with epineurium)
 is within the distance of the `“thk_medium_gap_internal”` parameter for
 the cuff.
+
+![Inline image](uploads/01a27546f96467d15bdf091a13ff5f28/Picture22.jpg)
+
+Figure A. Demonstration of cuff placement on a multifascicular nerve (top) and a monofascicular nerve without epineurium (bottom) with the same “preset” cuff (Purdue.json) for three different cuff rotations using the “AUTO_ROTATION_TRACE_BOUNDARY” CuffShiftMode. The cuff rotations are different in the top and bottom rows since the point on the surface of the nerve sample closest to the most endoneurium is unique to each sample (black arrows). Additional angles of rotation were applied to the cuff directly using the “add_ang” parameter in the ***Model’s*** “cuff” JSON Object (red arrows).
 
 The default z-position of each part along the nerve is defined in the
 “preset” cuff JSON file by the expression assigned to the part
