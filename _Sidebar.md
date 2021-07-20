@@ -33,6 +33,6 @@
 - [S32 dsdf]()
 - [S33 Data analysis tools](https://github.com/wmglab-duke/ascent/wiki/S33:-Data-analysis-tools)
 - [S34 dsdf]()
-- [S35 dsdf]()
+- [S35 Sim4Life validation](https://github.com/wmglab-duke/ascent/wiki/S35:-Sim4Life-validation)
 - [S36 Comparison of MRG fit to Bucksot 2019](https://github.com/wmglab-duke/ascent/wiki/S36:-Comparison-of-MRG-fit-to-Bucksot-2019)
 - [References](https://github.com/wmglab-duke/ascent/wiki/References)
