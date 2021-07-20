@@ -1,7 +1,7 @@
 The `ModelWrapper` class in Java takes inputs of the ASCENT_PROJECT_PATH
-(`env.json`) and a list of ***Run*** paths. `ModelWrapper` contains a COMSOL
+(`env.json`, [S7 Text](), [S8 Text]() ) and a list of ***Run*** paths. `ModelWrapper` contains a COMSOL
 “model” object, model source directory (String), model destination
-directory (String), an `“IdentifierManager”`, and `HashMaps` with key-value
+directory (String), an `“IdentifierManager”` ([S26 Text]()), and `HashMaps` with key-value
 pairs linking COMSOL domains to unions of domains. `ModelWrapper` has
 accessor methods `getModel()` for retrieving the model object, `getRoot()`
 for retrieving the project path’s root String, and `getDest()` for
@@ -11,7 +11,7 @@ default saving destination String (`setDest()`).
 
 `ModelWrapper’s` `main()` method starts an instance of COMSOL and loads
 ***Run***, ***Sample***, ***Model***, and ***Sim*** configurations as
-JSON Objects into memory. We developed Java class `JSONio` for reading and
+JSON Objects into memory. We developed Java class `JSONio` ([S26 Text]()) for reading and
 writing JSON Objects to file.
 
 Since each ***Run*** contains a list of ***Model*** and ***Sim***
@@ -23,7 +23,7 @@ geometry, mesh, assign boundary conditions and physics, and solve. The
 resulting FEM potentials are obtained for 1 mA applied to one of the
 electrode contacts while the electric potential on the other contacts is
 floating (i.e., condition of continuity); this is repeated for each
-contact to define the “bases” of the solution space (*41*). For each
+contact to define the “bases” of the solution space ([32]()). For each
 ***Sim***, the program then creates a superposition of the “bases” for
 extracellular potentials at the coordinates defined in `fibersets/` and
 `ss_coords/` (i.e., the coordinates along the length of the nerve used to
