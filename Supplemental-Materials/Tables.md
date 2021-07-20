@@ -1,8 +1,3 @@
-
-
-
-
-
 **Table S5.**
 
 Material conductivities used in Arle et al. 2016 (*16*) and ASCENT.
