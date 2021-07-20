@@ -5,7 +5,7 @@
 - [S4 Your first run](https://github.com/wmglab-duke/ascent/wiki/S4:-Your-first-run)
 - [S5 Template for methods reporting](https://github.com/wmglab-duke/ascent/wiki/S5:-Template-for-methods-reporting)
 - [S6 Enums](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)
-- [S7 dsdf]()
+- [S7 JSON configuration files](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files)
 - [S8 dsdf]()
 - [S9 dsdf]()
 - [S10 dsdf]()
