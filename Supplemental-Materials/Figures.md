@@ -70,10 +70,7 @@ Library of parts for electrode contacts. In the top two panels, “circle materi
 **Fig. S20.**
 Library of parts for cuffs. Parameters “U(t)_shift_x” and “U(t)_shift_y” change how the insulating material is centered around the inner diameter of the cuff as shown by the orange annotation.
 
-![Inline image](uploads/01a27546f96467d15bdf091a13ff5f28/Picture22.jpg)
 
-**Fig. S21.**
-“AUTO_ROTATION” mode for cuff placement on nerve. Demonstration of cuff placement on a multifascicular nerve (top) and a monofascicular nerve without epineurium (bottom) with the same “preset” cuff (Purdue.json) for three different cuff rotations using the “AUTO_ROTATION_TRACE_BOUNDARY” CuffShiftMode. The cuff rotations are different in the top and bottom rows since the point on the surface of the nerve sample closest to the most endoneurium is unique to each sample (black arrows). Additional angles of rotation were applied to the cuff directly using the “add_ang” parameter in the Model’s “cuff” JSON Object (red arrows).
 
 ![Inline image](uploads/2019a527f15dc364c132f95ade650b12/Picture23.jpg)
 
