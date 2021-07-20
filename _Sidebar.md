@@ -4,7 +4,7 @@
 - [S3 dsdf]()
 - [S4 dsdf]()
 - [S5 Template for methods reporting](https://github.com/wmglab-duke/ascent/wiki/S5:-Template-for-methods-reporting)
-- [S6 dsdf]()
+- [S6 Enums](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)
 - [S7 dsdf]()
 - [S8 dsdf]()
 - [S9 dsdf]()
