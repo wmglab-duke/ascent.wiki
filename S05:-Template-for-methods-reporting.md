@@ -15,7 +15,7 @@ Provide the JSON configuration files used as inputs to ASCENT.
 * materials.json (if using new materials that have been added to this file and referenced in model.json rather than explicitly defined in model.json)
 * fiber_z.json (if using fiber models with ultrastructure that is not integrated in the ASCENT repository)
 
-Nerve segmentation files
+### 1.2 Nerve segmentation files
 Indicate the software and methods used to generate the binary image inputs (e.g., Adobe Photoshop). 
 
 If defining nerve geometry with segmented binary images of nerve microanatomy, indicate the methods for the technique used to obtain the nerve images (i.e., histology, Micro-CT, ultrasound, etc.) and to segment the tissue boundaries. 
@@ -27,41 +27,41 @@ If using our mock_morphology_generator.py script, please indicate so, and make a
 Explicitly indicate in your methods if you used any correction for tissue shrinkage in preparing nerve inputs for modeling in the FEM. If so, cite literature justifying your assumption. Additionally, indicate any methods used to deform the nerve to fit within the cuff electrode in ASCENT.
 
 Provide the image files used as inputs to ASCENT.
-n.tif (if applicable)
-i.tif or o.tif, both i.tif and o.tif, or c.tif (as applicable)
-s.tif
-a.tif (if applicable)
+* n.tif (if applicable)
+* i.tif or o.tif, both i.tif and o.tif, or c.tif (as applicable)
+* s.tif
+* a.tif (if applicable)
 
-Cuff
+### 1.3 Cuff
 If the “preset” cuff configuration file used to define the cuff electrode is not publicly available in the ASCENT repository, please provide it with your materials. 
 
-If new part primitives were created to represent the cuff electrode (S18 Text), please include copies of Java code that perform the FEM operations for the new parts. These sections of code should be from src/model/Part.java as “cases” (i.e., in switch-case statement) for new parts in the createCuffPartPrimitive() and createCuffPartInstance() methods.
+If new part primitives were created to represent the cuff electrode ([S18 Text]()), please include copies of Java code that perform the FEM operations for the new parts. These sections of code should be from src/model/Part.java as “cases” (i.e., in switch-case statement) for new parts in the createCuffPartPrimitive() and createCuffPartInstance() methods.
 
 Indicate how the cuff was placed on the nerve. Specifically, state the longitudinal placement of the cuff and how the cuff rotation was determined (e.g., the cuff rotation modes, or used a.tif to rotate the cuff to replicate in vivo cuff rotation).
 
-Materials
+### 1.4 Materials
 Cite the original source for each conductivity value used to define materials as indicated in materials.json and/or model.json.
 
-Domains
+### 1.5 Domains
 Report the model length and radius, along with a statement to justify your model’s dimensions (i.e., convergence studies). Report the presence and dimensions of any cuff fill domains (e.g., saline, encapsulation, or mineral oil between the nerve and the cuff electrode).
 
-Perineurium
+### 1.6 Perineurium
 Report if a thin-layer approximation or a finite thickness material was used to define the perineurium. If a thin-layer approximation was used, indicate how the thickness of the perineurium was determined (e.g., measured from histology, or previously published relationship between inner diameter and perineurium thickness).
 
-Mesh
-Indicate the method used to mesh the FEM in addition to the number of domain elements. Include a statement to justify your model’s meshing parameters (i.e., convergence studies) (S34).
+### 1.7 Mesh
+Indicate the method used to mesh the FEM in addition to the number of domain elements. Include a statement to justify your model’s meshing parameters (i.e., convergence studies) ([S34]()).
 
-Solution
+### 1.8 Solution
 Indicate that the FEM was solved using Laplace’s equation once for each contact delivering 1 mA of current. Indicate if the outer surfaces of the model were grounded or set to insulation.
 
-HOC/MOD Files
+### 1.9 HOC/MOD Files
 If using novel fiber model ultrastructure or channel mechanisms, please share the code required to implement it in ASCENT.
 
-Waveform
+### 1.10 Waveform
 State the stimulation waveform shape, timestep, and simulation time used. Be certain that the timestep chosen is short enough to simulate accurately fiber response to stimulation.
 
-NEURON Simulations
+### 1.11 NEURON Simulations
 If computing thresholds of activation and/or block, state the search algorithm used (e.g., binary search) and the exit criteria (e.g., tolerance).
 
-Analysis
+### 1.12 Analysis
 State the methods and software tools used to analyze and present data.
