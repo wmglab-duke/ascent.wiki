@@ -27,7 +27,7 @@
 - [S26 dsdf]()
 - [S27 Defining and assigning materials in COMSOL](https://github.com/wmglab-duke/ascent/wiki/S27:-Defining-and-assigning-materials-in-COMSOL)
 - [S28 dsdf]()
-- [S29 dsdf]()
+- [S29 Data interchange between COMSOL and NEURON](https://github.com/wmglab-duke/ascent/wiki/S29:-Data-interchange-between-COMSOL-and-NEURON)
 - [S30 Python simulation class](https://github.com/wmglab-duke/ascent/wiki/S30:-Python-simulation-class)
 - [S31 NEURON launch.hoc](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc)
 - [S32 NEURON Wrapper.hoc](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)
