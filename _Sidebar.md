@@ -8,7 +8,7 @@
 - [S7 JSON configuration files](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files)
 - [S8 JSON file parameter guide](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)
 - [S9 Python utility classes](https://github.com/wmglab-duke/ascent/wiki/S9:-Python-utility-classes)
-- [S10 dsdf]()
+- [S10 Submitting NEURON jobs](https://github.com/wmglab-duke/ascent/wiki/S10:-Submitting-NEURON-jobs)
 - [S11 Morphology files](https://github.com/wmglab-duke/ascent/wiki/S11:-Morphology-files)
 - [S12 dsdf]()
 - [S13 dsdf]()
