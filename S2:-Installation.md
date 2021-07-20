@@ -9,8 +9,10 @@ Python, and you may use your own preferred Python environment rather than Minico
     - https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html
 * [COMSOL 5.5](https://www.comsol.com/product-download/5.5) (requires purchase of license; only based package needed, which includes the COMSOL Java API)
     - Once COMSOL 5.5 is installed, alter 'File System Access' permissions via  File → Preferences → Security → Methods and Java Libraries → File System Access → All Files.  
+    - https://www.comsol.com/product-download/5.5
 * [NEURON 7.6](https://neuron.yale.edu/ftp/neuron/versions/v7.6/) (version 7.7 has since been released, but compatibility has yet to be confirmed; choose appropriate installer depending on operating system; install auxiliary software as prompted by NEURON installer)
-- 
+    - https://neuron.yale.edu/ftp/neuron/versions/v7.6/
+    - If having issues with the NEURON installation, try running the compatibility troubleshooter.
 
 In this stage of development, all programs/commands are run from a command line environment on both MacOS/Linux and Windows operating systems (Bash terminal for MacOS/Linux, Powershell for Windows). For users less familiar with this environment and for the quickest setup, it is suggested that the user install the package management system [Miniconda](https://docs.conda.io/en/latest/miniconda.html) (if using MacOS, choose .pkg for ease of use).
 
