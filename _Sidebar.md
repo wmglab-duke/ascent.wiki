@@ -2,7 +2,7 @@
 - [S1 Metadata required to model an in vivo experiment using the ASCENT pipeline](https://github.com/wmglab-duke/ascent/wiki/S1:-Metadata-required-to-model-an-in-vivo-experiment-using-the-ASCENT-pipeline)
 - [S2 Installation](https://github.com/wmglab-duke/ascent/wiki/S2:-Installation)
 - [S3 ASCENT data hierarchy](https://github.com/wmglab-duke/ascent/wiki/S3:-ASCENT-data-hierarchy)
-- [S4 dsdf]()
+- [S4 Your first run](https://github.com/wmglab-duke/ascent/wiki/S4:-Your-first-run)
 - [S5 Template for methods reporting](https://github.com/wmglab-duke/ascent/wiki/S5:-Template-for-methods-reporting)
 - [S6 Enums](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)
 - [S7 dsdf]()
