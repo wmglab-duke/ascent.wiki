@@ -55,7 +55,7 @@ use indices that are consistent with the indices of ***Sample***,
 5.  ***Run:*** User copies `run.json` from `config/templates/` to
     `config/user/runs/` as `<run_index>.json` and edits the indices for
     the created ***Sample***, ***Model(s)***, and ***Sim(s)***
-    configurations ([S8](Link to S8 Please)).
+    configurations ([S8 Text](Link to S8 Please)).
 
 6.  The pipeline is run from the project path (i.e., the path to the
     root of the ASCENT pipeline, which is defined in

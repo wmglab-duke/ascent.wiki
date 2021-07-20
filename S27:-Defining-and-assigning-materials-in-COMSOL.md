@@ -74,7 +74,7 @@ part instances in “preset” cuff files in a nested order (i.e., the
 outermost domains first, knowing that domains nested in space within
 them will overwrite earlier domain assignments).
 
-### 1.5 Adding and Assigning Default Material Properties
+### 1.5 Adding and assigning default material properties
 
 Default material properties defined in `config/system/materials.json`
 are listed in Table A. To accommodate automation of
