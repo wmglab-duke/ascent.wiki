@@ -119,5 +119,11 @@ This JSON Object in `Purdue.json` will instruct the system to maintain
 added separation between the internal surface of the cuff and the nerve
 of:
 
-<center>(1) \* *sep\_wire\_P* + (2) \* *r\_wire\_P* </center>
+
+The div element has its own alignment attribute, align.
+
+<div align="center">
+(1) \* *sep\_wire\_P* + (2) \* *r\_wire\_P*
+</div>
+
 
