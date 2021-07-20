@@ -22,7 +22,7 @@
 - [S21 Implementation of NEURON fiber models](https://github.com/wmglab-duke/ascent/wiki/S21:-Implementation-of-NEURON-fiber-models)
 - [S22 dsdf]()
 - [S23 dsdf]()
-- [S24 dsdf]()
+- [S24 Making geometries in COMSOL (Part class)](https://github.com/wmglab-duke/ascent/wiki/S24:-Making-geometries-in-COMSOL-(Part-class))
 - [S25 Control of medium surrounding nerve and cuff electrode](https://github.com/wmglab-duke/ascent/wiki/S25:-Control-of-medium-surrounding-nerve-and-cuff-electrode)
 - [S26 Java utility classes](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)
 - [S27 Defining and assigning materials in COMSOL](https://github.com/wmglab-duke/ascent/wiki/S27:-Defining-and-assigning-materials-in-COMSOL)
