@@ -1,15 +1,3 @@
-
-![Inline image](uploads/2869942c6f0a8197e76ff97b8ad0133b/Picture5.jpg)
-**Fig. S4.**
-
-Mock morphology inputs to the define tissue boundaries for a multifascicular dummy nerve for validation with Sim4Life. Scale bar is 100 µm long. The nerve is a perfect circle (diameter = 250 µm, centered at (x,y)=(0,0) µm). The inners are also perfect circles: (1) diameter = 50 µm, centered at (x,y)=(40,50) µm, (2) diameter = 60 µm, centered at (x,y)=(-50,0) µm, and (3) diameter = 80 µm, centered at (x,y)=(20,-60) µm.
-
-![Inline image](uploads/d4f2a7230a6f0faab591489c9348ed94/Picture6.jpg)
-
-**Fig. S5.**
-
-FEM of a multifascicular nerve sample instrumented with a bipolar cuff electrode.
-
 ![Inline image](uploads/67640d7375fb580ad81d634bc6a35a3e/Picture7.jpg)
 **Fig. S6.**
 
