@@ -6,7 +6,7 @@
 - [S5 Template for methods reporting](https://github.com/wmglab-duke/ascent/wiki/S5:-Template-for-methods-reporting)
 - [S6 Enums](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)
 - [S7 JSON configuration files](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files)
-- [S8 dsdf]()
+- [S8 JSON file parameter guide](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)
 - [S9 dsdf]()
 - [S10 dsdf]()
 - [S11 Morphology files](https://github.com/wmglab-duke/ascent/wiki/S11:-Morphology-files)
