@@ -4,7 +4,7 @@ The following guidelines are to help users adhere to FAIR principles when using 
 
 To streamline dissemination of work, upon acceptance of a manuscript to a journal, we encourage users to either make their fork/branch of the ASCENT repository publicly available, or to make a “Merge Request” to the ASCENT GitHub repository (i.e., if your developments would be of general interest to ASCENT users) so that we can review and incorporate your changes to our public repository.
 
-### 1.1 Configuration Files
+### 1.1 Configuration files
 Provide the JSON configuration files used as inputs to ASCENT.
 * sample.json
 * model.json
@@ -54,13 +54,13 @@ Indicate the method used to mesh the FEM in addition to the number of domain ele
 ### 1.8 Solution
 Indicate that the FEM was solved using Laplace’s equation once for each contact delivering 1 mA of current. Indicate if the outer surfaces of the model were grounded or set to insulation.
 
-### 1.9 HOC/MOD Files
+### 1.9 HOC/MOD files
 If using novel fiber model ultrastructure or channel mechanisms, please share the code required to implement it in ASCENT.
 
 ### 1.10 Waveform
 State the stimulation waveform shape, timestep, and simulation time used. Be certain that the timestep chosen is short enough to simulate accurately fiber response to stimulation.
 
-### 1.11 NEURON Simulations
+### 1.11 NEURON simulations
 If computing thresholds of activation and/or block, state the search algorithm used (e.g., binary search) and the exit criteria (e.g., tolerance).
 
 ### 1.12 Analysis
