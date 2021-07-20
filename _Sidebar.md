@@ -11,7 +11,7 @@
 - [S10 Submitting NEURON jobs](https://github.com/wmglab-duke/ascent/wiki/S10:-Submitting-NEURON-jobs)
 - [S11 Morphology files](https://github.com/wmglab-duke/ascent/wiki/S11:-Morphology-files)
 - [S12 Python MockSample class for creating binary masks of nerve morphology](https://github.com/wmglab-duke/ascent/wiki/S12:-Python-MockSample-class-for-creating-binary-masks-of-nerve-morphology)
-- [S13 dsdf]()
+- [S13 Python classes for representing nerve morphology (Sample)](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample))
 - [S14 Creating sample specific nerve morphologies in COMSOL](https://github.com/wmglab-duke/ascent/wiki/S14:-Creating-sample-specific-nerve-morphologies-in-COMSOL)
 - [S15 dsdf]()
 - [S16 dsdf]()
