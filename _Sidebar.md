@@ -3,7 +3,7 @@
 - [S2 Installation](https://github.com/wmglab-duke/ascent/wiki/S2:-Installation)
 - [S3 dsdf]()
 - [S4 dsdf]()
-- [S5 dsdf]()
+- [S5 Template for methods reporting](https://github.com/wmglab-duke/ascent/wiki/S5:-Template-for-methods-reporting)
 - [S6 dsdf]()
 - [S7 dsdf]()
 - [S8 dsdf]()
