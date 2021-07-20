@@ -1,10 +1,4 @@
 
-
-![Inline image](uploads/e276681caea4240d2ef5d78de21ab87c/Picture3_Cuff1.jpg)
-**Fig. S2.**
-
-FEM of a rat cervical vagus nerve sample instrumented with a bipolar cuff electrode.
-
 ![Inline image](uploads/3209b7b1f369a70a973385b635c801c9/Picture4.jpg)
 
 **Fig. S3.**
