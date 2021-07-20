@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 Fiber response to electrical stimulation is computed by applying
 electric potentials along the length of a fiber from COMSOL as a
 time-varying signal in NEURON. The stimulation waveform, saved in a
@@ -9,7 +7,7 @@ by the current amplitude `RunSim` to either simulate fiber thresholds of
 activation or block with a binary search algorithm, or response to set
 amplitudes.
 
-###  Binary Search
+###  1.1 Binary search
 
 In searching for activation thresholds (i.e., the minimum stimulation
 amplitude required to generate a propagating action potential) or block
@@ -35,9 +33,9 @@ amplitudes).
 In the pipeline, the binary search protocol parameters (i.e., activation
 or block criteria, threshold criteria, method for searching for starting
 upper- and lower bounds, or termination criteria) are contained in the
-“protocol” JSON Object within ***Sim***.
+“protocol” JSON Object within ***Sim*** ([S8 Text]()).
 
-###  Activation Threshold Protocol
+###  1.2 Activation threshold protocol
 
 The pipeline has a NEURON simulation protocol for determining thresholds
 of activation of nerve fibers in response to extracellular stimulation.
@@ -48,10 +46,10 @@ the threshold amplitude. Current amplitudes are determined to be above
 threshold if the stimulation results in at least `n_AP` propagating
 action potentials detected at 75% of the fiber’s length (note: location
 can be specified by user with `“ap_detect_location”` parameter in
-***Sim***). The parameters for control over the activation threshold
-protocol are found in ***Sim*** within the “protocol” JSON Object.
+***Sim***) ([S8 Text]()). The parameters for control over the activation threshold
+protocol are found in ***Sim*** within the “protocol” JSON Object ([S8 Text]()).
 
-###  Block Threshold Protocol
+###  1.3 Block threshold protocol
 
 The pipeline has a NEURON simulation protocol for determining block
 thresholds for nerve fibers in response to extracellular stimulation.
@@ -62,25 +60,25 @@ delivering the blocking waveform through the cuff. After a user-defined
 delay during the stimulation onset period, the protocol delivers a test
 pulse (or a train of pulses if the user chooses) where the user placed
 it (see “ind” parameter in ***Sim*** within the `“intracellular_stim”`
-JSON Object), near the proximal end. The code checks for action
+JSON Object ([S8 Text]())), near the proximal end. The code checks for action
 potentials near the distal end of the fiber (see `“ap_detect_location”`
-parameter in ***Sim*** within the “threshold” JSON Object). If at least
+parameter in ***Sim*** within the “threshold” JSON Object ([S8 Text]())). If at least
 one action potential is detected, then transmission of the test pulse
 occurred (i.e., the stimulation amplitude is below block threshold).
 However, the absence of an action potential indicates block (i.e., the
 stimulation amplitude is above block threshold). The pipeline uses a
 binary search algorithm to converge on the threshold amplitude. The
 parameters for control over the block threshold protocol are found in
-***Sim*** within the “protocol” JSON Object.
+***Sim*** within the “protocol” JSON Object ([S8 Text]()).
 
 The user must be careful in setting the initial upper and lower bounds
 of the binary search for block thresholds. Especially for small diameter
 myelinated fibers, users must be aware of and check for re-excitation
-using a stimulation amplitude sweep (*10*).
+using a stimulation amplitude sweep [10]().
 
-###  Response to Set Amplitudes
+###  1.3 Response to set amplitudes
 
 Alternatively, users may simulate the response of nerve fibers in
 response to extracellular stimulation for a user-specified set of
 amplitudes. The “protocol” JSON Object within ***Sim*** contains the set
-of amplitudes that the user would like to simulate.
+of amplitudes that the user would like to simulate ([S8 Text]()).
