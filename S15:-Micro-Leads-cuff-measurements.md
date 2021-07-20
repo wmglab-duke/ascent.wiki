@@ -93,10 +93,10 @@ Table B. Cuff measurements (units: micrometer) for 100 µm inner diameter Micro-
     <td class="tg-0lax"># cuff measured</td>
     <td class="tg-0lax">OD</td>
     <td class="tg-0lax">ID</td>
-    <td class="tg-0lax">ID Displacement (x)</td>
-    <td class="tg-0lax">Peak (x)</td>
+    <td class="tg-0lax">Trapezoid Base</td>
     <td class="tg-0lax">Tangent (x)</td>
     <td class="tg-0lax">Gap (y)</td>
+    <td class="tg-0lax">ID Displacement (x)</td>
     <td class="tg-0lax">End Insulation</td>
     <td class="tg-0lax">Contact Width</td>
     <td class="tg-0lax">Contact Spacing</td>
@@ -116,11 +116,6 @@ Table B. Cuff measurements (units: micrometer) for 100 µm inner diameter Micro-
   </tr>
 </tbody>
 </table>
-
-|<td colspan=7>Cross Sectional Measurements <td colspan=3>Longitudinal Measurements 
-| -
-| Cuff                         | \# cuffs measured         | OD   | ID  | Trapezoid base | Tangent (x) | Gap (y) | ID displacement (x) | End insulation | Contact width | Contact spacing |
-| 200 µm                       | 6                         | 1060 | 125 | 200            | 85          | 30      | 210                 | 160            | 320           | 150             |!!
 
 For all “preset” cuff JSON files based on our Micro-Leads cuff
 measurements, we recessed the contacts by 50 µm. Though we were not able
