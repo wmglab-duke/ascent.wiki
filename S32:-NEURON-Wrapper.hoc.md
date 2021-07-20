@@ -74,3 +74,14 @@ searching for threshold current amplitudes, the method evaluates if the
 extracellular stimulation amplitude was above or below threshold, as
 indicated by the presence or absence of an action potential for
 activation and block thresholds, respectively.
+
+### 1.6 FindThresh
+
+The procedure ```FindThresh``` performs a binary search for activation and
+block thresholds ([S22 Text]()).
+
+### 1.7 Save outputs to file
+
+At the end of the NEURON simulation, the program saves state variables
+as indicated with saveflags, CPU time, and threshold values. Output
+files are saved to the ```data/outputs/``` directory within its ```n_sim``` folder.
