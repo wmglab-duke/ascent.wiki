@@ -1,7 +1,4 @@
-![Inline image](uploads/c4e1209883229cff32a21cdf0999e0de/Picture2_CrossSection1.jpg)
-**Fig. S1.**
 
-Inputs to define individual-specific rat nerve for ASCENT validation with Sim4Life. Raw histology image (r.tif), segmented histology (i.tif), and scalebar (s.tif) of a rat cervical vagus nerve sample that served as inputs to define the cross section of the nerve in the FEM.
 
 ![Inline image](uploads/e276681caea4240d2ef5d78de21ab87c/Picture3_Cuff1.jpg)
 **Fig. S2.**
