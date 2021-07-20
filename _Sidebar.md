@@ -24,7 +24,7 @@
 - [S23 dsdf]()
 - [S24 dsdf]()
 - [S25 dsdf]()
-- [S26 dsdf]()
+- [S26 Java utility classes](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)
 - [S27 Defining and assigning materials in COMSOL](https://github.com/wmglab-duke/ascent/wiki/S27:-Defining-and-assigning-materials-in-COMSOL)
 - [S28 Definition of perineurium](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium)
 - [S29 Data interchange between COMSOL and NEURON](https://github.com/wmglab-duke/ascent/wiki/S29:-Data-interchange-between-COMSOL-and-NEURON)
