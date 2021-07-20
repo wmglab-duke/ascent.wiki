@@ -123,7 +123,7 @@ of:
 The div element has its own alignment attribute, align.
 
 <div align="center">
-(1) \* *sep\_wire\_P* + (2) \* *r\_wire\_P*
+(1) * <i>sep\_wire\_P</i> + (2) * <i>r\_wire\_P</i>
 </div>
 
 
