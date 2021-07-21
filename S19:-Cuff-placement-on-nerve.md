@@ -18,7 +18,7 @@ ASCENT has different `CuffShiftModes` (i.e., `“cuff_shift”` parameter in
 JSON Object in ***Model***) and default rotation around the nerve (i.e.,
 `“pos_ang”` in ***Model***). Runner’s `compute`_cuff_shift()` method is
 easily expandable for users to add their own `CuffShiftModes` to control
-cuff placement on the nerve. See [S19 Text]().
+cuff placement on the nerve.
 
 The default rotation and translation of the cuff are populated
 automatically by the `compute_cuff_shift()` method in the “cuff” JSON
