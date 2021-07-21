@@ -1565,6 +1565,7 @@ fiber are calculated in the following way for the default weighting:
 weight<sub>2</sub> (for src 2 on)]]
 
 ![f2]
+
 ![f3]
 
 The value of potentials/ is applied to a model fiber in NEURON
