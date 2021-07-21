@@ -1,8 +1,8 @@
 - [1.1 run.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#11-runjson)
 - [1.2 sample.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#12-samplejson)
 - [1.3 mock_sample.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#13-mock_samplejson)
-- [1.4 model.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#modeljson)
-- [1.5 sim.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#simjson)
+- [1.4 model.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#14-modeljson)
+- [1.5 sim.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#15-simjson)
 - [1.6 query_criteria.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#query_criteriajson)
 - [1.7 env.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#envjson)
 - [1.8 exceptions.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#exceptionsjson)
@@ -922,10 +922,10 @@ are populated. Required.
     calculate the perineurium conductivity in a frequency and/or
     temperature dependent way. Required.
     
-      - As listed in Enums, known `“PerineuriumResistivityModes”` include:
+      - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known `“PerineuriumResistivityModes”` include:
         
           - `“RHO_WEERASURIYA”`: Program uses mean of circuits C and D
-            from Weerasuriya 1984 (*47*) (frog sciatic nerve) to adjust
+            from Weerasuriya 1984 ([57](https://github.com/wmglab-duke/ascent/wiki/References)) (frog sciatic nerve) ([S28 Text](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium)) to adjust
             perineurium conductivity to account for temperature and
             frequency (which are both stored in `model.json`).
         
@@ -934,34 +934,34 @@ are populated. Required.
             no automated correction for frequency.
 
   - `“cuff_shift”`: The value (String) is the “CuffShiftMode” that tells
-    the program how to shift the cuff on the nerve. Required.
+    the program how to shift the cuff on the nerve ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)). Required.
     
-      - As listed in Enums, known modes include:
+      - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known modes include:
         
           - `“NAÏVE_ROTATION_MIN_CIRCLE_BOUNDARY”`: Program shifts the
             cuff to within a user-defined distance of the minimum
             bounding circle of the nerve sample. The direction of the
-            shift is defined in the preset cuff JSON file.
+            shift is defined in the preset cuff JSON file ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
         
           - `“NAÏVE_ROTATION_TRACE_BOUNDARY”`: Program shifts the cuff
             to within a user-defined distance of the nerve trace
             boundary. The direction of the shift is defined in the
-            preset cuff JSON file.
+            preset cuff JSON file ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
         
           - `“AUTO_ROTATION_MIN_CIRCLE_BOUNDARY”`: Program
             shifts/rotates the cuff to within a user-defined distance of
             the minimum bounding circle of the nerve sample to align
             with the Slide’s `“fascicle_centroid”`. The direction of the
-            shift is defined in the preset cuff JSON file.
+            shift is defined in the preset cuff JSON file ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
         
           - `“AUTO_ROTATION_MIN_TRACE_BOUNDARY”`: Program
             shifts/rotates the cuff to within a user-defined distance of
             the nerve trace boundary to align with the Slide’s
             `“fascicle_centroid”`. The direction of the shift is
-            defined in the preset cuff JSON file.
+            defined in the preset cuff JSON file ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
         
           - `“NONE”`: Program keeps both the nerve centroid and cuff
-            centered at (x,y) =(0,0) and no cuff rotation is performed.
+            centered at (x,y) =(0,0) and no cuff rotation is performed ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
 
   - `“fiber_z”`: The value (String) is the “FiberZMode” that tells the
     program how to seed the NEURON fibers along the length of the FEM.
@@ -981,7 +981,7 @@ the proximal (i.e., cylinder containing the full length of nerve and the
 cuff electrode) and distal (i.e., surrounding) medium domains. Required.
 
   - `“proximal”`: The proximal JSON Object has keys `“distant_ground”`
-    (Boolean) that sets the outer surface to ground if true, “length”
+    (Boolean) that sets the outer surface to ground if true (if false, sets the outer surface to "current conservation", i.e. perfectly insulating), “length”
     (Double, units: micrometer), and “radius” (Double, units:
     micrometer) of a cylindrical medium. The proximal cylindrical medium
     is centered at the origin (x,y,z)=(0,0,0), where the (x,y)-origin is
@@ -1030,15 +1030,15 @@ for each cuff preset. Required.
 
   - `“preset”`: The value (String) indicates which cuff to model, selected
     from the list of filenames of the “preset” cuffs in
-    `config/system/cuffs/<filename>.json`. Required.
+    `config/system/cuffs/<filename>.json` (Fig 3A and [S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives)). Required.
 
   - `“rotate”`: Contains two keys: `“pos_ang”` (Automatically populated
     based on “CuffShiftMode”, i.e., “cuff\_shift” parameter in
     ***Model***) and `“add_ang”` (Optionally set by user to rotate cuff
-    by an additional angle).
+    by an additional angle) ([S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
     
       - `“pos_ang”` (Double, units: degrees) is calculated by the
-        pipeline for the “AUTO” CuffShiftModes.
+        pipeline for the “AUTO” CuffShiftModes ([S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
     
       - `“add_ang” (Double, units: degrees) is user-defined and adds
         additional rotation in the counterclockwise direction. If the
@@ -1076,11 +1076,11 @@ meshing statistics (automatically calculated).
 <!-- end list -->
 
   - `“proximal”`: Meshing parameters for the proximal cylindrical domain
-    (as defined in “medium”). Required.
+    (as defined in “medium”). Required ([S25 Text](https://github.com/wmglab-duke/ascent/wiki/S25:-Control-of-medium-surrounding-nerve-and-cuff-electrode)).
     
       - `“type”`: JSON Object containing parameters/definitions specific
         to meshing discretization method (e.g., free tetrahedral
-        “ftet”). We recommend free tetrahedral meshes. Required.
+        “ftet”). We recommend free tetrahedral meshes. Required ([S25 Text](https://github.com/wmglab-duke/ascent/wiki/S25:-Control-of-medium-surrounding-nerve-and-cuff-electrode)).
         
           - `“im”`: COMSOL indexing prefix (String) (e.g., free
             tetrahedral “ftet”). Required.
@@ -1111,7 +1111,7 @@ meshing statistics (automatically calculated).
     
       - `“type”`: JSON Object containing parameters/definitions specific
         to meshing discretization method (e.g., free tetrahedral
-        “ftet”). We recommend free tetrahedral meshes. Required.
+        “ftet”). We recommend free tetrahedral meshes. Required ([S25 Text](https://github.com/wmglab-duke/ascent/wiki/S25:-Control-of-medium-surrounding-nerve-and-cuff-electrode)).
         
           - `“im”`: COMSOL indexing prefix (String) (e.g., free
             tetrahedral “ftet”). Required.
@@ -1153,7 +1153,7 @@ meshing statistics (automatically calculated).
       - `“volume”`: (Double)
 
 `“frequency”`: Defines the frequency value used for frequency-dependent
-material conductivities (Double, unit: Hz). Required only if
+material conductivities (Double, unit: Hz) ([S28 Text](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium)). Required only if
 `“PerineuriumResistivityMode”` is `“RHO_WEERASURIYA”`.
 
 `“temperature”`: Defines the temperature of the nerve environment, which
@@ -1176,7 +1176,7 @@ no recessed domain in the preset’s parameterized implementation.
     following structure:
     
       - `“label”`: Communicates type of material assigned to domains
-        (String). The label is used to assign materials to domains.
+        (String). The label is used to assign materials to domains ([S27 Text](https://github.com/wmglab-duke/ascent/wiki/S27:-Defining-and-assigning-materials-in-COMSOL)).
         Required.
     
       - `“value”`: Required. Material conductivity for isotropic materials
@@ -1206,7 +1206,7 @@ milliseconds). Optional.
 {  
   "modes": {  
     "rho_perineurium": "RHO_WEERASURIYA",  
-    "cuff_shift": "MIN_CIRCLE_BOUNDARY",  
+    "cuff_shift": "AUTO_ROTATION_MIN_CIRCLE_BOUNDARY",  
     "fiber_z": "EXTRUSION",  
     "use_ci": true  
   },  
@@ -1305,7 +1305,7 @@ milliseconds). Optional.
 }
 ```
 
-### sim.json
+### 1.5 sim.json
 
 1.  Named file: `config/user/sims/<sim_index>.json`
 
