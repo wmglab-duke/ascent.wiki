@@ -34,7 +34,7 @@ SLURM cluster or locally.
 An example ***Sample*** configuration file is stored in
 `config/templates/` for users to reference when defining their own
 input nerve morphology from histology or from the mock nerve morphology
-generator ([S8 Text](), [S12 Text]()). A user’s `sample.json` file is saved in the
+generator ([S8 Text](), [S12 Text](https://github.com/wmglab-duke/ascent/wiki/S12:-Python-MockSample-class-for-creating-binary-masks-of-nerve-morphology)). A user’s `sample.json` file is saved in the
 `samples/<sample_index>/` directory. The file contains information
 about the sample’s properties and how to process the nerve morphology
 before placing the nerve in a cuff electrode. The pipeline’s processes
