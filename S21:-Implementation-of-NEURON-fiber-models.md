@@ -60,7 +60,7 @@ upper and lower bound stimulation amplitudes were within 1%.
 
 Figure B. Comparison of thresholds between the originally published models and the interpolation of the MRG fiber diameters (evaluated at the original diameters). Thresholds are expected to vary between the originally published models and the interpolated fiber geometries given their slightly different ultrastructure parameters (Figure A). Used original MRG thresholds as reference.
 
-### Unmyelinated Fiber Models
+### 1.2 Unmyelinated Fiber Models
 
 The pipeline includes several unmyelinated (i.e., C-fiber) models
 ([35-37](https://github.com/wmglab-duke/ascent/wiki/References)). Users should be aware of the `“delta_zs”` parameter that
