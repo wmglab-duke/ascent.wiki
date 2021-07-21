@@ -1316,7 +1316,7 @@ milliseconds). Optional.
     waveform, intracellular stimulation, flags for to indicate which
     outputs to save (e.g., state variables of channel gating mechanisms,
     transmembrane potential, intracellular stimulation), and stimulation
-    threshold-finding protocol.
+    threshold-finding protocol ([S22 Text](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc), [S33 Text](https://github.com/wmglab-duke/ascent/wiki/S33:-Data-analysis-tools)).
 
 3.  Syntax: To declare this entity in `config/user/sims/`, use the
     following syntax:
@@ -1332,10 +1332,34 @@ milliseconds). Optional.
     "mode": String,  
     "xy_trace_buffer": Double,  
     "z_parameters": {  
+
+      // EXAMPLE diameter parameter for defining fixed diameter fibers
       "diameter": [Double],  
+
+      // EXAMPLE diameter parameter for TRUNCHNORM (i.e., diameters from a truncated normal
+      // distribution) which is only compatible for "MRG_INTERPOLATION" myelinated or
+      // unmyelinated fiber types)
+      "diameter":{
+        "mode": "TRUNCHNORM", 
+        "mu": Double, 
+        "std": Double, 
+        "n_std_limit": Double, 
+        "seed": Integer
+      }, 
+
+      // EXAMPLE diameter parameter for UNIFORM (i.e., diameters from a uniform
+      // distribution) which is only compatible for "MRG_INTERPOLATION" myelinated or
+      // unmyelinated fiber types)
+      "diameter":{
+        "mode": "UNIFORM", 
+        "upper": Double, 
+        "lower": Double, 
+        "seed": Integer
+      }, 
+
       "min": Double,  
       "max": Double,  
-      "offset": Double,  
+      "offset": Double, // or omitted for random jitter within +/- 1 internodal length
       "seed": Integer  
     },  
   
@@ -1548,7 +1572,7 @@ potentials = (1)*bases_{1}(x,y,z) + (-1)*bases_{2}(x,y,z)
 ```
 The value of potentials/ is applied to a model fiber in NEURON
 multiplied by the stimulation amplitude, which is either from a list of
-finite amplitudes or a binary search for thresholds:
+finite amplitudes or a binary search for thresholds ([S22 Text](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols)):
 
 ```math
 V_{e} = (amplitude)*potentials
@@ -1565,9 +1589,9 @@ length of the fiber). Required.
     on the user’s screen during the pipeline run. Required.
 
   - `“mode”`: The value (String) is the “FiberGeometry” mode that tells
-    the program which fiber geometries to simulate in NEURON. Required.
+    the program which fiber geometries to simulate in NEURON ([S21 Text](https://github.com/wmglab-duke/ascent/wiki/S21:-Implementation-of-NEURON-fiber-models), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)). Required.
     
-      - As listed in Enums, known modes include:
+      - As listed in Enums ([S6 Enums](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known modes include:
         
           - `“MRG_DISCRETE”` (published MRG fiber model)
         
@@ -1604,10 +1628,21 @@ length of the fiber). Required.
     pairs to instruct the system in seeding fibers along the length of
     the nerve. Required.
     
-      - `“diameter”`: The value (Double or List\[Double\], units:
-        micrometer) is the diameter of the fiber models that the user is
-        simulating in NEURON. Required.
-    
+      - `“diameter”`: The value can take multiple forms to define the fiber diameter that the user is simulating in NEURON ([S21 Text](https://github.com/wmglab-duke/ascent/wiki/S21:-Implementation-of-NEURON-fiber-models), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)). The value can control simulation of either fixed diameter fibers or fibers chosen from a distribution of diameters (note: simulating a distribution of fiber diameters is only compatible with “MRG_INTERPOLATION” myelinated or unmyelinated fiber types, not “MRG_DISCRETE”). In ***Sim***, only one mode of defining fiber diameters can be used. Required.
+         - Fixed diameter: the value (Double or List[Double], units: micrometer) is the diameter of the fiber models. If using with “MRG_DISCRETE”, the diameters must be members of the set of published diameters.
+	 - Distribution of diameters: the value is a dictionary of key-value pairs to define the distribution of diameters based on the “mode” parameter, which can be either “TRUNCNORM” or “UNIFORM”.
+            - “TRUNCNORM”
+               - “mode”: “TRUNCNORM” (String). Required.
+               - “mu”: The value (Double, units micrometer) is the mean diameter of the truncated normal distribution. Required.
+               - “std”: The value (Double, units micrometer) is the diameter standard deviation of the truncated normal distribution. Required.
+               - “n_std_limit”: The value (Double) is the number of standard deviations from the mean to bound the truncated normal distribution. Required.
+               - “seed”: The value (Integer, unitless) seeds the random number generator before sampling fiber diameters.
+            - “UNIFORM”
+               - “mode”: “UNIFORM” (String). Required.
+               - “upper”: The value (Double, units micrometer) is the upper limit on the distribution of diameters. Required.
+               - “lower”: The value (Double, units micrometer) is the lower limit on the distribution of diameters. Required.
+               - “seed”: The value (Integer) seeds the random number generator before sampling fiber diameters.
+
       - `“min”`: the value (Double or List\[Double\], units: micrometer)
         is the distal extent of the seeded fiber along the length of the
         nerve closer to z = 0. Optional: if min and max are not both
@@ -1637,15 +1672,14 @@ length of the fiber). Required.
 
   - `“xy_parameters”`: The value is a JSON Object containing key-value
     pairs to instruct the system in seeding fiber locations at which to
-    sample potentials inside inners in the nerve cross section (**Fig.
-    S8**). Include only *one* version of this block in your `sim.json`
+    sample potentials inside inners in the nerve cross section (Fig 3B). Include only *one* version of this block in your `sim.json`
     file. Required.
 
      `“mode”`: The value (String) is the “FiberXYMode” mode that tells the
      program how to seed fiber locations inside each inner in the nerve
      cross section. Required.
 
-  - As listed in Enums, known modes include:
+  - As listed in Enums ([S6 Enums](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known modes include:
     
       - `“CENTROID”`: Place one fiber at the centroid (i.e., from the
         best-fit ellipse of the inner) of each inner.
@@ -1741,7 +1775,7 @@ length of the fiber). Required.
 
 `“waveform”`: The waveform JSON Object contains key-value pairs to
 instruct the system in setting global time discretization settings and
-stimulation waveform parameters (**Fig. S9**). Required.
+stimulation waveform parameters (Fig 3C). Required.
 
   - `“plot”`: The value (Boolean) turns plotting of the waveform to a
     figure on/off as each waveform is written to file. A figure is
@@ -1890,7 +1924,7 @@ waveform parameters among the lists (i.e., the Cartesian product).
         (see “global” above). If the difference in time step is larger
         than `“dt_atol”`, the user’s explicit waveform is interpolated
         and resampled at the “global” timestep used in NEURON using
-        SciPy’s Signal Processing package (`scipy.signal`) (*31*).
+        SciPy’s Signal Processing package (`scipy.signal`) ([22](https://github.com/wmglab-duke/ascent/wiki/References)).
         Required.
     
       - `“period_repeats”`: The number of times (Integer) the input
@@ -1903,7 +1937,7 @@ waveform parameters among the lists (i.e., the Cartesian product).
 
 `“intracellular_stim”`: The value (JSON Object) contains key-value pairs
 to define the settings of the monophasic pulse train of the
-intracellular stimulus. Required.
+intracellular stimulus ([S31 Text](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)). Required.
 
   - `“times”`: The key-value pairs define the time durations
     characteristic of the intracellular stimulation. Required.
@@ -1934,7 +1968,7 @@ intracellular stimulus. Required.
 
 `“saving”`: The value (JSON Object) contains key-value pairs to define
 which state variables NEURON will save during its simulations and at
-which times/locations. Required.
+which times/locations ([S31 Text](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)). Required.
 
   - `“space”`:
     
@@ -1981,9 +2015,9 @@ which times/locations. Required.
 
   - `“mode”`: The value (String) is the `“NeuronRunMode”` that tells the
     program to run activation thresholds, block thresholds, or a list of
-    extracellular stimulation amplitudes. Required.
+    extracellular stimulation amplitudes ([S31 Text](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)). Required.
     
-      - As listed in Enums, known `“NeuronRunModes”` include:
+      - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known `“NeuronRunModes”` include:
         
           - `“ACTIVATION_THRESHOLDS”`
           - `“BLOCK_THRESHOLDS”`
@@ -2031,7 +2065,7 @@ which times/locations. Required.
 
   - `“bounds_search”`: the value (JSON Object) contains key-value pairs
     to define how to search for upper and lower bounds in binary search
-    algorithms. Required for threshold finding protocols (i.e.,
+    algorithms ([S22 Text](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols)). Required for threshold finding protocols (i.e.,
     `“ACTIVATION_THRESHOLDS”` and `“BLOCK_THRESHOLDS”`).
     
       - `“mode”`: the value (String) is the `“SearchAmplitudeIncrementMode”`
@@ -2039,9 +2073,9 @@ which times/locations. Required.
         bounds for the binary search; the bounds are adjusted
         iteratively until the initial upper bound (i.e., “top”)
         activates/blocks and until the initial lower bound does not
-        activate/block, before starting the binary search. Required.
+        activate/block, before starting the binary search ([S22 Text](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols)). Required.
         
-          - As listed in Enums, known `“SearchAmplitudeIncrementModes”`
+          - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known `“SearchAmplitudeIncrementModes”`
             include:
             
               - `“ABSOLUTE_INCREMENT”`: If the current upper bound does
@@ -2076,13 +2110,13 @@ which times/locations. Required.
 <!-- end list -->
 
   - `“termination_criteria”`: Required for threshold finding protocols
-    (i.e., `“ACTIVATION_THRESHOLDS”` and `“BLOCK_THRESHOLDS”`).
+    (i.e., `“ACTIVATION_THRESHOLDS”` and `“BLOCK_THRESHOLDS”`) ([S22 Text](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols)).
     
       - `“mode”`: The value (String) is the `“TerminationCriteriaMode”` that
         tells the program when the upper and lower bound have converged
         on a solution of appropriate precision. Required.
         
-          - As listed in Enums, known `“TerminationCriteriaModes”`
+          - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known `“TerminationCriteriaModes”`
             include:
             
               - `“ABSOLUTE_DIFFERENCE”`: If the upper bound and lower
