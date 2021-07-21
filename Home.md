@@ -1,5 +1,5 @@
 <div align="center">
-Welcome to the ASCENT Wiki!
+# Welcome to the ASCENT Wiki!
 
 <p style="font-size:30px">This is a paragraph.</p>
 
