@@ -1,3 +1,9 @@
+- [1.1 ModelWrapper.addMaterialDefinitions()]()
+- [1.2 Part.defineMaterial()]()
+- [1.3 ModelWrapper.addCuffPartMaterialAssignment()]()
+- [1.4 ModelWrapper.addCuffPartMaterialAssignments()]()
+- [1.5 Adding and assigning default material properties]()
+
 Materials are defined in the COMSOL “Materials” node for each material
 “function” indicated in the “preset” cuff configuration file (i.e.,
 cuff “insulator”, contact “conductor”, contact “recess”, and cuff
