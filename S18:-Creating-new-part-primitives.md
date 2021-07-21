@@ -116,7 +116,7 @@ model.geom(id).selection().create(im.next(“csel”, cselLabel),
 
   - The lines that follow the Cumulative Selection labeling add the
     geometry features of the COMSOL part which COMSOL has also
-    conveniently exported for you in the `*.java` file. Look at [S26 Text]() for an explanation of our Java
+    conveniently exported for you in the `*.java` file. Look at [S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes) for an explanation of our Java
     `IdentifierManager` utility class that we created to abstract away from COMSOL’s
     indexing system to improve code readability. Our `“IdentifierManager”`
     class enables the user to access previously defined selection tags
