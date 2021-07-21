@@ -14,13 +14,13 @@ their properties from JSON configuration files (e.g., `sample.json`,
 `model.json`, `sim.json`, `fiber_z.json`). The Configurable class takes three
 input parameters:
 
-#### 1.1.1 SetupMode (from Enums, [S6 Text](https://github.com/wmglab-duke/ascent/wiki/S06:-Enums)):
+#### 1.1.1 SetupMode (from Enums, [S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)):
 
 Either NEW or OLD which determines if Configurable loads a new JSON
 (from file) or uses data that has already been created in Python memory
 as a dictionary or list, respectively.
 
-#### 1.1.2 ConfigKey (from Enums, [S6 Text](https://github.com/wmglab-duke/ascent/wiki/S06:-Enums)):
+#### 1.1.2 ConfigKey (from Enums, [S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)):
 
 The ConfigKey indicates the choice of configuration data type and is
 also the name of the configuration JSON file (e.g., `sample.json`,
