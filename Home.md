@@ -7,6 +7,9 @@
 </div>
 <font size="+2">This is bigger text.</font>
 <p style="font-size:30px">This is a paragraph.</p>
+<strong>Big?</strong>
+<span style=“color:green;”> text goes here</span>
+<span style="font-size:30px"> text goes here</span>
 
 
 
