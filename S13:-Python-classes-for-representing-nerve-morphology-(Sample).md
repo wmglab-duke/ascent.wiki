@@ -1,10 +1,10 @@
-- [1.1 Trace]()
-- [1.2 Nerve]()
-- [1.3 Fascicle]()
-- [1.4 Slide]()
-- [1.5 Map]()
-- [1.6 Sample]()
-- [1.7 Deformable]()
+- [1.1 Trace](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample)#11-trace)
+- [1.2 Nerve](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample)#12-nerve)
+- [1.3 Fascicle](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample)#13-fascicle)
+- [1.4 Slide](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample)#14-slide)
+- [1.5 Map](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample)#15-map)
+- [1.6 Sample](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample)#16-sample)
+- [1.7 Deformable](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample)#17-deformable)
 
 The nerve cross section includes the outer nerve trace (if present; not
 required for monofascicular nerves) and, for each fascicle, either a
