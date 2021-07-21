@@ -1564,19 +1564,14 @@ fiber are calculated in the following way for the default weighting:
 `"default": [[1, -1]]` // [[weight<sub>1</sub> (for src 1 on),
 weight<sub>2</sub> (for src 2 on)]]
 
-```math
-potentials = (weight_{1})*bases_{1}(x,y,z) + (weight_{2})*bases_{2}(x,y,z)
-```
-```math
-potentials = (1)*bases_{1}(x,y,z) + (-1)*bases_{2}(x,y,z)
-```
+![f2]
+![f3]
+
 The value of potentials/ is applied to a model fiber in NEURON
 multiplied by the stimulation amplitude, which is either from a list of
 finite amplitudes or a binary search for thresholds ([S22 Text](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols)):
 
-```math
-V_{e} = (amplitude)*potentials
-```
+![f4]
 
 `“fibers”`: The value is a JSON Object containing key-value pairs that
 define how potentials are sampled in the FEM for application as
@@ -2647,3 +2642,6 @@ See: `config/system/mesh_dependent_model.json`
     functionality.
 
 [f1]: https://chart.apis.google.com/chart?cht=tx&chl=e=\sqrt{1-\frac{b^{2}}{a^{2}}}
+[f2]: https://chart.apis.google.com/chart?cht=tx&chl=V_{e}=(amplitude)*potentials
+[f3]: https://chart.apis.google.com/chart?cht=tx&chl=potentials=(weight_{1})*bases_{1}(x,y,z)+(weight_{2})*bases_{2}(x,y,z)
+[f4]: https://chart.apis.google.com/chart?cht=tx&chl=potentials=(1)*bases_{1}(x,y,z)+(-1)*bases_{2}(x,y,z)
