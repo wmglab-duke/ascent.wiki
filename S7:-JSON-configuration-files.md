@@ -5,7 +5,7 @@
   - [1.1.4 model.json](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files#114-modeljson)
   - [1.1.5 sim.json](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files#115-simjson)
   - [1.1.6 query_criteria.json](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files#116-query_criteriajson)
-- [1.2 config/system/]()
+- [1.2 config/system/](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files#12-configsystem)
   - [1.2.1 env.json](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files#121-envjson)
   - [1.2.2 exceptions.json](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files#122-exceptionsjson)
   - [1.2.3 materials.json](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files#123-materialsjson)
