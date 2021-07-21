@@ -242,7 +242,7 @@ best-fit ellipse of the outermost Trace (Nerve if “NerveMode” in
 ***Sample*** (“nerve”) is `“PRESENT”`, outer Trace if “NerveMode” is
 `“NOT_PRESENT”`, [S8 Text]()) at the origin (0,0,0). Change in rotational or
 translational placement of the cuff around the nerve is accomplished by
-moving the cuff and keeping the nerve position fixed ([S19 Text]()).
+moving the cuff and keeping the nerve position fixed ([S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
 
 Sample’s `populate()` method also manages operations for saving tissue
 boundaries of the Sample (Nerve and Fascicles) to CAD files
