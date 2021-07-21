@@ -34,7 +34,7 @@ according to the user’s selection of sampling rules (CENTROID,
 UNIFORM_DENSITY, UNIFORM_COUNT, and WHEEL); the pre-defined modes for
 defining fiber locations are easily expandable. To add a new mode for
 defining (x,y)-coordinates, the user must add a `“FiberXYMode”` in
-`src/utils/enums.py` ([S6 Text]()) and add an `IF` statement code block in
+`src/utils/enums.py` ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)) and add an `IF` statement code block in
 `_generate_xy()` containing the operations for constructing “points”
 `(List[Tuple[float]])`. The user must add the parameters to define how
 fibers are placed in the nerve within the `“xy_parameters”` JSON Object
