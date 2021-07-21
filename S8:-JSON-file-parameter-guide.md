@@ -484,9 +484,9 @@ manually set these values. Automatically populated.
 
 Eccentricity (e) is defined as a function of the major (a-) and minor
 (b-) axes as follows:
-```math
-e = \sqrt{1-\frac{b^{2}}{a^{2}}}
-```
+
+![f1]
+
 4.  Syntax: To declare this entity in 
     config/user/<mock_sample_index>.json, use the following syntax:
 ```
@@ -2599,3 +2599,5 @@ See: `config/system/mesh_dependent_model.json`
   - Note: The user should not need to change this file unless adding new
     parameters to ***Model*** for expanded/modified pipeline
     functionality.
+
+[f1]: https://chart.apis.google.com/chart?cht=tx&chl=e=\sqrt{1-\frac{b^{2}}{a^{2}}}
