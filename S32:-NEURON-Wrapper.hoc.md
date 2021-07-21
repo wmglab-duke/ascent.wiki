@@ -1,3 +1,11 @@
+- [1.1 Create fiber model]()
+- [1.2 Intracellular stimulus]()
+- [1.3 Extracellular stimulus]()
+- [1.4 Recording]()
+- [1.5 RunSim]()
+- [1.6 FindThresh]()
+- [1.7 Save outputs to file]()
+
 The ```Wrapper.hoc``` file coordinates all program operations to create a
 biophysically realistic discrete cable fiber model, simulate the fiber’s
 response to extracellular and intracellular stimulation, and record the
@@ -23,7 +31,7 @@ the coordinates of the input potentials.
 For simulations of block threshold, an intracellular test pulse is
 delivered at one end of the fiber to test if the cuff electrode (i.e.,
 placed between the intracellular stimulus and the site of detecting
-action potentials) is blocking action potentials ([S22 Text]()). The intracellular
+action potentials) is blocking action potentials ([S22 Text](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols)). The intracellular
 stimulation parameters are defined in ***Sim*** and are defined as
 parameters in NEURON within the ```launch.hoc``` file. The parameters in
 ***Sim*** control the pulse delay, pulse width, pulse repetition
@@ -78,7 +86,7 @@ activation and block thresholds, respectively.
 ### 1.6 FindThresh
 
 The procedure ```FindThresh``` performs a binary search for activation and
-block thresholds ([S22 Text]()).
+block thresholds ([S22 Text](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols)).
 
 ### 1.7 Save outputs to file
 
