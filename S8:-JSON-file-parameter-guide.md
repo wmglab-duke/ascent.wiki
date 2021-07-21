@@ -2234,7 +2234,7 @@ section without loading COMSOL files into memory.
 }
 ```
 
-### query\_criteria.json
+### 1.6 query\_criteria.json
 
 1.  Named file: `config/user/query_criteria/<query criteria
     index>.json`
@@ -2243,7 +2243,7 @@ section without loading COMSOL files into memory.
     `run()` and `_match()` methods. This is used for pulling ***Sample***,
     ***Model***, or ***Sim*** indices for data analysis. The
     `query_criteria.json` dictates if a given ***Sample***, ***Model***,
-    or ***Sim*** fit the user’s restricted parameter values.
+    or ***Sim*** fit the user’s restricted parameter values ([S33 Text](https://github.com/wmglab-duke/ascent/wiki/S33:-Data-analysis-tools)).
 
 3.  Syntax
 ```
@@ -2322,12 +2322,12 @@ Note: you can have BOTH lists of desired ***Sample***, ***Model***, and
 }
 ```
 
-### env.json
+### 1.7 env.json
 
 1.  Named file: `config/system/env.json`
 
 2.  Purpose: The file contains key-value pairs for paths. The file can
-    be automatically populated by running `env_setup.py`. Note that we
+    be automatically populated by running `env_setup.py` ([S2 Text](https://github.com/wmglab-duke/ascent/wiki/S2:-Installation)). Note that we
     have prepended all of the keys in this file with “ASCENT” because
     these key-value pairs are directly stored as environment variables,
     so the “ASCENT” key distinguishes these pairs from other paths that
@@ -2378,7 +2378,7 @@ pipeline will save NEURON simulation directories to submit.
 }
 ```
 
-### exceptions.json
+### 1.8 exceptions.json
 
 1.  Named file: `config/system/exceptions.json`
 
@@ -2426,7 +2426,7 @@ the error occurred.
 ]
 ```
 
-### materials.json
+### 1.9 materials.json
 
 1.  Named file: `config/system/materials.json`
 
@@ -2443,11 +2443,21 @@ the error occurred.
       "sigma_x": String,
       "sigma_y": String,
       "sigma_z": String,
-      "unit": "String"
+      "unit": "String",
+      "references": {
+        "1": String,
+        ...,
+        "n": String
+      }
     },
     "epineurium": { // example syntax for isotropic medium
       "value": "String",
-      "unit": "String"
+      "unit": "String",
+      "references": {
+        "1": String,
+        ...,
+        "n": String
+      }
     }
   }
 }
@@ -2476,6 +2486,8 @@ evaluates as expression).
 
   - `“unit”`: The unit of the associated conductivity in square brackets
     (must be “\[S/m\]”)
+
+  - `"references"`: The value (Dictionary) contains citations to the source of the material conductivity used. The contents are non-functional (i.e., they are not used in any of the code), but they serve as a point of information reference for good bookkeeping. Each reference used is assigned its own key-value pair (Optional).
 
 <!-- end list -->
 
@@ -2508,9 +2520,9 @@ Note: Perineurium can be represented in the pipeline as either a meshed
 domain with a finite thickness or as a thin layer approximation, but the
 conductivity value used for either method is defined in `materials.json`
 unless the `“PerineuriumResistivityMode”` is `“MANUAL”` and the conductivity
-is defined explicitly in ***Model***.
+is defined explicitly in ***Model*** ([](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium)).
 
-### ci\_peri\_thickness.json
+### 1.10 ci\_peri\_thickness.json
 
 1.  Named file: `config/system/ci_peri_thickness.json`
 
@@ -2521,7 +2533,7 @@ is defined explicitly in ***Model***.
     The calculated thickness may be explicitly built in the FEM geometry
     and meshed (i.e., if `“use_ci”` in ***Model*** is false) or may only
     be used for calculating the contact impedance if modeling the
-    perineurium with a thin layer approximation.
+    perineurium with a thin layer approximation ([S14 Text](https://github.com/wmglab-duke/ascent/wiki/S14:-Creating-sample-specific-nerve-morphologies-in-COMSOL), [S28 Text](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium)).
 
 3.  Syntax:
 ```
@@ -2554,13 +2566,13 @@ and perineurium thickness. Required.
   - See: `config/system/ci_peri_thickness.json` to see all built-in
     `PerineuriumThicknessMode` relationships.
 
-### mesh\_dependent\_model.json
+### 1.11 mesh\_dependent\_model.json
 
 1.  Named file: `config/system/mesh_dependent_model.json`
 
 2.  Purpose: This file is not to be changed unless a user adds new
     parameters to ***Model***. The use of this file happens behind the
-    scenes. The file informs the `ModelSearcher` class if two model
+    scenes. The file informs the `ModelSearcher` class ([S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)) if two model
     configurations constitute a mesh match (i.e., that the mesh from a
     previously solved and identical model can be recycled). Note that if
     you modify the structure of `model.json`, the pipeline expects this
