@@ -38,7 +38,7 @@ amplitudes).
 In the pipeline, the binary search protocol parameters (i.e., activation
 or block criteria, threshold criteria, method for searching for starting
 upper- and lower bounds, or termination criteria) are contained in the
-“protocol” JSON Object within ***Sim*** ([S8 Text]()).
+“protocol” JSON Object within ***Sim*** ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
 
 ###  1.2 Activation threshold protocol
 
@@ -51,8 +51,8 @@ the threshold amplitude. Current amplitudes are determined to be above
 threshold if the stimulation results in at least `n_AP` propagating
 action potentials detected at 75% of the fiber’s length (note: location
 can be specified by user with `“ap_detect_location”` parameter in
-***Sim***) ([S8 Text]()). The parameters for control over the activation threshold
-protocol are found in ***Sim*** within the “protocol” JSON Object ([S8 Text]()).
+***Sim***) ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). The parameters for control over the activation threshold
+protocol are found in ***Sim*** within the “protocol” JSON Object ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
 
 ###  1.3 Block threshold protocol
 
@@ -65,16 +65,16 @@ delivering the blocking waveform through the cuff. After a user-defined
 delay during the stimulation onset period, the protocol delivers a test
 pulse (or a train of pulses if the user chooses) where the user placed
 it (see “ind” parameter in ***Sim*** within the `“intracellular_stim”`
-JSON Object ([S8 Text]())), near the proximal end. The code checks for action
+JSON Object ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide))), near the proximal end. The code checks for action
 potentials near the distal end of the fiber (see `“ap_detect_location”`
-parameter in ***Sim*** within the “threshold” JSON Object ([S8 Text]())). If at least
+parameter in ***Sim*** within the “threshold” JSON Object ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide))). If at least
 one action potential is detected, then transmission of the test pulse
 occurred (i.e., the stimulation amplitude is below block threshold).
 However, the absence of an action potential indicates block (i.e., the
 stimulation amplitude is above block threshold). The pipeline uses a
 binary search algorithm to converge on the threshold amplitude. The
 parameters for control over the block threshold protocol are found in
-***Sim*** within the “protocol” JSON Object ([S8 Text]()).
+***Sim*** within the “protocol” JSON Object ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
 
 The user must be careful in setting the initial upper and lower bounds
 of the binary search for block thresholds. Especially for small diameter
@@ -86,4 +86,4 @@ using a stimulation amplitude sweep ([10]()).
 Alternatively, users may simulate the response of nerve fibers in
 response to extracellular stimulation for a user-specified set of
 amplitudes. The “protocol” JSON Object within ***Sim*** contains the set
-of amplitudes that the user would like to simulate ([S8 Text]()).
+of amplitudes that the user would like to simulate ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
