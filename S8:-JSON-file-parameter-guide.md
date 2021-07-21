@@ -1,14 +1,14 @@
-- [run.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#runjson)
-- [sample.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#samplejson)
-- [mock_sample.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#mock_samplejson)
-- [model.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#modeljson)
-- [sim.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#simjson)
-- [query_criteria.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#query_criteriajson)
-- [env.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#envjson)
-- [exceptions.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#exceptionsjson)
-- [materials.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#materialsjson)
-- [ci_peri_thickness.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#ci_peri_thicknessjson)
-- [mesh_dependent_model.json]()
+- [1.1 run.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#runjson)
+- [1.2 sample.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#samplejson)
+- [1.3 mock_sample.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#mock_samplejson)
+- [1.4 model.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#modeljson)
+- [1.5 sim.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#simjson)
+- [1.6 query_criteria.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#query_criteriajson)
+- [1.7 env.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#envjson)
+- [1.8 exceptions.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#exceptionsjson)
+- [1.9 materials.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#materialsjson)
+- [1.10 ci_peri_thickness.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#ci_peri_thicknessjson)
+- [1.11 mesh_dependent_model.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#mesh_dependent_modeljson)
 
 Notes:
 
@@ -37,7 +37,7 @@ The order of key-value pairs within a JSON Object does not matter.
 Saving/loading the file to/from memory is likely to reorder the contents
 of the file.
 
-### run.json
+### 1.1 run.json
 
 1.  Named file: `config/user/runs/<run_index>.json`
 
