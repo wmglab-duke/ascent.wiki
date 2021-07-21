@@ -23,12 +23,12 @@ Users must also download a text editor or integrated development environment (ID
 # 1.2 Installing ASCENT pipeline
 
 1. First, download or clone the SPARC ASCENT pipeline from [GitHub](https://github.com/wmglab-duke/ascent) to a desired location that will be referenced in step 3. Downloading is a much simpler process than cloning via Git, but does not easily allow for you to get the most recent updates/bug fixes, nor does it allow you to suggest new features/changes. If you are interested in either of these features, you should clone via Git rather than downloading.
-    * Downloading: Click the [download](https://gitlab.oit.duke.edu/wmglab/ascent/-/wikis/git_access) button on GitHub and choose the location to which you would like to save. Note that you will need to extract the files, as they will be downloaded in a compressed format. When presented with a choice of compression format, ".zip" is a safe choice that most computers will be able to extract.
+    * Downloading: Click the [download](https://github.com/wmglab-duke/ascent/archive/refs/heads/master.zip) button on GitHub and choose the location to which you would like to save. Note that you will need to extract the files, as they will be downloaded in a compressed format. When presented with a choice of compression format, ".zip" is a safe choice that most computers will be able to extract.
     * Cloning via Git:
-        1. You must first have an account with GitLab, and if you have been granted special permissions to the code repository, you must use the email address to which those permissions were granted.
-        2. If you have not already done so, add an SSH key to your account (see instructions for [GitLab](https://docs.gitlab.com/ee/ssh/)). This is a required standard authentication method.
-        3. In a Conda Miniconda command line environment, navigate to the location to where you would like to clone the code repository (see instructions for navigating the file system from the command line for [Mac or Linux](https://www.redhat.com/sysadmin/navigating-linux-filesystem) and [Windows](https://blogs.umass.edu/Techbytes/2014/11/14/file-navigation-with-windows-command-prompt/)).
-        4. Clone the repository (see instructions for [GitLab](https://docs.gitlab.com/ee/gitlab-basics/start-using-git.html)).
+        1. You must first have an account with GitHub, and if you have been granted special permissions to the code repository, you must use the email address to which those permissions were granted.
+        2. If you have not already done so, add an SSH key to your account (see instructions for [GitHub](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)). This is a required standard authentication method.
+        3. In a Miniconda command line environment, navigate to the location to where you would like to clone the code repository (see instructions for navigating the file system from the command line for [Mac or Linux](https://www.redhat.com/sysadmin/navigating-linux-filesystem) and [Windows](https://blogs.umass.edu/Techbytes/2014/11/14/file-navigation-with-windows-command-prompt/)).
+        4. Clone the repository (see instructions for [GitHub](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository-from-github)).
         5. For more information on using Git, check out the [official documentation](https://git-scm.com/doc).
 
 2. Next, install the Python dependencies:
