@@ -603,7 +603,7 @@ are populated. Required.
   - `“mode”`: The value (String) is the `“PopulateMode”` that tells the
     program which method to use to populate the nerve. Required.
     
-      - As listed in Enums, known `“PopulateModes”` include: 
+      - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known `“PopulateModes”` include: 
         
           - `“EXPLICIT”`: Populates the nerve with elliptical inners that
             are defined explicitly by the user.
@@ -797,7 +797,7 @@ are populated. Required.
   }
 }
 ```
-### model.json
+### 1.4 model.json
 
 1.  Named file:
     `samples/<sample_index>/models/<model_index>/model.json`
