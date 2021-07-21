@@ -19,7 +19,7 @@ at discrete times and/or locations.
 ###  1.1 Create fiber model 
 
 Based on the flag for “fiber\_type” set in ```launch.hoc``` (associated by a
-fiber type parameter in ```fiber_z.json``` and ```FiberGeometryMode``` ([S8 Text]())),
+fiber type parameter in ```fiber_z.json``` and ```FiberGeometryMode``` ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide))),
 ```Wrapper.hoc``` loads the corresponding template for defining fiber geometry
 discretization, i.e., ```“GeometryBuilder.hoc”``` for myelinated fibers and
 ```“cFiberBuilder.hoc”``` for unmyelinated fibers. For all fiber types, the
@@ -36,7 +36,7 @@ stimulation parameters are defined in ***Sim*** and are defined as
 parameters in NEURON within the ```launch.hoc``` file. The parameters in
 ***Sim*** control the pulse delay, pulse width, pulse repetition
 frequency, pulse amplitude, and node/section index of the intracellular
-stimulus ([S8 Text]()). For simulating activation thresholds, the intracellular
+stimulus ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). For simulating activation thresholds, the intracellular
 stimulation amplitude should be set to zero.
 
 ###  1.3 Extracellular stimulus
