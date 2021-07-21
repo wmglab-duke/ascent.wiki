@@ -1,4 +1,4 @@
-- [1.1 Configurable]()
+- [1.1 Configurable](https://github.com/wmglab-duke/ascent/wiki/S9:-Python-utility-classes#11-configurable)
   - [1.1.1 SetupMode]()
   - [1.1.2 ConfigKey]()
   - [1.1.3 Config]()
