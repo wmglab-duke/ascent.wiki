@@ -1,3 +1,7 @@
+- [1.1 IdentifierManager]()
+- [1.2 JSONio]()
+- [1.3 ModelSearcher]()
+
 ###  1.1 IdentifierManager
 
 In working with highly customized COMSOL FEMs, we found it convenient to
