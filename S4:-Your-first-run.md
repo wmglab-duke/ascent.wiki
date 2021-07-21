@@ -34,7 +34,7 @@ use indices that are consistent with the indices of ***Sample***,
     particular, change “sample” to match `<NAME>`, the
     `“scale_bar_length”` parameter for `s.tif` (i.e., length in microns
     of your scale bar, which is oriented horizontally), and
-    `“mask\_input”` in ***Sample*** accordingly ([S8 Text]()). You have now created
+    `“mask\_input”` in ***Sample*** accordingly ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). You have now created
     the directory for your first sample: `sample #<sample_index>`.
 
 3.  ***For each Model:*** User copies `model.json` from `config/templates/`
@@ -46,16 +46,16 @@ use indices that are consistent with the indices of ***Sample***,
         saves it as `config/system/cuffs/<preset_str>.json`.
     
     b.  The `<preset_str>.json` file name must be assigned to the
-        “preset” parameter in ***Model*** ([S8 Text]()).
+        “preset” parameter in ***Model*** ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
 
 4.  ***For each Sim:*** User copies `sim.json` from `config/templates/` to
     `config/user/sims/` as `<sim_index>.json` and edits its contents to
-    inform the NEURON simulations ([S8 Text]()).
+    inform the NEURON simulations ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
 
 5.  ***Run:*** User copies `run.json` from `config/templates/` to
     `config/user/runs/` as `<run_index>.json` and edits the indices for
     the created ***Sample***, ***Model(s)***, and ***Sim(s)***
-    configurations ([S8 Text]()).
+    configurations ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
 
 6.  The pipeline is run from the project path (i.e., the path to the
     root of the ASCENT pipeline, which is defined in
@@ -64,7 +64,7 @@ use indices that are consistent with the indices of ***Sample***,
     ***Run*** indices (if multiple ***Sample*** indices, one ***Run***
     for each). The pipeline outputs ready-to-submit NEURON simulations
     and associated ***Run file(s)*** to the `“ASCENT_NSIM_EXPORT_PATH”`
-    directory as defined in `config/system/env.json` ([S8 Text]()). NEURON simulations
+    directory as defined in `config/system/env.json` ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). NEURON simulations
     are run locally or submitted to a computer cluster with the command
     `“python submit.py <run indices>”` from the export directory.
 
