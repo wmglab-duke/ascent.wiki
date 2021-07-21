@@ -1,6 +1,6 @@
 - [1.1 Binary search](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols#11-binary-search)
 - [1.2 Activation threshold protocol](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols#12-activation-threshold-protocol)
-- [1.3 Block threshold protocol]()
+- [1.3 Block threshold protocol](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols#13-block-threshold-protocol)
 - [1.4 Response to set amplitudes]()
 
 Fiber response to electrical stimulation is computed by applying
