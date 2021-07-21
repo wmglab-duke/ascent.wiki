@@ -1,3 +1,8 @@
+- [1.1 Myelinated fiber models]()
+  - [1.1.1 MRG discrete diameter]()
+  - [1.1.2 MRG interpolated diameters]()
+- [1.2 Unmyelinated Fiber Models]()
+
 ### 1.1 Myelinated fiber models
 
 The `CreateAxon_Myel.hoc` file is loaded in `Wrapper.hoc` if the user
