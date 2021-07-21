@@ -3,7 +3,13 @@
 - [mock_sample.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#mock_samplejson)
 - [model.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#modeljson)
 - [sim.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#simjson)
-- [](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#modeljson)
+- [query_criteria.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#query_criteriajson)
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
 
 Notes:
 
