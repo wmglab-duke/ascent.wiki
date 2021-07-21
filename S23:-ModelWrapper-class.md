@@ -1,7 +1,7 @@
 The `ModelWrapper` class in Java takes inputs of the ASCENT_PROJECT_PATH
 (`env.json`, [S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files), [S8 Text]() ) and a list of ***Run*** paths. `ModelWrapper` contains a COMSOL
 “model” object, model source directory (String), model destination
-directory (String), an `“IdentifierManager”` ([S26 Text]()), and `HashMaps` with key-value
+directory (String), an `“IdentifierManager”` ([S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)), and `HashMaps` with key-value
 pairs linking COMSOL domains to unions of domains. `ModelWrapper` has
 accessor methods `getModel()` for retrieving the model object, `getRoot()`
 for retrieving the project path’s root String, and `getDest()` for
@@ -11,7 +11,7 @@ default saving destination String (`setDest()`).
 
 `ModelWrapper’s` `main()` method starts an instance of COMSOL and loads
 ***Run***, ***Sample***, ***Model***, and ***Sim*** configurations as
-JSON Objects into memory. We developed Java class `JSONio` ([S26 Text]()) for reading and
+JSON Objects into memory. We developed Java class `JSONio` ([S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)) for reading and
 writing JSON Objects to file.
 
 Since each ***Run*** contains a list of ***Model*** and ***Sim***
