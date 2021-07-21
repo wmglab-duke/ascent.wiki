@@ -41,7 +41,7 @@ fibers are placed in the nerve within the `“xy_parameters”` JSON Object
 in ***Sim***. In ***Sim***, the user may control the “plot” parameter
 (Boolean) in the “fibers” JSON Object to create a figure of fiber
 (x,y)-coordinates on the slide. Alternatively, the user may plot a
-Fibserset using the `plot_fiberset.py` script ([S33 Text]()).
+Fibserset using the `plot_fiberset.py` script ([S33 Text](https://github.com/wmglab-duke/ascent/wiki/S33:-Data-analysis-tools)).
 
 Fiberset’s private method `_generate_z()` defines the coordinates of the
 compartments of simulated fibers along the length of the nerve based on
