@@ -2,6 +2,8 @@
 
 Notes:
 
+See [S7 Text]() for a general overview of the contents and usage of each of the following JSON files used in ASCENT.
+
 `“//"` is not valid JSON syntax; comments are not possible in JSON.
 However, we sparingly used this notation in the JSON examples below to
 provide context or more information about the associated line. Each
@@ -66,7 +68,8 @@ of the file.
     "cuff_only": Boolean,
     "nerve_only": Boolean
   },
-  "local_avail_cpus": Integer  
+  "local_avail_cpus": Integer
+  "override_compiled_mods": Boolean
 }
 ```
 4.  Properties
@@ -89,8 +92,8 @@ simulation configuration indices (“***Sim***”). Required.
 pipeline to search for mesh matches for recycling a previously generated
 FEM mesh if set to true. If this property is not specified, the default
 behavior of the pipeline is false, meaning that it will not search for
-and recycle a mesh match (see `ModelSearcher` and
-`mesh_dependent_model.json`). Optional.
+and recycle a mesh match (see `ModelSearcher` ([S26 Text]()) and
+`mesh_dependent_model.json`) ([S7 Text](), [S8 Text]()). Optional.
 
 `“break_points”`: The value (Boolean) of each breakpoint results in the
 program terminating or continuing with the next ***Model*** index. In
