@@ -1,3 +1,15 @@
+const sidebarStyles = {
+  sidebar: {
+    width: 300
+  }
+};
+
+<Sidebar
+  styles={sidebarStyles}
+  // other sidebar props
+>
+</Sidebar>
+
 - [Home](https://github.com/wmglab-duke/ascent/wiki)
 - [S1 Metadata required to model an in vivo experiment using the ASCENT pipeline](https://github.com/wmglab-duke/ascent/wiki/S1:-Metadata-required-to-model-an-in-vivo-experiment-using-the-ASCENT-pipeline)
 - [S2 Installation](https://github.com/wmglab-duke/ascent/wiki/S2:-Installation)
