@@ -75,7 +75,7 @@ event of a raised exception.
 ###  1.3 Saveable
 
 Saveable is a simple Python class that, when inherited by a Python class
-(e.g., Sample and Simulation, described in [S13 Text]() and [S30 Text](), respectively) enables the class to save itself using
+(e.g., Sample and Simulation, described in [S13 Text]() and [S30 Text](https://github.com/wmglab-duke/ascent/wiki/S30:-Python-simulation-class), respectively) enables the class to save itself using
 Saveable’s `save()` method. Using `pickle.dump()`, the object is saved as a
 Python object to file at the location of the destination path, which is
 an input parameter to `save()`.
