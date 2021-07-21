@@ -157,7 +157,7 @@ defined.
 `“override_compiled_mods”`: The value (Boolean) indicates if the program will override previously compiled *.mod files (i.e. files defining channel mechanisms in NEURON) with each system call of submit.py. Optional, but if the key is omitted the program will not override previously compiled *.mod files.
 
 5.  Example:
-```json
+```
 {
   "submission_context": “cluster”,
   "sample": 62,
