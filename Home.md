@@ -1,8 +1,8 @@
 <div align="center">
-font-size: 40px;
+
 Welcome to the ASCENT Wiki!
 <p style="font-size:30px">This is a paragraph.</p>
-<p style="font-size:11px">This is another paragraph.</p>
+<font size="+2">This is bigger text.</font>
 </div>
 
 
