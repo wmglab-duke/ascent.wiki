@@ -28,7 +28,7 @@ z-coordinates along the length of the nerve are saved in `fibersets/`.
 Fiberset’s method `_generate_xy()` (first character being an underscore
 indicates intended for use only by the Fiberset class) defines the
 coordinates of simulated fibers in the cross section of the nerve
-according to the `“xy_parameters”` JSON Object in ***Sim*** ([S8 Text]()). The pipeline
+according to the `“xy_parameters”` JSON Object in ***Sim*** ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). The pipeline
 defines (x,y)-coordinates of the fibers in the nerve cross section
 according to the user’s selection of sampling rules (CENTROID,
 UNIFORM_DENSITY, UNIFORM_COUNT, and WHEEL); the pre-defined modes for
