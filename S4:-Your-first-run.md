@@ -11,7 +11,7 @@ use indices that are consistent with the indices of ***Sample***,
     must match “sample” parameter in ***Sample***) with binary masks of
     neural tissue boundaries using either:
     
-    a.  Segmented histology ([S11 Text]()), or
+    a.  Segmented histology ([S11 Text](https://github.com/wmglab-duke/ascent/wiki/S11:-Morphology-files)), or
     
     b.  Running the `mock_morphology_generator.py` script ([S12 Text](https://github.com/wmglab-duke/ascent/wiki/S12:-Python-MockSample-class-for-creating-binary-masks-of-nerve-morphology)).
         
