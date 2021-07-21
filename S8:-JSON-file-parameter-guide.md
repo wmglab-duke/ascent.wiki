@@ -12,7 +12,7 @@
 
 Notes:
 
-See [S7 Text]() for a general overview of the contents and usage of each of the following JSON files used in ASCENT.
+See [S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) for a general overview of the contents and usage of each of the following JSON files used in ASCENT.
 
 `“//"` is not valid JSON syntax; comments are not possible in JSON.
 However, we sparingly used this notation in the JSON examples below to
@@ -102,8 +102,8 @@ simulation configuration indices (“***Sim***”). Required.
 pipeline to search for mesh matches for recycling a previously generated
 FEM mesh if set to true. If this property is not specified, the default
 behavior of the pipeline is false, meaning that it will not search for
-and recycle a mesh match (see `ModelSearcher` ([S26 Text]()) and
-`mesh_dependent_model.json`) ([S7 Text](), [S8 Text]()). Optional.
+and recycle a mesh match (see `ModelSearcher` ([S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)) and
+`mesh_dependent_model.json`) ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files)). Optional.
 
 `“break_points”`: The value (Boolean) of each breakpoint results in the
 program terminating or continuing with the next ***Model*** index. In
@@ -130,7 +130,7 @@ keeping or deleting large COMSOL `*.mph` files for the `“debug_geom.mph”`,
 defined, the default behavior is true and the associated `*.mph` file is
 saved. If `“mesh.mph”` is saved, the file can later be used if another
 ***Model*** is a suitable “mesh match” and `“recycle_meshes”` is true
-(see `ModelSearcher`, `mesh_dependent_model.json`). If bases/ are saved, a
+(see `ModelSearcher` ([S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)), `mesh_dependent_model.json` ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files))). If bases/ are saved, a
 new ***Sim*** for a previously computed ***Sample*** and ***Model*** can
 be probed along new fibersets/ to create potentials/*.* Optional.
 
@@ -153,6 +153,8 @@ CPUs of their machine, such that at least one CPU is left for the
 machine to perform other processes. Optional, but if using submitting
 locally, the program will take all CPUs except 1 if this value is not
 defined.
+
+`“override_compiled_mods”`: The value (Boolean) indicates if the program will override previously compiled *.mod files (i.e. files defining channel mechanisms in NEURON) with each system call of submit.py. Optional, but if the key is omitted the program will not override previously compiled *.mod files.
 
 5.  Example:
 ```
@@ -183,17 +185,18 @@ defined.
     "cuff_only": false,
     "nerve_only": false
   },
-  "local_avail_cpus": 3  
+  "local_avail_cpus": 3
+  "override_compiled_mods": false  
 }
 ```
-### sample.json
+### 1.2 sample.json
 
 1.  Named file: `samples/<sample_index>/sample.json`
 
 2.  Purpose: Instructs the pipeline on which sample-specific input data
     and user-defined parameters to use for processing nerve sample
     morphology inputs in preparation for 3D representation of the sample
-    in the FEM (***Sample***).
+    in the FEM (***Sample***) ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files), [S14 Text](https://github.com/wmglab-duke/ascent/wiki/S14:-Creating-sample-specific-nerve-morphologies-in-COMSOL)).
 
 3.  Syntax: To declare this entity in
     `samples/<sample_index>/sample.json`, use the following syntax:
@@ -257,7 +260,7 @@ defined.
 
 `“sample”`: The value (String) of this property sets the sample
 name/identifier (e.g., “Rat1-1”) to relate to bookkeeping for input
-morphology files (Fig. 1). The value must match the directory name in
+morphology files (Fig 7). The value must match the directory name in
 `input/<NAME>/` that contains the input morphology files. Required.
 
 `“sex”`: The value (String) of this property assigns the sex of the
@@ -290,18 +293,18 @@ project. Required.
 
   - `“fascicles”`: The value (Double, units: micrometer) is the minimum
     distance required between boundaries of adjacent fascicles
-    (post-deformation, see Deformable). Required for samples with
+    (post-deformation, see Deformable in [S13 Text](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample))). Required for samples with
     multiple fascicles.
     
       - Note that this is a distinct parameter from
         `“min_fascicle_separation”` in `mock_sample.json`, which
         controls the minimum distance between fascicles in the binary
         image mask inputs to the pipeline, which is later deformed to
-        fit in the cuff electrode using Deformable.
+        fit in the cuff electrode using Deformable ([S13 Text](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample))).
 
   - `“nerve”`: The value (Double, units: micrometer) is the minimum
     distance required between the boundaries of a fascicle and the nerve
-    (post-deformation, see Deformable). Required if “nerve” in
+    (post-deformation, see Deformable in [S13 Text](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample))). Required if “nerve” in
     ***Sample*** is “PRESENT”.
 
 `“modes”`: 
@@ -310,7 +313,7 @@ project. Required.
     the program which segmented histology images to expect as inputs for
     fascicles. Required.
     
-      - As listed in Enums, modes include: 
+      - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), modes include: 
         
         1.  `“INNERS”`: Program expects segmented images of only inner
             fascicle boundaries.
@@ -327,7 +330,7 @@ project. Required.
     program if there is an outer nerve boundary (epineurium) segmented
     image to incorporate into the model. Required.
     
-      - As listed in Enums, known modes include:
+      - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known modes include:
         
         1.  `“PRESENT”`: Program expects a segmented image for a nerve
             (`n.tif`) to incorporate into the model. The value must be
@@ -345,7 +348,7 @@ project. Required.
     `“NOT_PRESENT”` then the `“DeformationMode”` (i.e., “deform”
     parameter) must be `“NONE”`. Required.
     
-      - As listed in Enums, known modes include:
+      - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known modes include:
         
         1.  `“NONE”`: The program does not deform the nerve when it is
             placed in the cuff electrode. In the pipeline’s current
@@ -366,7 +369,7 @@ project. Required.
     `“PerineuriumThicknessMode”` that tells the program which method to
     use to define perineurium thickness. Required.
     
-      - As listed in Enums, known `“PerineuriumThicknessModes”` include:
+      - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known `“PerineuriumThicknessModes”` include:
     
         1. `“MEASURED”`: The program determines the average thickness of the
           perineurium using the provided inner and outer boundaries (i.e.,
@@ -390,14 +393,14 @@ project. Required.
     (post-deformation) to use when “deform” is set to `“PHYSICS”`.
     Required.
     
-      - As listed in Enums, known `“ReshapeNerveModes”` include:
+      - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known `“ReshapeNerveModes”` include:
         
           - `“CIRCLE”`: The program creates a circular nerve boundary
             with a preserved cross-sectional area.
 
 `“morph_count”`: The value (Integer) can be used to set the number of
 intermediately deformed nerve traces between the `boundary_start` and
-`boundary_end` in Deformable if the `“DeformationMode”` is “PHYSCIS”. An
+`boundary_end` in Deformable ([S13 Text](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample))) if the `“DeformationMode”` is “PHYSCIS”. An
 excessively large number for `morph_count` will slow down the deformation
 process, though a number that is too small could result in fascicles
 “escaping” from the nerve. Optional; if not specified default value is
@@ -468,7 +471,7 @@ manually set these values. Automatically populated.
   }  
 }
 ```
-### mock\_sample.json
+### 1.3 mock\_sample.json
 
 1.  Named file: `config/user/<mock_sample_index>.json`
 
