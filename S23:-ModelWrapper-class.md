@@ -1,5 +1,5 @@
 The `ModelWrapper` class in Java takes inputs of the ASCENT_PROJECT_PATH
-(`env.json`, [S7 Text](), [S8 Text]() ) and a list of ***Run*** paths. `ModelWrapper` contains a COMSOL
+(`env.json`, [S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files), [S8 Text]() ) and a list of ***Run*** paths. `ModelWrapper` contains a COMSOL
 “model” object, model source directory (String), model destination
 directory (String), an `“IdentifierManager”` ([S26 Text]()), and `HashMaps` with key-value
 pairs linking COMSOL domains to unions of domains. `ModelWrapper` has
