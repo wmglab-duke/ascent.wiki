@@ -6,10 +6,9 @@
 - [query_criteria.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#query_criteriajson)
 - [env.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#envjson)
 - [exceptions.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#exceptionsjson)
-- [materials.json]()
+- [materials.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#materialsjson)
 - [ci_peri_thickness.json]()
-- []()
-- []()
+- [mesh_dependent_model.json]()
 
 Notes:
 
