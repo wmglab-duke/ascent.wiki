@@ -288,4 +288,4 @@ Boolean indicating true if the parameter value must match between two
 ***Model*** configurations to recycle a mesh, or false if a different
 parameter value would not prohibit a mesh be reused. The
 `mesh_dependent_model.json` file is used by our `ModelSearcher` Java
-utility class  ([S26 Text]()).
+utility class  ([S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)).
