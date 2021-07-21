@@ -1,6 +1,6 @@
 - [1.1 Configurable](https://github.com/wmglab-duke/ascent/wiki/S9:-Python-utility-classes#11-configurable)
   - [1.1.1 SetupMode](https://github.com/wmglab-duke/ascent/wiki/S9:-Python-utility-classes#111-setupmode-from-enums-s6-text)
-  - [1.1.2 ConfigKey]()
+  - [1.1.2 ConfigKey](https://github.com/wmglab-duke/ascent/wiki/S9:-Python-utility-classes#112-configkey-from-enums-s6-text)
   - [1.1.3 Config]()
   - [1.1.4 Example use of Configurable]()
 - [1.2 Exceptionable]()
