@@ -1,11 +1,11 @@
-### 1.1.1 Myelinated fiber models
+### 1.1 Myelinated fiber models
 
 The `CreateAxon_Myel.hoc` file is loaded in `Wrapper.hoc` if the user
 chooses either `“MRG_DISCRETE”` or `“MRG_INTERPOLATION”`. The length of
 each section in NEURON varies depending on both the diameter and the
 “FiberGeometry” mode chosen in ***Sim***.
 
-### 1.1.2 MRG discrete diameter (as previously published)
+#### 1.1.1 MRG discrete diameter (as previously published)
 
 The “FiberGeometry” mode `“MRG_DISCRETE”` in ***Sim*** instructs the
 program to simulate a double cable structure for mammalian myelinated
@@ -20,7 +20,7 @@ the index of the discrete diameter in “diameters”. The parameters are
 used by the Fiberset class to create `fibersets/` (i.e., coordinates to
 probe `potentials/` from COMSOL) for MRG fibers.
 
-### 1.1.3 MRG interpolated diameters
+#### 1.1.2 MRG interpolated diameters
 
 The “FiberGeometry” mode `“MRG_INTERPOLATION”` in ***Sim*** instructs the
 program to simulate a double cable structure for mammalian myelinated
