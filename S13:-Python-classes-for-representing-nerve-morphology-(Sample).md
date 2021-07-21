@@ -66,8 +66,8 @@ Lastly, Trace has a few utility methods:
 
   - `plot()`: Plots the Trace using formatting options (i.e., using the
     `plt.plot` format, see [Matplotlib
-    documentation](https://matplotlib.org/contents.html)
-    (<https://matplotlib.org/contents.html>) for details).
+    documentation](https://matplotlib.org/contents.html) 
+    for details).
 
   - `deepcopy()`: Fully copy of an instance of Trace (i.e., copy data, not
     just a reference/pointer to original instance).
@@ -75,7 +75,7 @@ Lastly, Trace has a few utility methods:
   - `write()`: Writes the Trace data to the provided file format
     (currently, only COMSOL’s
     [sectionwise](https://www.comsol.com/fileformats) format
-    (<https://www.comsol.com/fileformats>—ASCII with .txt extension
+    —ASCII with .txt extension
     containing column vectors for x- and y-coordinates—is supported).
 
 ###  1.2 Nerve
@@ -129,7 +129,7 @@ Additionally, Fascicle has a `write()` method which saves a Fascicle’s
 inner (one or many) and outer Traces to files that later serve as inputs
 for COMSOL to define material boundaries in a nerve cross section
 ([sectionwise file format](https://www.comsol.com/fileformats)
-(<https://www.comsol.com/fileformats>), i.e., ASCII with `.txt` extension
+, i.e., ASCII with `.txt` extension
 containing column vectors for x- and y-coordinates). Lastly, Fascicle
 has a `morphology_data()` method which uses Trace’s `area()` and `ellipse()`
 methods to return the area and the best-fit ellipse centroid, axes, and
@@ -189,7 +189,7 @@ The Slide class validates, manipulates, and writes its contents.
 
 *Note that the sample data hierarchy can contain more than
 a single Slide instance (the default being 0 as the cassette index and 0
-as the section index, hence the 0/0 seen in [S3 Text](https://github.com/wmglab-duke/ascent/wiki/S03:-ASCENT-data-hierarchy) Figure A) even though
+as the section index, hence the 0/0 seen in [S3 Text](https://github.com/wmglab-duke/ascent/wiki/S3:-ASCENT-data-hierarchy) Figure A) even though
 the pipeline data processing assumes that only a single Slide exists.
 This will allow the current data hierarchy to be backwards compatible if
 multi-Slide samples are processed in the future.*
@@ -209,7 +209,7 @@ interact with this class.
 ###  1.6 Sample
 
 The Sample class is initialized within Runner’s `run()` method by loading
-***Sample*** and ***Run*** configurations ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S07:-JSON-configuration-files), [S8 Text]()). First, Sample’s
+***Sample*** and ***Run*** configurations ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files), [S8 Text]()). First, Sample’s
 `build_file_structure()` method creates directories in `samples/` and
 populates them with the user’s file inputs from `input/<NAME>/;` the
 images are copied over for subsequent processing, as well as for
