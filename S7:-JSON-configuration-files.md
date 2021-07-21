@@ -1,3 +1,18 @@
+- [1.1 User configuration files]()
+  - [1.1.1 run.json]()
+  - [1.1.2 sample.json]()
+  - [1.1.3 mock_sample.json]()
+  - [1.1.4 model.json]()
+  - [1.1.5 sim.json]()
+  - [1.1.6 query_criteria.json]()
+- [1.2 config/system/]()
+  - [1.2.1 env.json]()
+  - [1.2.2 exceptions.json]()
+  - [1.2.3 materials.json]()
+  - [1.2.4 fiber_z.json]()
+  - [1.2.5 ci\_perineurium\_thickness.json]()
+  - [1.2.6 mesh\_dependent\_model.json]()
+
 We store parameters in JSON configuration files because the JSON format
 is accessible, readable, and well-documented for metadata interchange.
 The configuration files inform the pipeline in its operations and
