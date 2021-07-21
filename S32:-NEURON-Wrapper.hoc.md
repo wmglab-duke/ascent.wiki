@@ -3,7 +3,7 @@
 - [1.3 Extracellular stimulus]()
 - [1.4 Recording]()
 - [1.5 RunSim]()
-- [1.6 FindThresh]()
+- [1.6 FindThresh](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc#16-findthresh)
 - [1.7 Save outputs to file](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc#17-save-outputs-to-file)
 
 The ```Wrapper.hoc``` file coordinates all program operations to create a
