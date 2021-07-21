@@ -62,7 +62,7 @@ If the user would like to rotate the cuff from beyond this position, they may se
 `“add_ang”` parameter in ***Model*** ([S8 Text]()). The user may override the
 default “AUTO” rotation of the cuff on the nerve by adding an
 orientation mask (`a.tif`) to align a certain surface of the nerve sample
-with the cuff’s center ([S11 Text]()). `“AUTO_ROTATION_MIN_CIRCLE_BOUNDARY”`
+with the cuff’s center ([S11 Text](https://github.com/wmglab-duke/ascent/wiki/S11:-Morphology-files)). `“AUTO_ROTATION_MIN_CIRCLE_BOUNDARY”`
 `CuffShiftMode` moves the cuff toward the nerve until the nerve’s minimum
 radius enclosing circle is within the distance of the
 `“thk_medium_gap_internal”` parameter for the cuff.
