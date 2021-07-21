@@ -1,7 +1,7 @@
--[run.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#runjson)
--[sample.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#samplejson)
--[]()
--[]()
+- [run.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#runjson)
+- [sample.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#samplejson)
+- []()
+- []()
 
 Notes:
 
