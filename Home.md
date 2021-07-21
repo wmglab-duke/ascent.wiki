@@ -10,6 +10,16 @@
 <strong>Big?</strong>
 <span style=“color:green;”> text goes here</span>
 -! Warning !-
+<h2>
+
+```diff
+- red
++ green
+! orange
+# gray
+```
+
+</h2>
 
 
 <span style="font-size:30px"> text goes here</span>
