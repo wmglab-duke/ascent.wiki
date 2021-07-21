@@ -5,6 +5,8 @@
 
 <font size="+2">This is bigger text.</font>
 </div>
+<font size="+2">This is bigger text.</font>
+<p style="font-size:30px">This is a paragraph.</p>
 
 
 
