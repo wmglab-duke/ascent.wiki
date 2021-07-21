@@ -50,7 +50,7 @@ of the file.
 
 3.  Syntax: To declare this entity in `config/user/runs/`, use the
     following syntax:
-```
+```json
 {
   "submission_context": String,  
   "sample": Integer, // note, only one value here!  
