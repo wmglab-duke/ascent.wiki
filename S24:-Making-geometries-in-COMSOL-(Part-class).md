@@ -27,7 +27,7 @@ Primitive, Wire Contact Primitive, Circle Contact Primitive, and
 Rectangular Contact Primitive), cuff insulation (e.g., Tube Cuff), cuff
 fill (e.g., saline, mineral oil), and specific interactions of a cuff
 insulator and electrode contact (e.g., LivaNova-inspired helical coil)
-([S16 Text]()).
+([S16 Text](https://github.com/wmglab-duke/ascent/wiki/S16:-Library-of-part-primitives-for-electrode-contacts-and-cuffs)).
 
 ###  1.3 Part Instances
 
