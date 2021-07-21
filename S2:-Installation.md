@@ -23,7 +23,7 @@ Users must also download a text editor or integrated development environment (ID
 # 1.2 Installing ASCENT pipeline
 
 1. First, download or clone the SPARC ASCENT pipeline from [GitHub](https://github.com/wmglab-duke/ascent) to a desired location that will be referenced in step 3. Downloading is a much simpler process than cloning via Git, but does not easily allow for you to get the most recent updates/bug fixes, nor does it allow you to suggest new features/changes. If you are interested in either of these features, you should clone via Git rather than downloading.
-    * Downloading: Click the [download](https://gitlab.oit.duke.edu/wmglab/ascent/-/wikis/git_access) button on GitLab and choose the location to which you would like to save. Note that you will need to extract the files, as they will be downloaded in a compressed format. When presented with a choice of compression format, ".zip" is a safe choice that most computers will be able to extract.
+    * Downloading: Click the [download](https://gitlab.oit.duke.edu/wmglab/ascent/-/wikis/git_access) button on GitHub and choose the location to which you would like to save. Note that you will need to extract the files, as they will be downloaded in a compressed format. When presented with a choice of compression format, ".zip" is a safe choice that most computers will be able to extract.
     * Cloning via Git:
         1. You must first have an account with GitLab, and if you have been granted special permissions to the code repository, you must use the email address to which those permissions were granted.
         2. If you have not already done so, add an SSH key to your account (see instructions for [GitLab](https://docs.gitlab.com/ee/ssh/)). This is a required standard authentication method.
