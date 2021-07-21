@@ -29,7 +29,7 @@ For “naïve” `CuffShiftModes` (i.e.,
 `“NAÏVE_ROTATION_MIN_CIRCLE_BOUNDARY”,
 “NAÏVE_ROTATION_TRACE_BOUNDARY”`) the cuff is placed on the nerve
 with rotation according to the parameters used to instantiate the cuff
-from part primitives ([S16 Text](https://github.com/wmglab-duke/ascent/wiki/S16:-Library-of-part-primitives-for-electrode-contacts-and-cuffs), [S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S18 Text]()). If the user would like to rotate the cuff from
+from part primitives ([S16 Text](https://github.com/wmglab-duke/ascent/wiki/S16:-Library-of-part-primitives-for-electrode-contacts-and-cuffs), [S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S18 Text](https://github.com/wmglab-duke/ascent/wiki/S18:-Creating-new-part-primitives)). If the user would like to rotate the cuff from
 beyond this position, they may set the `“add_ang”` parameter in
 ***Model*** ([S8 Text]()). For naïve `CuffShiftModes`, the cuff is shifted along the
 vector from (0,0) in the direction of the `“angle_to_contacts_deg”`
