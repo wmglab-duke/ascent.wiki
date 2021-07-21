@@ -1,3 +1,11 @@
+- [1.1 Trace]()
+- [1.2 Nerve]()
+- [1.3 Fascicle]()
+- [1.4 Slide]()
+- [1.5 Map]()
+- [1.6 Sample]()
+- [1.7 Deformable]()
+
 The nerve cross section includes the outer nerve trace (if present; not
 required for monofascicular nerves) and, for each fascicle, either a
 single “inner” perineurium trace or both “inner” and “outer” perineurium
