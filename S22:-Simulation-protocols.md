@@ -76,7 +76,7 @@ of the binary search for block thresholds. Especially for small diameter
 myelinated fibers, users must be aware of and check for re-excitation
 using a stimulation amplitude sweep ([10]()).
 
-###  1.3 Response to set amplitudes
+###  1.4 Response to set amplitudes
 
 Alternatively, users may simulate the response of nerve fibers in
 response to extracellular stimulation for a user-specified set of
