@@ -12,7 +12,7 @@ We use `IdentifierManagers` to name and keep track of identifier labels
 within a `PartPrimitive`. `IdentifierManagers` assigning tags for products
 of individual operations to a unique “pseudonym” in
 [HashMaps](https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html)
-(<https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html>) as
+ as
 a key-value pair. Additionally, we assign resulting selections
 (`“csel<#>”`) to meaningful unique pseudonyms to later assign to
 meshes, materials, or boundary conditions.
@@ -73,7 +73,7 @@ Specifically, this class compares ***Model*** configurations to
 determine if their parameters are compatible to repurpose the geometry
 and mesh from a previously generated COMSOL model using the `meshMatch()`
 method. The `meshMatch()` method takes the inputs of a reference JSON
-(i.e., `config/templates/mesh_dependent_model.json`, see [S7 Text]() and [S8 Text]()) containing
+(i.e., `config/templates/mesh_dependent_model.json`, see [S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S8 Text]()) containing
 conditions for compatibility and a JSON Object for each of two
 ***Model*** configurations to compare. The parameter keys correspond
 one-to-one in ***Model*** and `mesh_dependent_model.json`. However, in
