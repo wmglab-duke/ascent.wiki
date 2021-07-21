@@ -1,7 +1,11 @@
+- [1.1 Monofascicular rat nerve model]()
+- [1.2 Multifascicular dummy nerve model]()
+- [1.3 Multifascicular human nerve model]()
+
 We designed test simulations to verify ASCENT’s activation thresholds.
 The verifications were performed by The Foundation for Research
 Technologies in Society (IT’IS) with the
-[Sim4Life](https://zmt.swiss/sim4life/) (<https://zmt.swiss/sim4life/>)
+[Sim4Life](https://zmt.swiss/sim4life/)
 (Zurich, Switzerland) simulation platform. Running the following
 simulations required modification of the Sim4Life solver to implement
 the required electrical anisotropy of tissue conductivities and the
@@ -127,7 +131,7 @@ fibers, demonstrating strong agreement (Figure C).
 
 Figure C. Comparison of activation thresholds for the rat cervical vagus nerve implementation in ASCENT and Sim4Life.
 
-### 1.2 Multifascicular Dummy Nerve Model
+### 1.2 Multifascicular dummy nerve model
 
 We validated activation thresholds for fibers seeded in a
 multifascicular dummy nerve instrumented with a bipolar cuff electrode
@@ -151,7 +155,7 @@ Between the ASCENT and IT’IS implementations, there was less than a 3%
 difference in threshold to a single 100 µs duration monophasic
 rectangular pulse.
 
-### 1.3 Multifascicular Human Nerve Model
+### 1.3 Multifascicular human nerve model
 
 We validated activation thresholds for fibers seeded in a
 multifascicular human cervical vagus nerve instrumented with a LivaNova
