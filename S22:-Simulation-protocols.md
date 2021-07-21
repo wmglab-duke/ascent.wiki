@@ -1,3 +1,8 @@
+- [1.1 Binary search]()
+- [1.2 Activation threshold protocol]()
+- [1.3 Block threshold protocol]()
+- [1.4 Response to set amplitudes]()
+
 Fiber response to electrical stimulation is computed by applying
 electric potentials along the length of a fiber from COMSOL as a
 time-varying signal in NEURON. The stimulation waveform, saved in a
