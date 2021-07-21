@@ -31,7 +31,7 @@ For “naïve” `CuffShiftModes` (i.e.,
 with rotation according to the parameters used to instantiate the cuff
 from part primitives ([S16 Text](https://github.com/wmglab-duke/ascent/wiki/S16:-Library-of-part-primitives-for-electrode-contacts-and-cuffs), [S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S18 Text](https://github.com/wmglab-duke/ascent/wiki/S18:-Creating-new-part-primitives)). If the user would like to rotate the cuff from
 beyond this position, they may set the `“add_ang”` parameter in
-***Model*** ([S8 Text]()). For naïve `CuffShiftModes`, the cuff is shifted along the
+***Model*** ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). For naïve `CuffShiftModes`, the cuff is shifted along the
 vector from (0,0) in the direction of the `“angle_to_contacts_deg”`
 parameter in the “preset” JSON file.
 `“NAÏVE_ROTATION_MIN_CIRCLE_BOUNDARY”` `CuffShiftMode` moves the cuff
@@ -59,7 +59,7 @@ nerve to make (0,0), the center of the cuff, and ***Sample’s***
 method, which calculates the area and centroid of each inner and then
 averages the inners’ centroids weighted by each inner’s area) colinear.
 If the user would like to rotate the cuff from beyond this position, they may set the
-`“add_ang”` parameter in ***Model*** ([S8 Text]()). The user may override the
+`“add_ang”` parameter in ***Model*** ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). The user may override the
 default “AUTO” rotation of the cuff on the nerve by adding an
 orientation mask (`a.tif`) to align a certain surface of the nerve sample
 with the cuff’s center ([S11 Text](https://github.com/wmglab-duke/ascent/wiki/S11:-Morphology-files)). `“AUTO_ROTATION_MIN_CIRCLE_BOUNDARY”`
