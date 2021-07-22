@@ -1,6 +1,6 @@
 <br/><br/>
 <div align="center">
-Welcome to the ASCENT Wiki!
+### Welcome to the ASCENT Wiki!
 
 Please check out the associated [publication](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009285) in PLOS Computational Biology!
 </div>
