@@ -3,6 +3,7 @@
 - [1.3 ModelWrapper.addCuffPartMaterialAssignment()](https://github.com/wmglab-duke/ascent/wiki/S27:-Defining-and-assigning-materials-in-COMSOL#13-modelwrapperaddcuffpartmaterialassignment)
 - [1.4 ModelWrapper.addCuffPartMaterialAssignments()](https://github.com/wmglab-duke/ascent/wiki/S27:-Defining-and-assigning-materials-in-COMSOL#14-modelwrapperaddcuffpartmaterialassignments)
 - [1.5 Adding and assigning default material properties](https://github.com/wmglab-duke/ascent/wiki/S27:-Defining-and-assigning-materials-in-COMSOL#15-adding-and-assigning-default-material-properties)
+- [1.6 References](https://github.com/wmglab-duke/ascent/wiki/S27:-Defining-and-assigning-materials-in-COMSOL#16-references)
 
 Materials are defined in the COMSOL “Materials” node for each material
 “function” indicated in the “preset” cuff configuration file (i.e.,
@@ -90,7 +91,7 @@ the stimulation frequency are calculated in Runner’s
 `compute_electrical_parameters()` method and saved to ***Model*** before
 the handoff() method is called. Our pipeline supports calculation of the
 frequency-dependent conductivity of the perineurium based on
-measurements from the frog sciatic nerve ([57](https://github.com/wmglab-duke/ascent/wiki/References)) using the
+measurements from the frog sciatic nerve \[1\] using the
 `rho_weerasuriya()` method in the Python Waveform class. See Fig. 2 for
 identification of tissue types in a compound nerve cross section (i.e.,
 epineurium, perineurium, endoneurium).
@@ -99,12 +100,25 @@ Table A. Default material conductivities.
 
 | **Material**  | **Conductivity**             | **References**         |
 | ------------- | ---------------------------- | ---------------------- |
-| silicone      | 10^-12 \[S/m\]               | ([24](https://github.com/wmglab-duke/ascent/wiki/References))                 |
-| platinum      | 9.43 ⨉ 10^6 \[S/m\]          | ([25](https://github.com/wmglab-duke/ascent/wiki/References))                 |
-| endoneurium   | {1/6, 1/6, 1/1.75} \[S/m\]   | ([26,27](https://github.com/wmglab-duke/ascent/wiki/References))       |
-| epineurium    | 1/6.3 \[S/m\]                | ([10,28,59](https://github.com/wmglab-duke/ascent/wiki/References)) |
-| muscle        | {0.086, 0.086, 0.35} \[S/m\] | ([29](https://github.com/wmglab-duke/ascent/wiki/References))             |
-| fat           | 1/30 \[S/m\]                 | ([30](https://github.com/wmglab-duke/ascent/wiki/References))             |
-| encapsulation | 1/6.3 \[S/m\]                | ([28](https://github.com/wmglab-duke/ascent/wiki/References))                 |
-| saline        | 1.76 \[S/m\]                 | ([31](https://github.com/wmglab-duke/ascent/wiki/References))                 |
-| perineurium   | 1/1149 \[S/m\]               | ([27,57](https://github.com/wmglab-duke/ascent/wiki/References))           |
+| silicone      | 10^-12 \[S/m\]               | \[2\]                 |
+| platinum      | 9.43 ⨉ 10^6 \[S/m\]          | \[3\]                 |
+| endoneurium   | {1/6, 1/6, 1/1.75} \[S/m\]   | \[4,5\]       |
+| epineurium    | 1/6.3 \[S/m\]                | \[6-8\] |
+| muscle        | {0.086, 0.086, 0.35} \[S/m\] | \[9\]             |
+| fat           | 1/30 \[S/m\]                 | \[10\]             |
+| encapsulation | 1/6.3 \[S/m\]                | \[7\]                 |
+| saline        | 1.76 \[S/m\]                 | \[11\]                |
+| perineurium   | 1/1149 \[S/m\]               | \[1,5\]           |
+
+### 1.6 References
+1. Weerasuriya A, Spangler RA, Rapoport SI, Taylor RE. AC impedance of the perineurium of the frog sciatic nerve. Biophys J. 1984 Aug;46(2):167–74. 
+2. 	Callister WD, Rethwisch DG. Fundamentals of Material Science and Engineering An Integrated Approach. In: Fundamentals Of Material Science and Engineering An Intergrated Approach. 2012. 
+3. 	de Podesta M, Laboratory NP, UK. Understanding the Properties of Matter. Understanding the Properties of Matter. 1996. 
+4. 	Ranck JB, BeMent SL. The specific impedance of the dorsal columns of cat: An anisotropic medium. Exp Neurol [Internet]. 1965 Apr 1 [cited 2020 Apr 20];11(4):451–63. Available from: https://www.sciencedirect.com/science/article/abs/pii/0014488665900592
+5. 	Pelot NA, Behrend CE, Grill WM. On the parameters used in finite element modeling of compound peripheral nerves. J Neural Eng [Internet]. 2019;16(1):16007. Available from: http://dx.doi.org/10.1088/1741-2552/aaeb0c
+6. 	Stolinski C. Structure and composition of the outer connective tissue sheaths of peripheral nerve. J Anat [Internet]. 1995 Feb;186 ( Pt 1(Pt 1):123–30. Available from: https://pubmed.ncbi.nlm.nih.gov/7649808
+7. 	Grill WM, Mortimer TJ. Electrical properties of implant encapsulation tissue. Ann Biomed Eng [Internet]. 1994;22(1):23–33. Available from: https://doi.org/10.1007/BF02368219
+8. 	Pelot NA, Behrend CE, Grill WM. Modeling the response of small myelinated axons in a compound nerve to kilohertz  frequency signals. J Neural Eng. 2017 Aug;14(4):46022. 
+9. 	Gielen FLH, Wallinga-de Jonge W, Boon KL. Electrical conductivity of skeletal muscle tissue: Experimental results from different musclesin vivo. Med Biol Eng Comput [Internet]. 1984;22(6):569–77. Available from: https://doi.org/10.1007/BF02443872
+10. 	Geddes LA, Baker LE. The specific resistance of biological material—A compendium of data for the biomedical engineer and physiologist. Med Biol Eng [Internet]. 1967;5(3):271–93. Available from: https://doi.org/10.1007/BF02474537
+11. 	Horch K. Neuroprosthetics: Theory and practice: Second edition. Neuroprosthetics: Theory and Practice: Second Edition. 2017. 1–925 p. 
