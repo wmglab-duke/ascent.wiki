@@ -23,7 +23,7 @@ physics properties.
 #### 1.1.1.1 Fascicles
 
 ASCENT uses CAD [sectionwise](https://www.comsol.com/fileformats)
-(<https://www.comsol.com/fileformats>) files (i.e., ASCII with `.txt`
+ files (i.e., ASCII with `.txt`
 extension containing column vectors for x- and y-coordinates) created by
 the Python Sample class to define fascicle tissue boundaries in COMSOL.
 
