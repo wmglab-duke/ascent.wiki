@@ -1,3 +1,5 @@
+### 1.1 Convergence analysis example
+
 \*Note: The following convergence analysis was performed for a rat
 cervical vagus nerve and is provided as an illustrative example.
 
@@ -42,9 +44,12 @@ model axons using the previously found model radius and mesh density to
 ensure that the model length incorporated enough nodes
 of Ranvier for convergence of threshold for all native fiber diameters.
 A conservative estimate for the largest myelinated fiber diameter found
-in the cervical level of a rat vagus nerve is 10 µm ([60](https://github.com/wmglab-duke/ascent/wiki/References)). The largest
+in the cervical level of a rat vagus nerve is 10 µm \[1\]. The largest
 diameter nerve fiber native to this region is of interest in our
 convergence studies because it will have the fewest number of nodes per
 unit length (based on INL=100\*D). We found that the FEM length needed
 to be longer for 10 µm diameter myelinated fibers (12.5 mm) than 2 µm
 diameter myelinated fibers (6.25 mm).
+
+### 1.2 References
+1. Licursi de Alcântara AC, Salgado HC, Sassoli Fazan VP. Morphology and morphometry of the vagus nerve in male and female spontaneously  hypertensive rats. Brain Res. 2008 Mar;1197:170–80. 
