@@ -1,5 +1,5 @@
 We collected and measured images of 200, 300, and 400 µm Micro-Leads
-Neuro cuffs (Somerville, MA) (Figure A, Table A).
+Neuro cuffs (Somerville, MA) (Figure A and Table A).
 
 ![Inline image](uploads/31a429e9458ddd4b07295fe678ea8d97/Picture17.jpg)
 
@@ -72,7 +72,7 @@ Table A. Cuff measurements (units: micrometer) for 200, 300, and 400 µm inner d
 
 We also collected and measured images of 100 µm Micro-Leads cuffs, which
 had a different cross section from the larger diameter cuffs, and are
-therefore reported separately (Figure B, Table B).
+therefore reported separately (Figure B and Table B).
 
 ![Inline image](uploads/747bd48c061bdcb72a15ec008a31009c/Picture18.jpg)
 
