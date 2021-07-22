@@ -35,4 +35,4 @@
 - [S34 Convergence analysis example](https://github.com/wmglab-duke/ascent/wiki/S34:-Convergence-analysis-example)
 - [S35 Sim4Life validation](https://github.com/wmglab-duke/ascent/wiki/S35:-Sim4Life-validation)
 - [S36 Comparison of MRG fit to Bucksot 2019](https://github.com/wmglab-duke/ascent/wiki/S36:-Comparison-of-MRG-fit-to-Bucksot-2019)
-- [References](https://github.com/wmglab-duke/ascent/wiki/Manuscript-References)
+- [Manuscript References](https://github.com/wmglab-duke/ascent/wiki/Manuscript-References)
