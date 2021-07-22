@@ -1,5 +1,6 @@
+### 1.1 ModelWrapper
 The `ModelWrapper` class in Java takes inputs of the ASCENT_PROJECT_PATH
-(`env.json`, [S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files), [S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)) and a list of ***Run*** paths. `ModelWrapper` contains a COMSOL
+(`env.json`, [S7](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S8](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide) Text) and a list of ***Run*** paths. `ModelWrapper` contains a COMSOL
 “model” object, model source directory (String), model destination
 directory (String), an `“IdentifierManager”` ([S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)), and `HashMaps` with key-value
 pairs linking COMSOL domains to unions of domains. `ModelWrapper` has
@@ -23,7 +24,7 @@ geometry, mesh, assign boundary conditions and physics, and solve. The
 resulting FEM potentials are obtained for 1 mA applied to one of the
 electrode contacts while the electric potential on the other contacts is
 floating (i.e., condition of continuity); this is repeated for each
-contact to define the “bases” of the solution space ([32]()). For each
+contact to define the “bases” of the solution space \[1\]. For each
 ***Sim***, the program then creates a superposition of the “bases” for
 extracellular potentials at the coordinates defined in `fibersets/` and
 `ss_coords/` (i.e., the coordinates along the length of the nerve used to
@@ -38,3 +39,6 @@ specific fiber models), and NEURON simulations for any remaining
 fails. For each ***Model***, the program appends a Boolean to
 `“models_exit_status”` in ***Run*** (true if successful, false if not
 successful).
+
+### 1.2 References
+1. Pelot NA, Thio BJ, Grill WM. Modeling Current Sources for Neural Stimulation in COMSOL. Front Comput Neurosci [Internet]. 2018;12:40. Available from: https://www.frontiersin.org/article/10.3389/fncom.2018.00040
