@@ -65,7 +65,7 @@ path/file name, and change the file type to “Model File for Java
 With the text editor of your choice, open the newly created `*.java`
 file. Toward the bottom of the file, the operations you just performed
 in COMSOL are contained in a block of code. Performing a `“Command+F”` (on
-Mac) or `“Control+F”` on Windows for your new part primitive’s name that
+Mac) or `“Control+F”` (on Windows) for your new part primitive’s name that
 you gave in the GUI (from step 1) should take you to the first line of
 the code block of interest, which looks like:
 
@@ -116,7 +116,7 @@ model.geom(id).selection().create(im.next(“csel”, cselLabel),
 
   - The lines that follow the Cumulative Selection labeling add the
     geometry features of the COMSOL part which COMSOL has also
-    conveniently exported for you in the `*.java` file. Look at [S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes) for an explanation of our Java
+    conveniently exported for you in the `*.java` file. See [S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes) for an explanation of our Java
     `IdentifierManager` utility class that we created to abstract away from COMSOL’s
     indexing system to improve code readability. Our `“IdentifierManager”`
     class enables the user to access previously defined selection tags
