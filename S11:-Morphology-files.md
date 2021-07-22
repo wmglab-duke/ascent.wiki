@@ -46,7 +46,7 @@ monofascicular, `i.tif`, `o.tif`, or `c.tif`). By default, the 0º position of
 our cuffs correspond with the coordinate halfway along the arc length of
 the cuff inner diameter while the circular portion of a cuff’s diameter
 is centered at the origin (`“angle_to_contacts_deg”` in a “preset”
-cuff’s JSON file, and ([S17](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives) and [S19](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve) Text)). If `a.tif` is provided, other cuff rotation methods
+cuff’s JSON file, and [S17](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives) and [S19](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve) Text). If `a.tif` is provided, other cuff rotation methods
 (`“cuff_shift”` in ***Model***, which calculate `“pos_ang”`) are
 overridden.
 
