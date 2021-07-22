@@ -10,10 +10,11 @@
 - [1.10 Waveform](https://github.com/wmglab-duke/ascent/wiki/S5:-Template-for-methods-reporting#110-waveform)
 - [1.11 NEURON Simulations](https://github.com/wmglab-duke/ascent/wiki/S5:-Template-for-methods-reporting#111-neuron-simulations)
 - [1.12 Analysis](https://github.com/wmglab-duke/ascent/wiki/S5:-Template-for-methods-reporting#112-analysis)
+- [1.13 References](https://github.com/wmglab-duke/ascent/wiki/S5:-Template-for-methods-reporting#113-references)
 
 For uses of ASCENT, either stand-alone in its publicly available form, as a starting point upon which further work is developed, or as a component of a system (e.g., connected with other organ models or engineering optimization techniques), we ask that the author(s) cite the ASCENT publication and indicate the release of ASCENT used (e.g., ASCENT v1.0.0). 
 
-The following guidelines are to help users adhere to FAIR principles when using ASCENT and thereby enable model reproducibility and reduce duplication of efforts ([15]()). With published modeling studies using ASCENT, we ask that users provide all code and input files required to reproduce their work.
+The following guidelines are to help users adhere to FAIR principles when using ASCENT and thereby enable model reproducibility and reduce duplication of efforts \[1\]. With published modeling studies using ASCENT, we ask that users provide all code and input files required to reproduce their work.
 
 To streamline dissemination of work, upon acceptance of a manuscript to a journal, we encourage users to either make their fork/branch of the ASCENT repository publicly available, or to make a “Merge Request” to the ASCENT GitHub repository (i.e., if your developments would be of general interest to ASCENT users) so that we can review and incorporate your changes to our public repository.
 
@@ -78,3 +79,6 @@ If computing thresholds of activation and/or block, state the search algorithm u
 
 ### 1.12 Analysis
 State the methods and software tools used to analyze and present data.
+
+### 1.13 References
+1. Wilkinson MD, Dumontier M, Aalbersberg IJJ, Appleton G, Axton M, Baak A, et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci data. 2016 Mar;3:160018. 
