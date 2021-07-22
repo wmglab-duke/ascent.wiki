@@ -14,7 +14,7 @@ each section in NEURON varies depending on both the diameter and the
 
 The “FiberGeometry” mode `“MRG_DISCRETE”` in ***Sim*** instructs the
 program to simulate a double cable structure for mammalian myelinated
-fibers ([33, 34](https://github.com/wmglab-duke/ascent/wiki/References)). In the pipeline, we refer to this model as
+fibers \[1,2\]. In the pipeline, we refer to this model as
 `“MRG_DISCRETE”` since the model’s geometric parameters were originally
 published for a *discrete* list of fiber diameters: 1, 2, 5.7, 7.3, 8.7,
 10, 11.5, 12.8, 14.0, 15.0, and 16.0 μm. Since the MRG fiber model has
@@ -31,7 +31,7 @@ The “FiberGeometry” mode `“MRG_INTERPOLATION”` in ***Sim*** instructs th
 program to simulate a double cable structure for mammalian myelinated
 fibers for any diameter fiber between 2 and 16 µm (throws an error if
 not in this range) by using an *interpolation* over the originally
-published fiber geometries ([33, 34](https://github.com/wmglab-duke/ascent/wiki/References)). In the pipeline, we refer to
+published fiber geometries \[1,2\]. In the pipeline, we refer to
 this model as `“MRG_INTERPOLATION”` since it enables the user to simulate
 any fiber diameter between the originally published diameters.
 
@@ -68,6 +68,13 @@ Figure B. Comparison of thresholds between the originally published models and t
 ### 1.2 Unmyelinated Fiber Models
 
 The pipeline includes several unmyelinated (i.e., C-fiber) models
-([35-37](https://github.com/wmglab-duke/ascent/wiki/References)). Users should be aware of the `“delta_zs”` parameter that
+\[3-5\]. Users should be aware of the `“delta_zs”` parameter that
 they are using in `config/system/fiber_z.json`, which controls the
 spatial discretization of the fiber (i.e., the length of each section).
+
+### 1.3 References
+1. McIntyre CC, Grill WM, Sherman DL, Thakor N V. Cellular effects of deep brain stimulation: model-based analysis of activation and  inhibition. J Neurophysiol. 2004 Apr;91(4):1457–69. 
+2. 	McIntyre CC, Richardson AG, Grill WM. Modeling the excitability of mammalian nerve fibers: influence of afterpotentials on the recovery cycle. J Neurophysiol. 2002 Feb;87(2):995–1006. 
+3. 	Sundt D, Gamper N, Jaffe DB. Spike propagation through the dorsal root ganglia in an unmyelinated sensory neuron: a modeling study. J Neurophysiol. 2015 Dec;114(6):3140–53. 
+4. 	Tigerholm J, Petersson ME, Obreja O, Lampert A, Carr R, Schmelz M, et al. Modeling activity-dependent changes of axonal spike conduction in primary afferent C-nociceptors. J Neurophysiol. 2014 May;111(9):1721–35. 
+5. 	Rattay F, Aberham M. Modeling axon membranes for functional electrical stimulation. IEEE Trans Biomed Eng. 1993 Dec;40(12):1201–9. 
