@@ -2,6 +2,7 @@
 - [1.2 Activation threshold protocol](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols#12-activation-threshold-protocol)
 - [1.3 Block threshold protocol](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols#13-block-threshold-protocol)
 - [1.4 Response to set amplitudes](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols#14-response-to-set-amplitudes)
+- [1.5 References](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols#15-references)
 
 Fiber response to electrical stimulation is computed by applying
 electric potentials along the length of a fiber from COMSOL as a
@@ -79,7 +80,7 @@ parameters for control over the block threshold protocol are found in
 The user must be careful in setting the initial upper and lower bounds
 of the binary search for block thresholds. Especially for small diameter
 myelinated fibers, users must be aware of and check for re-excitation
-using a stimulation amplitude sweep ([10]()).
+using a stimulation amplitude sweep \[1\].
 
 ###  1.4 Response to set amplitudes
 
@@ -87,3 +88,6 @@ Alternatively, users may simulate the response of nerve fibers in
 response to extracellular stimulation for a user-specified set of
 amplitudes. The “protocol” JSON Object within ***Sim*** contains the set
 of amplitudes that the user would like to simulate ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
+
+### 1.5 References
+1. Pelot NA, Behrend CE, Grill WM. Modeling the response of small myelinated axons in a compound nerve to kilohertz  frequency signals. J Neural Eng. 2017 Aug;14(4):46022. 
