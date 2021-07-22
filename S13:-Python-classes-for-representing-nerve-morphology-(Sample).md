@@ -5,12 +5,13 @@
 - [1.5 Map](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample)#15-map)
 - [1.6 Sample](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample)#16-sample)
 - [1.7 Deformable](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample)#17-deformable)
+- [1.8 Reference](https://github.com/wmglab-duke/ascent/wiki/S13:-Python-classes-for-representing-nerve-morphology-(Sample)#18-references)
 
 The nerve cross section includes the outer nerve trace (if present; not
 required for monofascicular nerves) and, for each fascicle, either a
 single “inner” perineurium trace or both “inner” and “outer” perineurium
 traces. We provide automated control to correct for tissue shrinkage
-during histological processes ([59](https://github.com/wmglab-duke/ascent/wiki/References)) ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). Morphology metrics (e.g., nerve
+during histological processes \[1\] ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). Morphology metrics (e.g., nerve
 and fascicle(s) cross-sectional areas and centroids, major and minor
 axis lengths, and rotations of the best-fit ellipses) are automatically
 reported in ***Sample*** ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
@@ -217,7 +218,7 @@ interact with this class.
 ###  1.6 Sample
 
 The Sample class is initialized within Runner’s `run()` method by loading
-***Sample*** and ***Run*** configurations ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files), [S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). First, Sample’s
+***Sample*** and ***Run*** configurations ([S7](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S8](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide) Text). First, Sample’s
 `build_file_structure()` method creates directories in `samples/` and
 populates them with the user’s file inputs from `input/<NAME>/;` the
 images are copied over for subsequent processing, as well as for
@@ -269,14 +270,14 @@ Slide’s Nerve mask is transformed into a user-defined final geometry
 based on the “ReshapeNerveMode” in ***Sample*** (i.e., CIRCLE) while
 maintaining the cross-sectional area. Meanwhile, the fascicles (i.e.,
 outers) are repositioned within the new nerve cross section in a
-physics-based way using Pymunk ([53](https://github.com/wmglab-duke/ascent/wiki/References)), a 2D physics library, in which
+physics-based way using Pymunk \[2\], a 2D physics library, in which
 each fascicle is treated as rigid body with no elasticity as it is
 slowly “pushed” into place by both surrounding fascicles and the nerve
 boundary (Figure A).
 
 ![Inline image](uploads/1c83c0b093212df340597c3339d9023b/Picture16.jpg)
 
-Figure A. Snapshots at 0%, 50%, and 100% (left-to-right) of the deformation process powered by the pygame package ([50](https://github.com/wmglab-duke/ascent/wiki/References)). The deformation process is shown for two minimum fascicle separation constraints: 10 µm (top row) and 20 µm (bottom row). The geometry at 0% deformation is shown after the fascicles have been spread out to the minimum separation constraint.
+Figure A. Snapshots at 0%, 50%, and 100% (left-to-right) of the deformation process powered by the pygame package \[3\]. The deformation process is shown for two minimum fascicle separation constraints: 10 µm (top row) and 20 µm (bottom row). The geometry at 0% deformation is shown after the fascicles have been spread out to the minimum separation constraint.
 
 The `deform()` method updates the nerve boundary to
 intermediately-deformed nerve traces between the nerve’s
@@ -348,6 +349,11 @@ and types that we have tested.
 The user may also visualize nerve deformation by setting the
 `“deform_animate”` argument to true in `sample.populate()` (called in
 Runner’s `run()` method) ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). Visualizing sample deformation can be helpful
-for debugging, but increases computational load and slows down the
+for debugging but increases computational load and slows down the
 deformation process significantly. When performing deformation on many
 slides, we advise setting this flag to false.
+
+### 1.8 References
+1. Boyd IA, Kalu KU. Scaling factor relating conduction velocity and diameter for myelinated afferent  nerve fibres in the cat hind limb. J Physiol. 1979 Apr;289:277–97. 
+2. 	Blomqvist V. pymunk · PyPI [Internet]. 2019 [cited 2020 Apr 20]. Available from: https://pypi.org/project/pymunk/
+3. 	Shinners P. Pygame Intro — pygame v2.0.0.dev5 documentation [Internet]. [cited 2020 Apr 20]. Available from: https://www.pygame.org/docs/tut/PygameIntro.html
