@@ -15,7 +15,7 @@ model the perineurium.
 ### 1.1 Monofascicular rat nerve model
 
 We validated activation thresholds for fibers seeded in a model of a rat
-cervical vagus nerve instrumented with a bipolar cuff electrode (Figure A, Figure B).
+cervical vagus nerve instrumented with a bipolar cuff electrode (Figure A and B).
 
 ![Inline image](uploads/c4e1209883229cff32a21cdf0999e0de/Picture2_CrossSection1.jpg)
 
@@ -135,7 +135,7 @@ Figure C. Comparison of activation thresholds for the rat cervical vagus nerve i
 
 We validated activation thresholds for fibers seeded in a
 multifascicular dummy nerve instrumented with a bipolar cuff electrode
-(Figure D, Figure E). The segmented histology was created using
+(Figure D and E). The segmented histology was created using
 our `mock_morphology_generator.py` script ([S12 Text](https://github.com/wmglab-duke/ascent/wiki/S12:-Python-MockSample-class-for-creating-binary-masks-of-nerve-morphology)).
 
 ![Inline image](uploads/2869942c6f0a8197e76ff97b8ad0133b/Picture5.jpg)
@@ -159,7 +159,7 @@ rectangular pulse.
 
 We validated activation thresholds for fibers seeded in a
 multifascicular human cervical vagus nerve instrumented with a LivaNova
-bipolar cuff electrode (Figure F, Figure G). The segmented
+bipolar cuff electrode (Figure F and G). The segmented
 histology was created using Nikon NIS-Elements.
 
 ![Inline image](uploads/67640d7375fb580ad81d634bc6a35a3e/Picture7.jpg)
