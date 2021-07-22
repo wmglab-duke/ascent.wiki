@@ -261,7 +261,7 @@ defined.
 
 `“sample”`: The value (String) of this property sets the sample
 name/identifier (e.g., “Rat1-1”) to relate to bookkeeping for input
-morphology files (Fig 7). The value must match the directory name in
+morphology files ([S3 Text  Figure A](https://github.com/wmglab-duke/ascent/wiki/S3:-ASCENT-data-hierarchy)). The value must match the directory name in
 `input/<NAME>/` that contains the input morphology files. Required.
 
 `“sex”`: The value (String) of this property assigns the sex of the
