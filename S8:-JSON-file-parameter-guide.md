@@ -9,6 +9,7 @@
 - [1.9 materials.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#19-materialsjson)
 - [1.10 ci_peri_thickness.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#110-ci_peri_thicknessjson)
 - [1.11 mesh_dependent_model.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#111-mesh_dependent_modeljson)
+- [1.12 References](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#112-references)
 
 Notes:
 
@@ -196,7 +197,7 @@ defined.
 2.  Purpose: Instructs the pipeline on which sample-specific input data
     and user-defined parameters to use for processing nerve sample
     morphology inputs in preparation for 3D representation of the sample
-    in the FEM (***Sample***) ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files), [S14 Text](https://github.com/wmglab-duke/ascent/wiki/S14:-Creating-sample-specific-nerve-morphologies-in-COMSOL)).
+    in the FEM (***Sample***) ([S7](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S14](https://github.com/wmglab-duke/ascent/wiki/S14:-Creating-sample-specific-nerve-morphologies-in-COMSOL) Text).
 
 3.  Syntax: To declare this entity in
     `samples/<sample_index>/sample.json`, use the following syntax:
@@ -925,7 +926,7 @@ are populated. Required.
       - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known `“PerineuriumResistivityModes”` include:
         
           - `“RHO_WEERASURIYA”`: Program uses mean of circuits C and D
-            from Weerasuriya 1984 ([57](https://github.com/wmglab-duke/ascent/wiki/References)) (frog sciatic nerve) ([S28 Text](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium)) to adjust
+            from Weerasuriya 1984 \[1\] (frog sciatic nerve) ([S28 Text](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium)) to adjust
             perineurium conductivity to account for temperature and
             frequency (which are both stored in `model.json`).
         
@@ -934,34 +935,34 @@ are populated. Required.
             no automated correction for frequency.
 
   - `“cuff_shift”`: The value (String) is the “CuffShiftMode” that tells
-    the program how to shift the cuff on the nerve ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)). Required.
+    the program how to shift the cuff on the nerve ([S17](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives) and [S19](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve) Text). Required.
     
       - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known modes include:
         
           - `“NAÏVE_ROTATION_MIN_CIRCLE_BOUNDARY”`: Program shifts the
             cuff to within a user-defined distance of the minimum
             bounding circle of the nerve sample. The direction of the
-            shift is defined in the preset cuff JSON file ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
+            shift is defined in the preset cuff JSON file ([S17](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives) and [S19](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve) Text).
         
           - `“NAÏVE_ROTATION_TRACE_BOUNDARY”`: Program shifts the cuff
             to within a user-defined distance of the nerve trace
             boundary. The direction of the shift is defined in the
-            preset cuff JSON file ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
+            preset cuff JSON file ([S17](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives) and [S19](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve) Text).
         
           - `“AUTO_ROTATION_MIN_CIRCLE_BOUNDARY”`: Program
             shifts/rotates the cuff to within a user-defined distance of
             the minimum bounding circle of the nerve sample to align
             with the Slide’s `“fascicle_centroid”`. The direction of the
-            shift is defined in the preset cuff JSON file ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
+            shift is defined in the preset cuff JSON file ([S17](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives) and [S19](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve) Text).
         
           - `“AUTO_ROTATION_MIN_TRACE_BOUNDARY”`: Program
             shifts/rotates the cuff to within a user-defined distance of
             the nerve trace boundary to align with the Slide’s
             `“fascicle_centroid”`. The direction of the shift is
-            defined in the preset cuff JSON file ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
+            defined in the preset cuff JSON file ([S17](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives) and [S19](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve) Text).
         
           - `“NONE”`: Program keeps both the nerve centroid and cuff
-            centered at (x,y) =(0,0) and no cuff rotation is performed ([S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), [S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
+            centered at (x,y) =(0,0) and no cuff rotation is performed ([S17](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives) and [S19](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve) Text).
 
   - `“fiber_z”`: The value (String) is the “FiberZMode” that tells the
     program how to seed the NEURON fibers along the length of the FEM.
@@ -1316,7 +1317,7 @@ milliseconds). Optional.
     waveform, intracellular stimulation, flags for to indicate which
     outputs to save (e.g., state variables of channel gating mechanisms,
     transmembrane potential, intracellular stimulation), and stimulation
-    threshold-finding protocol ([S22 Text](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc), [S33 Text](https://github.com/wmglab-duke/ascent/wiki/S33:-Data-analysis-tools)).
+    threshold-finding protocol ([S22](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols), [S32](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc), and [S33](https://github.com/wmglab-duke/ascent/wiki/S33:-Data-analysis-tools) Text).
 
 3.  Syntax: To declare this entity in `config/user/sims/`, use the
     following syntax:
@@ -1585,7 +1586,7 @@ length of the fiber). Required.
     on the user’s screen during the pipeline run. Required.
 
   - `“mode”`: The value (String) is the “FiberGeometry” mode that tells
-    the program which fiber geometries to simulate in NEURON ([S21 Text](https://github.com/wmglab-duke/ascent/wiki/S21:-Implementation-of-NEURON-fiber-models), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)). Required.
+    the program which fiber geometries to simulate in NEURON ([S21](https://github.com/wmglab-duke/ascent/wiki/S21:-Implementation-of-NEURON-fiber-models) and [S32](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc) Text). Required.
     
       - As listed in Enums ([S6 Enums](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known modes include:
         
@@ -1624,7 +1625,7 @@ length of the fiber). Required.
     pairs to instruct the system in seeding fibers along the length of
     the nerve. Required.
     
-      - `“diameter”`: The value can take multiple forms to define the fiber diameter that the user is simulating in NEURON ([S21 Text](https://github.com/wmglab-duke/ascent/wiki/S21:-Implementation-of-NEURON-fiber-models), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)). The value can control simulation of either fixed diameter fibers or fibers chosen from a distribution of diameters (note: simulating a distribution of fiber diameters is only compatible with “MRG_INTERPOLATION” myelinated or unmyelinated fiber types, not “MRG_DISCRETE”). In ***Sim***, only one mode of defining fiber diameters can be used. Required.
+      - `“diameter”`: The value can take multiple forms to define the fiber diameter that the user is simulating in NEURON ([S21](https://github.com/wmglab-duke/ascent/wiki/S21:-Implementation-of-NEURON-fiber-models) and [S32](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc) Text). The value can control simulation of either fixed diameter fibers or fibers chosen from a distribution of diameters (note: simulating a distribution of fiber diameters is only compatible with “MRG_INTERPOLATION” myelinated or unmyelinated fiber types, not “MRG_DISCRETE”). In ***Sim***, only one mode of defining fiber diameters can be used. Required.
          - Fixed diameter: the value (Double or List[Double], units: micrometer) is the diameter of the fiber models. If using with “MRG_DISCRETE”, the diameters must be members of the set of published diameters.
 	 - Distribution of diameters: the value is a dictionary of key-value pairs to define the distribution of diameters based on the “mode” parameter, which can be either “TRUNCNORM” or “UNIFORM”.
             - “TRUNCNORM”
@@ -1920,7 +1921,7 @@ waveform parameters among the lists (i.e., the Cartesian product).
         (see “global” above). If the difference in time step is larger
         than `“dt_atol”`, the user’s explicit waveform is interpolated
         and resampled at the “global” timestep used in NEURON using
-        SciPy’s Signal Processing package (`scipy.signal`) ([22](https://github.com/wmglab-duke/ascent/wiki/References)).
+        SciPy’s Signal Processing package (`scipy.signal`) \[2\].
         Required.
     
       - `“period_repeats”`: The number of times (Integer) the input
@@ -1933,7 +1934,7 @@ waveform parameters among the lists (i.e., the Cartesian product).
 
 `“intracellular_stim”`: The value (JSON Object) contains key-value pairs
 to define the settings of the monophasic pulse train of the
-intracellular stimulus ([S31 Text](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)). Required.
+intracellular stimulus ([S31](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc) and [S32](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc) Text). Required.
 
   - `“times”`: The key-value pairs define the time durations
     characteristic of the intracellular stimulation. Required.
@@ -1964,7 +1965,7 @@ intracellular stimulus ([S31 Text](https://github.com/wmglab-duke/ascent/wiki/S3
 
 `“saving”`: The value (JSON Object) contains key-value pairs to define
 which state variables NEURON will save during its simulations and at
-which times/locations ([S31 Text](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)). Required.
+which times/locations ([S31](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc) and [S32](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc) Text). Required.
 
   - `“space”`:
     
@@ -2011,7 +2012,7 @@ which times/locations ([S31 Text](https://github.com/wmglab-duke/ascent/wiki/S31
 
   - `“mode”`: The value (String) is the `“NeuronRunMode”` that tells the
     program to run activation thresholds, block thresholds, or a list of
-    extracellular stimulation amplitudes ([S31 Text](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc), [S32 Text](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc)). Required.
+    extracellular stimulation amplitudes ([S31](https://github.com/wmglab-duke/ascent/wiki/S31:-NEURON-launch.hoc) and [S32](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc) Text). Required.
     
       - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known `“NeuronRunModes”` include:
         
@@ -2563,7 +2564,7 @@ is defined explicitly in ***Model*** ([](https://github.com/wmglab-duke/ascent/w
     The calculated thickness may be explicitly built in the FEM geometry
     and meshed (i.e., if `“use_ci”` in ***Model*** is false) or may only
     be used for calculating the contact impedance if modeling the
-    perineurium with a thin layer approximation ([S14 Text](https://github.com/wmglab-duke/ascent/wiki/S14:-Creating-sample-specific-nerve-morphologies-in-COMSOL), [S28 Text](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium)).
+    perineurium with a thin layer approximation ([S14](https://github.com/wmglab-duke/ascent/wiki/S14:-Creating-sample-specific-nerve-morphologies-in-COMSOL) and [S28](https://github.com/wmglab-duke/ascent/wiki/S28:-Definition-of-perineurium) Text).
 
 3.  Syntax:
 ```
@@ -2641,6 +2642,10 @@ See: `config/system/mesh_dependent_model.json`
   - Note: The user should not need to change this file unless adding new
     parameters to ***Model*** for expanded/modified pipeline
     functionality.
+
+### 1.12 References
+1. Weerasuriya A, Spangler RA, Rapoport SI, Taylor RE. AC impedance of the perineurium of the frog sciatic nerve. Biophys J. 1984 Aug;46(2):167–74. 
+2. 	Virtanen P, Gommers R, Oliphant TE, Haberland M, Reddy T, Cournapeau D, et al. SciPy 1.0: fundamental algorithms for scientific computing in Python. Nat Methods [Internet]. 2020;17(3):261–72. Available from: https://doi.org/10.1038/s41592-019-0686-2
 
 [f1]: https://chart.apis.google.com/chart?cht=tx&chl=e=\sqrt{1-\frac{b^{2}}{a^{2}}}
 [f2]: https://chart.apis.google.com/chart?cht=tx&chl=V_{e}=(amplitude)*potentials
