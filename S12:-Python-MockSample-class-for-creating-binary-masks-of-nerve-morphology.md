@@ -12,7 +12,7 @@ root. The mock morphology generator uses the MockSample Python class to
 create binary images of the nerve, inner perineurium traces (fascicles),
 and the scale bar in `input/<NAME>/` (NAME is analogous to the
 “sample” parameter in ***Sample***, following the standard naming
-convention ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files), [S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide))), which allow the pipeline to function as if binary
+convention ([S7](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S8](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide) Text)), which allow the pipeline to function as if binary
 images of segmented histology were provided. The
 `<mock_sample_index>.json` file and the resulting segmented nerve
 morphology files are automatically saved in `input/<NAME>/`.
