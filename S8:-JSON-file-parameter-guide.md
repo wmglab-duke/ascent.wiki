@@ -482,15 +482,14 @@ manually set these values. Automatically populated.
     images of segmented nerve morphology) for a single sample in
     preparation for 3D representation of the nerve in the FEM.
 
-3.  Notes:
+3.  Syntax: To declare this entity in 
+    config/user/<mock_sample_index>.json, use the following syntax:
 
-Eccentricity (e) is defined as a function of the major (a-) and minor
+Note: Eccentricity (e) is defined as a function of the major (a-) and minor
 (b-) axes as follows:
 
 ![f1]
 
-4.  Syntax: To declare this entity in 
-    config/user/<mock_sample_index>.json, use the following syntax:
 ```
 {
   "global": {
@@ -554,7 +553,7 @@ Eccentricity (e) is defined as a function of the major (a-) and minor
   }
 }
 ```
-5.  Properties:
+4.  Properties:
 
 `“global”`: The global JSON Object contains key-value pairs to document
 characteristics of the sample being synthesized. Required.
@@ -769,7 +768,7 @@ are populated. Required.
               - `“seed”`: The value (Integer) initiates the random number
                 generator. Required.
 
-6.  Example:
+5.  Example:
 ```
 {
   "global": {
