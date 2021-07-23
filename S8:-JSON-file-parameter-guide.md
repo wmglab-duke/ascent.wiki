@@ -257,7 +257,7 @@ defined.
   }  
 }
 ```
-4.  Properties
+4.  Properties:
 
 `“sample”`: The value (String) of this property sets the sample
 name/identifier (e.g., “Rat1-1”) to relate to bookkeeping for input
@@ -554,7 +554,7 @@ Eccentricity (e) is defined as a function of the major (a-) and minor
   }
 }
 ```
-5.  Properties
+5.  Properties:
 
 `“global”`: The global JSON Object contains key-value pairs to document
 characteristics of the sample being synthesized. Required.
@@ -915,7 +915,7 @@ are populated. Required.
   }  
 }
 ```
-4.  Properties
+4.  Properties:
 
 “modes”
 
@@ -1542,7 +1542,7 @@ milliseconds). Optional.
   }  
 }
 ```
-4.  Properties
+4.  Properties:
 
 `“n\_dimensions”`: The value (Integer) is the number of parameters in
 ***Sim*** for which a list is provided rather than a single value. The
@@ -2277,7 +2277,7 @@ section without loading COMSOL files into memory.
     `query_criteria.json` dictates if a given ***Sample***, ***Model***,
     or ***Sim*** fit the user’s restricted parameter values ([S33 Text](https://github.com/wmglab-duke/ascent/wiki/S33:-Data-analysis-tools)).
 
-3.  Syntax
+3.  Syntax:
 ```
 {
   "partial_matches": Boolean,
