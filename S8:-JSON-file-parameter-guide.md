@@ -79,7 +79,7 @@ of the file.
     "cuff_only": Boolean,
     "nerve_only": Boolean
   },
-  "local_avail_cpus": Integer
+  "local_avail_cpus": Integer,
   "override_compiled_mods": Boolean
 }
 ```
@@ -104,7 +104,7 @@ pipeline to search for mesh matches for recycling a previously generated
 FEM mesh if set to true. If this property is not specified, the default
 behavior of the pipeline is false, meaning that it will not search for
 and recycle a mesh match (see `ModelSearcher` ([S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)) and
-`mesh_dependent_model.json`) ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files)). Optional.
+`mesh_dependent_model.json` ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files))). Optional.
 
 `“break_points”`: The value (Boolean) of each breakpoint results in the
 program terminating or continuing with the next ***Model*** index. In
@@ -131,7 +131,7 @@ keeping or deleting large COMSOL `*.mph` files for the `“debug_geom.mph”`,
 defined, the default behavior is true and the associated `*.mph` file is
 saved. If `“mesh.mph”` is saved, the file can later be used if another
 ***Model*** is a suitable “mesh match” and `“recycle_meshes”` is true
-(see `ModelSearcher` ([S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)), `mesh_dependent_model.json` ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files))). If bases/ are saved, a
+(see `ModelSearcher` ([S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)) and `mesh_dependent_model.json` ([S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files))). If bases/ are saved, a
 new ***Sim*** for a previously computed ***Sample*** and ***Model*** can
 be probed along new fibersets/ to create potentials/*.* Optional.
 
@@ -186,7 +186,7 @@ defined.
     "cuff_only": false,
     "nerve_only": false
   },
-  "local_avail_cpus": 3
+  "local_avail_cpus": 3,
   "override_compiled_mods": false  
 }
 ```
@@ -257,11 +257,11 @@ defined.
   }  
 }
 ```
-1.  Properties
+4.  Properties
 
 `“sample”`: The value (String) of this property sets the sample
 name/identifier (e.g., “Rat1-1”) to relate to bookkeeping for input
-morphology files ([S3 Text  Figure A](https://github.com/wmglab-duke/ascent/wiki/S3:-ASCENT-data-hierarchy)). The value must match the directory name in
+morphology files ([S3 Text Figure A](https://github.com/wmglab-duke/ascent/wiki/S3:-ASCENT-data-hierarchy)). The value must match the directory name in
 `input/<NAME>/` that contains the input morphology files. Required.
 
 `“sex”`: The value (String) of this property assigns the sex of the
@@ -397,7 +397,8 @@ project. Required.
       - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known `“ReshapeNerveModes”` include:
         
           - `“CIRCLE”`: The program creates a circular nerve boundary
-            with a preserved cross-sectional area.
+            with a preserved cross-sectional area (i.e., for multifascicular nerves/nerves that have epineurium).
+          - `"NONE"`: The program does not deform the nerve boundary (i.e., for monofascicular nerves/nerves that do not have epineurium). 
 
 `“morph_count”`: The value (Integer) can be used to set the number of
 intermediately deformed nerve traces between the `boundary_start` and
@@ -665,8 +666,8 @@ are populated. Required.
                 number of different fascicles from the distribution that
                 the program will attempt to place. Required.
                 
-                  - If `num_fascicle_attempt` does not equal
-                    `num_fascicle_placed`, a warning is printed to the
+                  - If `"num_fascicle_attempt"` does not equal
+                    `"num_fascicle_placed"`, a warning is printed to the
                     console instructing user to reduce the number, size,
                     and/or separation of the fascicles.
             
@@ -674,8 +675,8 @@ are populated. Required.
                 number of successfully placed fascicles in the nerve
                 cross section. Automatically populated.
                 
-                  - If `num_fascicle_attempt` does not equal
-                    `num_fascicle_placed`, a warning is printed to the
+                  - If `"num_fascicle_attempt"` does not equal
+                    `"num_fascicle_placed"`, a warning is printed to the
                     console instructing user to reduce the number, size,
                     and/or separation of the fascicles.
             
@@ -727,8 +728,8 @@ are populated. Required.
                 number of different fascicles from the distribution that
                 the program will attempt to place. Required.
                 
-                  - If `num_fascicle_attempt` does not equal
-                    `num_fascicle_placed`, a warning is printed to the
+                  - If `"num_fascicle_attempt"` does not equal
+                    `"num_fascicle_placed"`, a warning is printed to the
                     console instructing user to reduce the number, size,
                     and/or separation of the fascicles.
             
@@ -736,18 +737,18 @@ are populated. Required.
                 number of successfully placed fascicles in the nerve
                 cross section. Automatically populated.
                 
-                  - If `num_fascicle_attempt` does not equal
-                    `num_fascicle_placed`, a warning is printed to the
+                  - If `"num_fascicle_attempt"` does not equal
+                    `"num_fascicle_placed"`, a warning is printed to the
                     console instructing user to reduce the number, size,
                     and/or separation of the fascicles.
             
               - `“lower_fasc_ecc”`: The value (Double) is the lower
                 limit of the uniform distribution for fascicle
-                eccentricity (units: micrometer). Required.
+                eccentricity. Must be <= 1 and > 0. Set to 1 for circles. Required.
             
               - `“upper_fasc_ecc”`: The value (Double) is the upper
                 limit of the uniform distribution for fascicle
-                eccentricity (units: micrometer). Required.
+                eccentricity. Must be <= 1 and > 0. Set to 1 for circles. Required.
             
               - `“max_attempt_iter”`: The value (Integer) is the number
                 of different random locations within the nerve that the
@@ -939,12 +940,12 @@ are populated. Required.
     
       - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known modes include:
         
-          - `“NAÏVE_ROTATION_MIN_CIRCLE_BOUNDARY”`: Program shifts the
+          - `“NAIVE_ROTATION_MIN_CIRCLE_BOUNDARY”`: Program shifts the
             cuff to within a user-defined distance of the minimum
             bounding circle of the nerve sample. The direction of the
             shift is defined in the preset cuff JSON file ([S17](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives) and [S19](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve) Text).
         
-          - `“NAÏVE_ROTATION_TRACE_BOUNDARY”`: Program shifts the cuff
+          - `“NAIVE_ROTATION_TRACE_BOUNDARY”`: Program shifts the cuff
             to within a user-defined distance of the nerve trace
             boundary. The direction of the shift is defined in the
             preset cuff JSON file ([S17](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives) and [S19](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve) Text).
@@ -1033,9 +1034,9 @@ for each cuff preset. Required.
     from the list of filenames of the “preset” cuffs in
     `config/system/cuffs/<filename>.json` (Fig 3A and [S17 Text](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives)). Required.
 
-  - `“rotate”`: Contains two keys: `“pos_ang”` (Automatically populated
+  - `“rotate”`: Contains two keys: `“pos_ang”` (automatically populated
     based on “CuffShiftMode”, i.e., “cuff\_shift” parameter in
-    ***Model***) and `“add_ang”` (Optionally set by user to rotate cuff
+    ***Model***) and `“add_ang”` (optionally set by user to rotate cuff
     by an additional angle) ([S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
     
       - `“pos_ang”` (Double, units: degrees) is calculated by the
@@ -1061,7 +1062,7 @@ for each cuff preset. Required.
 `“min_radius_enclosing_circle”`: The value (Double, units: micrometer)
 is automatically defined in the program with the radius of the minimum
 bounding circle of the sample, which is used for placing the cuff on the
-nerve for certain `“cuff_shift”` modes. Automatically calculated.
+nerve for certain CuffShiftModes. Automatically calculated.
 
 `“mesh”`: The mesh JSON Object contains key-value pairs that define
 COMSOL’s meshing parameters (required, user-defined) and resulting
@@ -1106,7 +1107,7 @@ meshing statistics (automatically calculated).
       - `“mesh_time”`: CPU time required for the mesh to build (Double,
         units: milliseconds). Automatically populated.
 
-  - `“distal”`: meshing parameters for the distal cylindrical domain (as
+  - `“distal”`: Meshing parameters for the distal cylindrical domain (as
     defined in “medium”). Required if distal domain present (see
     “medium”).
     
@@ -1143,7 +1144,7 @@ meshing statistics (automatically calculated).
       - `“quality_measure”`: (String) (e.g., “skewness”, “maxangle”,
         “volcircum”, “vollength”, “condition”, or “growth”)
     
-      - `“number of elements”`: (Integer)
+      - `“number_elements”`: (Integer)
     
       - `“min_quality”`: (Double)
     
@@ -1314,7 +1315,7 @@ milliseconds). Optional.
     use in constructing NEURON simulation directories (***Sim***). We
     provide parameterized control of cuff electrode contact weighting,
     fiber model and placement in the FEM, extracellular stimulation
-    waveform, intracellular stimulation, flags for to indicate which
+    waveform, intracellular stimulation, flags to indicate which
     outputs to save (e.g., state variables of channel gating mechanisms,
     transmembrane potential, intracellular stimulation), and stimulation
     threshold-finding protocol ([S22](https://github.com/wmglab-duke/ascent/wiki/S22:-Simulation-protocols), [S32](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc), and [S33](https://github.com/wmglab-duke/ascent/wiki/S33:-Data-analysis-tools) Text).
@@ -1492,7 +1493,7 @@ milliseconds). Optional.
 
   // EXAMPLE PROTOCOL for ACTIVATION\_THRESHOLD  
   "protocol": {  
-    "mode": "ACTIVATION_THRESHOLD",
+    "mode": "ACTIVATION_THRESHOLD", //String
     "initSS": Double,
     "dt_initSS": Double,  
     "threshold": {  
@@ -1501,7 +1502,7 @@ milliseconds). Optional.
       "ap_detect_location": Double  
     },  
     "bounds_search": {
-      "mode": "ABSOLUTE_INCREMENT",
+      "mode": String,
       "top": Double,
       "bottom": Double,
       "step": Double  
@@ -1514,7 +1515,7 @@ milliseconds). Optional.
 
   // EXAMPLE PROTOCOL for BLOCK_THRESHOLD  
   "protocol": {  
-    "mode": "BLOCK_THRESHOLD",
+    "mode": "BLOCK_THRESHOLD", // String
     "initSS": Double,
     "dt_initSS": Double,  
     "threshold": {  
@@ -1523,13 +1524,13 @@ milliseconds). Optional.
       "ap_detect_location": Double  
     },  
     "bounds_search": {  
-      "mode": "PERCENT_INCREMENT",  
-      "step": Double,
+      "mode": String,  
       "top": Double,
-      "bottom": Double  
+      "bottom": Double,
+      "step": Double 
     },  
     "termination_criteria": {  
-      "mode": "PERCENT_DIFFERENCE",  
+      "mode": String,  
       "percent": Double  
     }  
   },
@@ -1578,7 +1579,7 @@ finite amplitudes or a binary search for thresholds ([S22 Text](https://github.c
 `“fibers”`: The value is a JSON Object containing key-value pairs that
 define how potentials are sampled in the FEM for application as
 extracellular potentials in NEURON (i.e., the Cartesian coordinates of
-the midpoint for each compartment along (i.e., section or segment) the
+the midpoint for each compartment (i.e., section or segment) along the
 length of the fiber). Required.
 
   - `“plot”`: The value (Boolean) tells the program to plot the fiber
@@ -1672,7 +1673,7 @@ length of the fiber). Required.
     sample potentials inside inners in the nerve cross section (Fig 3B). Include only *one* version of this block in your `sim.json`
     file. Required.
 
-     `“mode”`: The value (String) is the “FiberXYMode” mode that tells the
+     `“mode”`: The value (String) is the “FiberXYMode” that tells the
      program how to seed fiber locations inside each inner in the nerve
      cross section. Required.
 
@@ -1979,7 +1980,7 @@ which times/locations ([S31](https://github.com/wmglab-duke/ascent/wiki/S31:-NEU
         and sections (myelinated) at the time values defined in “times”
         (see below). Note: Only implemented for MRG fibers. Required.
     
-      - `“times”`: The value (List\[Double\], units: ms) contains the
+      - `“times”`: The value (List\[Double\], units: milliseconds) contains the
         times in the simulation at which to save the values of the state
         variables (i.e., “gating” or “vm”) that the user has selected to
         save for all segments (unmyelinated) and sections (myelinated).
@@ -2031,7 +2032,7 @@ which times/locations ([S31](https://github.com/wmglab-duke/ascent/wiki/S31:-NEU
 
   - `“amplitudes”`: The value (List\[Double\], units: mA) contains
     extracellular current amplitudes to simulate. Required if running
-    `“FINITE_AMPLITUDES”` `“NeuronRunMode”`.
+    `“FINITE_AMPLITUDES”` for `“NeuronRunMode”`.
 
   - `“threshold”`: The JSON Object contains key-value pairs to define what
     constitutes threshold being achieved. Required for threshold finding
@@ -2165,7 +2166,7 @@ section without loading COMSOL files into memory.
 
   - `“source_sim”`: The value (Integer) is the ***Sim*** index that
     contains the super-sampled bases. If the user sets both “generate”
-    and “use” to true, then the user should indicate the index of
+    and “use” to true, then the user should indicate the index of the
     current ***Sim*** here. Required only if generating `ss_bases/`.
 
 <!-- end list -->
@@ -2191,10 +2192,10 @@ section without loading COMSOL files into memory.
     "xy_parameters": {  
       "mode": "UNIFORM_DENSITY",
       "top_down": true,
-      "target_density": 0.0005, // top_down is true only  
       "minimum_number": 1, // top_down is true only
-      "target_number": 50, // top_down is false only  
-      "maximum_number": 100, // top_down is false only  
+      "target_density": 0.0005, // top_down is true only  
+      "maximum_number": 100, // top_down is false only 
+      "target_number": 50, // top_down is false only   
       "seed": 123  
     }  
   },  
@@ -2560,7 +2561,7 @@ is defined explicitly in ***Model*** ([](https://github.com/wmglab-duke/ascent/w
 2.  Purpose: The file stores `“PerineuriumThicknessMode”` definitions that
     are referenced in `sample.json` (`“ci_perineurium_thickness”`) for
     assigning perineurium thickness values to fascicles for a mask of
-    inners if `“ci_perineurium_thickness”` is not specified as MEASURED.
+    inners if `“ci_perineurium_thickness”` is not specified as "MEASURED".
     The calculated thickness may be explicitly built in the FEM geometry
     and meshed (i.e., if `“use_ci”` in ***Model*** is false) or may only
     be used for calculating the contact impedance if modeling the
@@ -2586,7 +2587,7 @@ and perineurium thickness. Required.
 
   - `“a”`: Value (Double, units: µm/µm) as in thickness = a\*x + b
 
-  - `“b”`: Value (Double, units: µm/µm) as in thickness = a\*x + b
+  - `“b”`: Value (Double, units: µm) as in thickness = a\*x + b
 
 <!-- end list -->
 
@@ -2604,15 +2605,15 @@ and perineurium thickness. Required.
 2.  Purpose: This file is not to be changed unless a user adds new
     parameters to ***Model***. The use of this file happens behind the
     scenes. The file informs the `ModelSearcher` class ([S26 Text](https://github.com/wmglab-duke/ascent/wiki/S26:-Java-utility-classes)) if two model
-    configurations constitute a mesh match (i.e., that the mesh from a
+    configurations constitute a "mesh match" (i.e., that the mesh from a
     previously solved and identical model can be recycled). Note that if
     you modify the structure of `model.json`, the pipeline expects this
     file’s structure to be changed as well. If the Boolean for a
     parameter is true, then the parameter values between two
-    ***Models*** must be identical. If the Boolean for a parameter is
+    ***Models*** must be identical to constitute a "mesh match". If the Boolean for a parameter is
     false, then the parameter values between the two ***Models*** can be
-    different and still constitute a mesh match. The process of
-    identifying mesh matches is automated and is only performed if the
+    different and still constitute a "mesh match". The process of
+    identifying "mesh matches" is automated and is only performed if the
     `“recycle_meshes”` parameter in ***Run*** is true.
 
 3.  Syntax: To declare this entity in
@@ -2624,10 +2625,10 @@ and perineurium thickness. Required.
     are of type Boolean
     
       - true: The parameter values between the two ***Model***
-        configurations must be identical
+        configurations must be identical to constitute a "mesh match".
     
       - false: The parameter values between the two ***Model***
-        configurations can be different
+        configurations can be different and still constitute a "mesh match".
 
 <!-- end list -->
 
