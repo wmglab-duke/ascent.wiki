@@ -554,7 +554,7 @@ Eccentricity (e) is defined as a function of the major (a-) and minor
   }
 }
 ```
-  - Properties:
+1.  Properties:
 
 `“global”`: The global JSON Object contains key-value pairs to document
 characteristics of the sample being synthesized. Required.
@@ -915,7 +915,7 @@ are populated. Required.
   }  
 }
 ```
-1.  Properties
+1. Properties
 
 “modes”
 
@@ -1542,7 +1542,7 @@ milliseconds). Optional.
   }  
 }
 ```
-1.  Properties:
+1. Properties:
 
 `“n\_dimensions”`: The value (Integer) is the number of parameters in
 ***Sim*** for which a list is provided rather than a single value. The
