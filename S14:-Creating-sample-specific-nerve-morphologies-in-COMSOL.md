@@ -4,7 +4,7 @@ The `addNerve()` method adds the nerve components to the COMSOL “model”
 object using Java. If the “NerveMode” in ***Sample*** (“nerve”) is
 “PRESENT” ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)) the program creates a part instance of epineurium using the
 `createNervePartInstance()` method in Part (`src/model/Part.java`). The
-`createNervePartInstance()` method then searches through all directories
+`addNerve()` method then searches through all directories
 in `fascicles/` for the sample being modeled, and, for each fascicle,
 assigns a path for the inner(s) and outer in a `HashMap`. The `HashMap` of
 fascicle directories is then passed to the `createNervePartInstance()`
@@ -51,7 +51,7 @@ parameter is false).
 
 The `createNervePartInstance()` method in Part (`src/model/Part.java`)
 contains the operations required to represent epineurium in COMSOL. The
-epineurium cross section is represented as a circle from the input
+epineurium cross section is represented as a circle/ellipse from the input
 epineurium boundary and is then extruded into the third dimension. This
 is only performed if the “NerveMode” (i.e., “nerve”) in ***Sample*** is
 “PRESENT” and `n.tif` is provided ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
