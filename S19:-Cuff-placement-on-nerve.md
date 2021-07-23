@@ -20,27 +20,26 @@ JSON Object in ***Model***) and default rotation around the nerve (i.e.,
 easily expandable for users to add their own `CuffShiftModes` to control
 cuff placement on the nerve.
 
-The default rotation and translation of the cuff are populated
-automatically by the `compute_cuff_shift()` method in the “cuff” JSON
-Object (“shift” and “rotate”) in ***Model*** based on sample morphology,
-parameterization of the “preset” cuff, and the `CuffShiftMode`.
+The rotation and translation of the cuff are populated
+automatically by the `compute_cuff_shift()` method based on sample morphology, parameterization of the "preset" cuff, and the `CuffShiftMode`, and are defined in the “cuff” JSON
+Object (“shift” and “rotate”) in ***Model***.
 
 For “naïve” `CuffShiftModes` (i.e.,
-`“NAÏVE_ROTATION_MIN_CIRCLE_BOUNDARY”,
-“NAÏVE_ROTATION_TRACE_BOUNDARY”`) the cuff is placed on the nerve
+`“NAIVE_ROTATION_MIN_CIRCLE_BOUNDARY”,
+“NAIVE_ROTATION_TRACE_BOUNDARY”`) the cuff is placed on the nerve
 with rotation according to the parameters used to instantiate the cuff
 from part primitives ([S16](https://github.com/wmglab-duke/ascent/wiki/S16:-Library-of-part-primitives-for-electrode-contacts-and-cuffs), [S17](https://github.com/wmglab-duke/ascent/wiki/S17:-Creating-custom-preset-cuffs-from-instances-of-part-primitives), and [S18](https://github.com/wmglab-duke/ascent/wiki/S18:-Creating-new-part-primitives) Text). If the user would like to rotate the cuff from
 beyond this position, they may set the `“add_ang”` parameter in
 ***Model*** ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). For naïve `CuffShiftModes`, the cuff is shifted along the
 vector from (0,0) in the direction of the `“angle_to_contacts_deg”`
 parameter in the “preset” JSON file.
-`“NAÏVE_ROTATION_MIN_CIRCLE_BOUNDARY”` `CuffShiftMode` moves the cuff
+`“NAIVE_ROTATION_MIN_CIRCLE_BOUNDARY”` `CuffShiftMode` moves the cuff
 toward the nerve until the nerve’s minimum radius enclosing circle is
 within the distance of the `“thk_medium_gap_internal”` parameter for
-the cuff. `“NAÏVE_ROTATION_TRACE_BOUNDARY”` `CuffShiftMode` moves the
+the cuff. `“NAIVE_ROTATION_TRACE_BOUNDARY”` `CuffShiftMode` moves the
 cuff toward the nerve until the nerve’s outermost Trace (i.e., for
 monofascicular nerve an inner or outer, and same result as
-`“NAÏVE_ROTATION_MIN_CIRCLE_BOUNDARY”` for nerve’s with epineurium)
+`“NAIVE_ROTATION_MIN_CIRCLE_BOUNDARY”` for nerve’s with epineurium)
 is within the distance of the `“thk_medium_gap_internal”` parameter for
 the cuff.
 
@@ -51,8 +50,7 @@ nerve based on the size and position of the nerve’s fascicle(s) before
 the cuff is moved toward the nerve sample (Figure A). The point at
 the intersection of the vector from (0,0) in the direction of the
 `“angle_to_contacts_deg”` parameter in the “preset” JSON file with
-the cuff (i.e., cuff’s “center” in following text) is rotated to come
-into contact with a specific location of the nerve/monofascicle’s
+the cuff (i.e., cuff’s “center” in following text) is rotated to meet a specific location of the nerve/monofascicle’s
 surface. Specifically, the center of the cuff is rotated around the
 nerve to make (0,0), the center of the cuff, and ***Sample’s***
 `“fascicle_centroid”` (computed with Slide’s `fascicle_centroid()`
@@ -85,7 +83,7 @@ move the entire “preset” cuff along the length of the nerve, in the
 “cuff” JSON Object within ***Model***, the user may change the “z”
 parameter.
 
-Since some cuffs are able to open in response to a nerve diameter larger
+Since some cuffs can open in response to a nerve diameter larger
 than the manufactured cuff’s inner diameter, they maybe be parameterized
 as a function of `“R_in”`. In this case, in the “preset” cuff JSON, the
 “expandable” Boolean parameter is true. If the cuff is “expandable”
@@ -109,7 +107,7 @@ all key-value products. For example, in `Purdue.json`:
 
 ```
 "offset": {  
-  "sep_wire_P": 1, // separation btw outer boundary of wire contact and internal
+  "sep_wire_P": 1, // separation between outer boundary of wire contact and internal
                  // surface of insulator  
   "r_wire_P": 2 // radius of the wire contact’s gauge  
 }
