@@ -8,7 +8,7 @@ and “fill” (i.e., saline, mineral oil, or encapsulation tissue). The
 contents of the “preset” JSON file direct the Part class on which part
 primitives to add as well as their size, shape, placement, and material
 function (i.e., cuff “insulator”, contact “conductor”, contact “recess”,
-and cuff “fill”). Fig 3B shows some examples of “preset” cuffs
+and cuff “fill”). Fig 3A shows some examples of “preset” cuffs
 constructed from our library of COMSOL part primitives which are
 included in the pipeline repository in `config/system/cuffs/`. Users
 should not modify existing “preset” cuff files. Rather, a user should
@@ -195,8 +195,7 @@ the user adds key-value pairs for the offset buffer here. For each known
 parameter key, the user sets the value (Double) to be the multiplicative
 factor for the parameter key. The list of key-value pairs can be empty,
 as is the case for most cuffs. Once offset is added to a cuff, the
-values are automatically used in Runner’s `compute_cuff_shift()` method
-().
+values are automatically used in Runner’s `compute_cuff_shift()` method.
 
 For example usage of this functionality, see
 `config/system/cuffs/Purdue.json` as replicated below:
