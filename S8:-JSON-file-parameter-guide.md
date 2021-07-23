@@ -257,7 +257,7 @@ defined.
   }  
 }
 ```
-1.  Properties
+4.  Properties
 
 `“sample”`: The value (String) of this property sets the sample
 name/identifier (e.g., “Rat1-1”) to relate to bookkeeping for input
