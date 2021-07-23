@@ -86,6 +86,6 @@ onset response to complete.
 
 Users need to determine an appropriate number of points along the fiber
 to record state variables. Users have the option to either record state
-variables at all Nodes of Ranvier (myelinated fibers) or segments
+variables at all Nodes of Ranvier (myelinated fibers) or sections
 (unmyelinated fibers), or at discrete locations along the length of the
 fiber ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
