@@ -1042,7 +1042,7 @@ for each cuff preset. Required.
       - `“pos_ang”` (Double, units: degrees) is calculated by the
         pipeline for the “AUTO” CuffShiftModes ([S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
     
-      - `“add_ang” (Double, units: degrees) is user-defined and adds
+      - `“add_ang”` (Double, units: degrees) is user-defined and adds
         additional rotation in the counterclockwise direction. If the
         parameter is not specified, the default value is 0. Optional.
 
