@@ -184,7 +184,7 @@ myIM.get(myLabels[0] + “.pnt”, “on”));`
   - End the case for your new part instance with a “break;” (this is
     very important\!)
 
-8\. (Step is optional, but recommended). Add your new part to
+8\. (Step is optional but recommended). Add your new part to
 `examples/parts/sandbox.mph`. Simply save your `sandbox.mph` file as a
 `*.mph`, if you have not already, for future ability to assemble cuffs
 using your new part in the COMSOL GUI.
