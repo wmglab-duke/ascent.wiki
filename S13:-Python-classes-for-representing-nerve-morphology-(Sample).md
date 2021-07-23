@@ -28,10 +28,10 @@ Slide are all special instances or hierarchical collections of Trace.
 A Trace requires inputs of a set of (x,y)-points that define a closed
 loop and an exceptions JSON configuration file. The z-points are assumed
 to be ‘0’. The Trace class already provides many built-in
-functionalities, but any further user-desired methods needed to either
+functionalities, but any further user-desired methods needed either to
 mutate or access nerve morphology should be added to the Trace class.
 
-Trace uses the *OpenCV, Pyclipper,* and *Shapely* Python packages to
+Trace uses the *OpenCV* \[2\], *Pyclipper* \[3\], and *Shapely* \[4\] Python packages to
 support modifier methods (e.g., for performing transformations):
 
   - `scale()`: Used to assign dimensional units to points and to correct
@@ -78,7 +78,7 @@ Lastly, Trace has a few utility methods:
     documentation](https://matplotlib.org/contents.html) 
     for details).
 
-  - `deepcopy()`: Fully copy of an instance of Trace (i.e., copy data, not
+  - `deepcopy()`: Fully copy an instance of Trace (i.e., copy data, not
     just a reference/pointer to original instance).
 
   - `write()`: Writes the Trace data to the provided file format
@@ -161,11 +161,11 @@ defined:
   - A list of instance(s) of the Fascicle class.
 
   - “NerveMode” from ***Sample*** (“nerve”) (i.e., `PRESENT` as in the
-    case of nerves with epineurium (`n.tif`) or `NOT_PRESENT` otherwise, [S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
+    case of nerves with epineurium (`n.tif`) or `NOT_PRESENT` otherwise, ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide))).
 
-  - An instance of the Nerve class if nerve mode is `PRESENT`.
+  - An instance of the Nerve class if "NerveMode" is `PRESENT`.
 
-  - A Boolean for whether or not to reposition fascicles within the
+  - A Boolean for whether to reposition fascicles within the
     nerve from “ReshapeNerveMode” in ***Sample*** ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
 
   - A list of exceptions.
@@ -182,7 +182,7 @@ The Slide class validates, manipulates, and writes its contents.
   - In Slide’s `move_center()` method, Slide repositions its contents
     about a central coordinate using Trace’s `shift()` method available to
     both the Nerve and Fascicle classes (by convention, in ASCENT this
-    is (x,y)=(0,0)).
+    is (x,y) = (0,0)).
 
   - In Slide’s `reshaped_nerve()` method, Slide returns the deformed
     boundary of Nerve based on the “ReshapeNerveMode” in ***Sample***
@@ -241,7 +241,7 @@ as a parameter “shrinkage” in ***Sample*** ([S8 Text](https://github.com/wmg
 `populate()`. Note that Sample is centered with the centroid of the
 best-fit ellipse of the outermost Trace (Nerve if “NerveMode” in
 ***Sample*** (“nerve”) is `“PRESENT”`, outer Trace if “NerveMode” is
-`“NOT_PRESENT”`, [S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)) at the origin (0,0,0). Change in rotational or
+`“NOT_PRESENT”`, ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide))) at the origin (0,0,0). Change in rotational or
 translational placement of the cuff around the nerve is accomplished by
 moving the cuff and keeping the nerve position fixed ([S19 Text](https://github.com/wmglab-duke/ascent/wiki/S19:-Cuff-placement-on-nerve)).
 
@@ -270,14 +270,14 @@ Slide’s Nerve mask is transformed into a user-defined final geometry
 based on the “ReshapeNerveMode” in ***Sample*** (i.e., CIRCLE) while
 maintaining the cross-sectional area. Meanwhile, the fascicles (i.e.,
 outers) are repositioned within the new nerve cross section in a
-physics-based way using Pymunk \[2\], a 2D physics library, in which
+physics-based way using Pymunk \[5\], a 2D physics library, in which
 each fascicle is treated as rigid body with no elasticity as it is
 slowly “pushed” into place by both surrounding fascicles and the nerve
 boundary (Figure A).
 
 ![Inline image](uploads/1c83c0b093212df340597c3339d9023b/Picture16.jpg)
 
-Figure A. Snapshots at 0%, 50%, and 100% (left-to-right) of the deformation process powered by the pygame package \[3\]. The deformation process is shown for two minimum fascicle separation constraints: 10 µm (top row) and 20 µm (bottom row). The geometry at 0% deformation is shown after the fascicles have been spread out to the minimum separation constraint.
+Figure A. Snapshots at 0%, 50%, and 100% (left-to-right) of the deformation process powered by the pygame package \[6\]. The deformation process is shown for two minimum fascicle separation constraints: 10 µm (top row) and 20 µm (bottom row). The geometry at 0% deformation is shown after the fascicles have been spread out to the minimum separation constraint.
 
 The `deform()` method updates the nerve boundary to
 intermediately-deformed nerve traces between the nerve’s
@@ -299,7 +299,7 @@ to each fascicle using the Fascicle class’s `shift()` and `rotate()`
 methods.
 
 Deformable’s convenience constructor, `from_slide()`, is automatically
-called in Sample’s `populate()` method, where a slide is deformed to user
+called in Sample’s `populate()` method, where a Slide is deformed to user
 specification. The `from_slide()` method takes three input arguments: The
 Slide object from which to construct the current Deformable object, the
 “ReshapeNerveMode” (e.g., CIRCLE, [S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)), and the minimum distance between
@@ -322,7 +322,7 @@ the Nerve’s best-fit ellipse intersects `boundary_start` and
 The `deform_steps()` method then returns a list of
 intermediately-deformed nerve traces between the `boundary_start` and
 `boundary_end` by adding linearly-spaced portions of each point pair’s
-vector to `boundary_start`. Note also that by defining `“deform_ratio”`
+vector to `boundary_start`. Also note that by defining `“deform_ratio”`
 (value between 0 and 1) in ***Sample***, the user can optionally
 indicate a partial deformation of the Nerve ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
 
@@ -338,12 +338,12 @@ before defining the fascicles as rigid bodies in the `pygame` physics
 space. At regular intervals in physics simulation time, the nerve
 boundary is updated to the next Trace in the list of
 intermediately-deformed nerve traces created by `deform_steps()`. This
-number of Trace steps defaults to 36, but can be optionally set in
+number of Trace steps defaults to 36 but can be optionally set in
 ***Sample*** with the `“morph_count”` parameter by the user ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). It is
 important to note that too few Trace steps can result in fascicles lying
 outside of the nerve during deformation, while too many Trace steps can
-be unnecessarily time-intensive. We’ve set the default to 36 because it
-tends to minimize both of the aforementioned issues for all sample sizes
+be unnecessarily time intensive. We’ve set the default to 36 because it
+tends to minimize both aforementioned issues for all sample sizes
 and types that we have tested.
 
 The user may also visualize nerve deformation by setting the
@@ -355,5 +355,8 @@ slides, we advise setting this flag to false.
 
 ### 1.8 References
 1. Boyd IA, Kalu KU. Scaling factor relating conduction velocity and diameter for myelinated afferent  nerve fibres in the cat hind limb. J Physiol. 1979 Apr;289:277–97. 
-2. 	Blomqvist V. pymunk · PyPI [Internet]. 2019 [cited 2020 Apr 20]. Available from: https://pypi.org/project/pymunk/
-3. 	Shinners P. Pygame Intro — pygame v2.0.0.dev5 documentation [Internet]. [cited 2020 Apr 20]. Available from: https://www.pygame.org/docs/tut/PygameIntro.html
+2. 	Bradski G, Daebler A. Learning OpenCV. Computer vision with OpenCV library. 2008 Jan 1;222–64. 
+3. 	Johnson A, Chalton M, Treyer L, Ratajc G. pyclipper · PyPI [Internet]. 2019 [cited 2020 Apr 20]. Available from: https://pypi.org/project/pyclipper/
+4. 	Gillies S. Shapely · PyPI [Internet]. 2019 [cited 2020 Apr 20]. Available from: https://pypi.org/project/Shapely/
+5. 	Blomqvist V. pymunk · PyPI [Internet]. 2019 [cited 2020 Apr 20]. Available from: https://pypi.org/project/pymunk/
+6. 	Shinners P. Pygame Intro — pygame v2.0.0.dev5 documentation [Internet]. [cited 2020 Apr 20]. Available from: https://www.pygame.org/docs/tut/PygameIntro.html
