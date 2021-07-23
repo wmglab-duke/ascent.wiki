@@ -83,7 +83,7 @@ of the file.
   "override_compiled_mods": Boolean
 }
 ```
-4.  Properties
+4.  Properties:
 
 `“submission_context”`: The value (String) of this property tells the
 system how to submit the n\_sim NEURON jobs based on the computational
@@ -426,7 +426,7 @@ model attributes based on the anatomy and data analysis. Units:
 micrometer<sup>2</sup> (area); micrometer (length). User does NOT
 manually set these values. Automatically populated.
 
-1.  Example: 
+5.  Example: 
 ```
 {  
   "sample": "Rat16-3", // monofascicular nerve without epineurium  
@@ -769,7 +769,7 @@ are populated. Required.
               - `“seed”`: The value (Integer) initiates the random number
                 generator. Required.
 
-  - Example:
+6.  Example:
 ```
 {
   "global": {
@@ -1203,7 +1203,7 @@ record of FEM solver processes. Currently, the only information stored
 in this JSON Object is the CPU solution time (`“sol_time”`, units:
 milliseconds). Optional.
 
-1.  Example:
+5.  Example:
 ```
 {  
   "modes": {  
@@ -2171,7 +2171,7 @@ section without loading COMSOL files into memory.
 
 <!-- end list -->
 
-1.  Example:
+5.  Example:
 ```
 {  
   "n_dimensions": 3,  
@@ -2295,7 +2295,7 @@ section without loading COMSOL files into memory.
   }
 }
 ```
-1.  Properties:
+4.  Properties:
 
 `“partial_matches”`: The value (Boolean) indicates whether Query should
 return configuration indices for ***Sample***, ***Model***, or ***Sim***
@@ -2330,7 +2330,7 @@ parameters of interest in ***Sim*** and their value(s).
 Note: you can have BOTH lists of desired ***Sample***, ***Model***, and
 ***Sim*** indices AND search criteria in one `query_criteria.json`.
 
-1.  Example
+5.  Example:
 ```
 {
   "partial_matches": true,
@@ -2375,7 +2375,7 @@ Note: you can have BOTH lists of desired ***Sample***, ***Model***, and
   "ASCENT_NSIM_EXPORT_PATH": String  
 }
 ```
-1.  Properties:
+4.  Properties:
 
 `“ASCENT_COMSOL_PATH”`: The value (String) is the path for your local
 COMSOL installation.
@@ -2386,7 +2386,7 @@ ASCENT repository.
 `“ASCENT_NSIM_EXPORT_PATH”`: The value (String) is the path where the
 pipeline will save NEURON simulation directories to submit.
 
-1.  Example:
+5.  Example:
 
 <!-- end list -->
 
@@ -2431,7 +2431,7 @@ pipeline will save NEURON simulation directories to submit.
   ...
 ]
 ```
-1.  Properties:
+4.  Properties:
 
 `“code”`: The value (Integer) is an identifier that enables easy reference
 to a specific exception using Exceptionable’s
@@ -2446,7 +2446,7 @@ pipeline failed.
 `“source”`: The value (String) is a message to the user telling them where
 the error occurred.
 
-1.  Example
+5.  Example:
 ```
 [
   {
@@ -2494,7 +2494,7 @@ the error occurred.
   }
 }
 ```
-1.  Properties:
+4.  Properties:
 
 `“<material>”`: The value is a JSON Object containing the conductivity
 value and units as Strings. Though using strings may seem odd for
@@ -2523,7 +2523,7 @@ evaluates as expression).
 
 <!-- end list -->
 
-1.  Example
+5.  Example:
 
 <!-- end list -->
 
@@ -2579,7 +2579,7 @@ is defined explicitly in ***Model*** ([](https://github.com/wmglab-duke/ascent/w
   }
 }
 ```
-1.  Properties:
+4.  Properties:
 
 `“<PerineuriumThicknessMode>”`: JSON Object that contains key-value
 pairs defining the relationship between fascicle diameter (micrometers)
@@ -2591,7 +2591,7 @@ and perineurium thickness. Required.
 
 <!-- end list -->
 
-1.  Example:
+5.  Example:
 
 <!-- end list -->
 
@@ -2632,11 +2632,11 @@ and perineurium thickness. Required.
 
 <!-- end list -->
 
-1.  Properties:
+4.  Properties:
 
 See: `model.json`
 
-1.  Example:
+5.  Example:
 
 See: `config/system/mesh_dependent_model.json`
 
