@@ -3,7 +3,7 @@ The user is unlikely to interface directly with ModelWrapper’s
 The method takes input arguments for the project path and a run path.
 Using the run path, the method loads ***Run***, and constructs lists of
 ***Model*** and ***Sim*** for which it will call `extractPotentials()` for
-each fiberset and contact weighting. COMSOL is expecting a (3 ⨉ *n*)
+each fiberset. COMSOL is expecting a (3 ⨉ *n*)
 matrix of coordinates (Double[3][n]), defining the
 (x,y,z)-coordinates for each of *n* points.
 
