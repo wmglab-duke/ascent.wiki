@@ -8,7 +8,7 @@ thinly meshed domain, reduces mesh complexity and is a reasonable
 approximation \[1\]. Therefore, perineurium can be modeled with a thin
 layer approximation (except with “peanut” fascicles; see an example in
 Fig 2), termed “contact impedance” in COMSOL (if ***Model’s***
-`“use_ci”` parameter is true), which relates the normal component of
+`“use_ci”` parameter is true ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide))), which relates the normal component of
 the current density through the surface
 ![f5] to the drop in electric
 potentials ![f3] and the sheet resistance ![f4]:
@@ -35,8 +35,7 @@ perineurium thickness.
 The “rho\_perineurium” parameter in ***Model*** can take either of two
 modes:
 
-  - “RHO\_WEERASURIYA”: Conductivity value changes the perineurium
-    conductivity value for the frequency of electrical stimulation (for
+  - “RHO\_WEERASURIYA”: The perineurium conductivity value changes with the frequency of electrical stimulation (for
     a single value, not a spectrum, defined in ***Model*** as
     “frequency”) and temperature (using a Q10 adjustment, defined in
     ***Model*** as “temperature”) based on measurements of frog sciatic
