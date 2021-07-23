@@ -71,7 +71,7 @@ Table A. Cuff measurements (units: micrometer) for 200, 300, and 400 µm inner d
 </table>
 
 We also collected and measured images of 100 µm Micro-Leads cuffs, which
-had a different cross section from the larger diameter cuffs, and are
+had a different cross section from the larger diameter cuffs and are
 therefore reported separately (Figure B and Table B).
 
 ![Inline image](uploads/747bd48c061bdcb72a15ec008a31009c/Picture18.jpg)
