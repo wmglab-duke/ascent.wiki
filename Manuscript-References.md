@@ -42,6 +42,6 @@
 1. Newman J. Current Distribution on a Rotating Disk below the Limiting Current. J Electrochem Soc. 1966;113:1235–1241. 
 1. Cantrell DR, Inayat S, Taflove A, Ruoff RS, Troy JB. Incorporation of the electrode--electrolyte interface into finite-element models of metal microelectrodes. J Neural Eng [Internet]. 2007 Dec;5(1):54–67. Available from: https://doi.org/10.1088%2F1741-2560%2F5%2F1%2F006
 1. Wilson G, Aruliah DA, Brown CT, Chue Hong NP, Davis M, Guy RT, et al. Best Practices for Scientific Computing. PLOS Biol [Internet]. 2014;12(1):1–7. Available from: https://doi.org/10.1371/journal.pbio.1001745
-1. Wilson G, Bryan J, Cranston K, Kitzes J, Nederbragt L, Teal TK. Good enough practices in scientific computing. PLoS Comput Biol. 2017 Jun;13(6):e1005510.
+1. Wilson G, Bryan J, Cranston K, Kitzes J, Nederbragt L, Teal TK. Good enough practices in scientific computing. PLoS Comput Biol. 2017 Jun;13(6):e1005510. 
 
 
