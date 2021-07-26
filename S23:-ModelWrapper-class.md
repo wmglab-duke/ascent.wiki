@@ -8,7 +8,7 @@ accessor methods `getModel()` for retrieving the model object, `getRoot()`
 for retrieving the project path’s root String, and `getDest()` for
 retrieving the default saving destination String. `ModelWrapper` also has
 mutator methods for changing an instance’s root String (`setRoot()`) and
-default saving destination String (`setDest()`).
+default saving destination String (`setDest()`). 
 
 `ModelWrapper’s` `main()` method starts an instance of COMSOL and loads
 ***Run***, ***Sample***, ***Model***, and ***Sim*** configurations as
