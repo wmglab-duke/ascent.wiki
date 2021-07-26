@@ -11,7 +11,7 @@ nerves without nerve trace). Importantly, the nerve sample cross section
 is never moved from or rotated around the origin in COMSOL. By
 maintaining consistent nerve location across all ***Model’s*** for a
 ***Sample,*** the coordinates in `fibersets/` are correct for any
-orientation of a cuff on the nerve.
+orientation of a cuff on the nerve. 
 
 ASCENT has different `CuffShiftModes` (i.e., `“cuff_shift”` parameter in
 ***Model***) that control the translation of the cuff (i.e., “shift”
