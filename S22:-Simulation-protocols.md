@@ -19,7 +19,7 @@ In searching for activation thresholds (i.e., the minimum stimulation
 amplitude required to generate a propagating action potential) or block
 thresholds (i.e., the minimum stimulation amplitude required to block
 the propagation of an action potential) in the pipeline, the NEURON code
-uses a binary search algorithm.
+uses a binary search algorithm. 
 
 The basics of a binary search algorithm are as follows. By starting with
 one value that is above threshold (i.e., upper bound) and one value that
