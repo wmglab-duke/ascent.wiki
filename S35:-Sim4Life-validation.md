@@ -10,7 +10,7 @@ Technologies in Society (IT’IS) with the
 simulations required modification of the Sim4Life solver to implement
 the required electrical anisotropy of tissue conductivities and the
 boundary condition to represent the thin layer approximation used to
-model the perineurium.
+model the perineurium. 
 
 ### 1.1 Monofascicular rat nerve model
 
