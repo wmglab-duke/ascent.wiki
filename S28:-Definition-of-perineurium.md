@@ -20,7 +20,7 @@ The sheet resistance ![f4] is defined as the sheet thickness
 
 ![f2]
 
-Our previously published work quantified the relationship between fascicle diameter and perineurium thickness \[2\] (Table A).
+Our previously published work quantified the relationship between fascicle diameter and perineurium thickness \[2\] (Table A). 
 
 Table A. Previously published relationships between fascicle diameter and
 perineurium thickness.
