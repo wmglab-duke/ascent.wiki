@@ -9,7 +9,7 @@
 The `CreateAxon_Myel.hoc` file is loaded in `Wrapper.hoc` if the user
 chooses either `“MRG_DISCRETE”` or `“MRG_INTERPOLATION”`. The length of
 each section in NEURON varies depending on both the diameter and the
-“FiberGeometry” mode chosen in ***Sim***.
+“FiberGeometry” mode chosen in ***Sim***. 
 
 #### 1.1.1 MRG discrete diameter (as previously published)
 
