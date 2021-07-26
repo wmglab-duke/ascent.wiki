@@ -1,5 +1,5 @@
 1.  Detailed specifications / dimensions of the stimulating cuff
-    electrode.
+    electrode. 
 
 2.  Transverse cross section of the nerve where the cuff is placed,
     stained to visualize the different tissue types (e.g., using
