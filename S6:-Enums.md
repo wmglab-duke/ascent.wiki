@@ -1,6 +1,6 @@
 In the Python portions of the pipeline we use
 [Enums](https://docs.python.org/3/library/enum.html)
-(<https://docs.python.org/3/library/enum.html>) which are “… a set of
+which are “… a set of
 symbolic names (members) bound to unique, constant values. Within an
 enumeration, the members can be compared by identity, and the
 enumeration itself can be iterated over.” Enums improve code readability
