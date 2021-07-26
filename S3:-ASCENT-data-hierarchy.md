@@ -15,7 +15,7 @@ state variables. These configurations are organized hierarchically such
 that ***Sample*** does not depend on ***Model*** or ***Sim***, and
 ***Model*** does not depend on ***Sim***; thus, changes in ***Sim*** do
 not require changes in ***Model*** or ***Sample***, and changes in
-***Model*** do not require changes in ***Sample*** (Figure A).
+***Model*** do not require changes in ***Sample*** (Figure A). 
 
 ![Inline image](uploads/e675a31c0bf2bda687c6d696fa145c0c/Picture15.jpg)
 
