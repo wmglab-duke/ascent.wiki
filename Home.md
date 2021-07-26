@@ -6,6 +6,7 @@ Please check out the associated [publication](https://journals.plos.org/ploscomp
 
 <div align="left">
 Please cite both the paper and the DOI for the release of the repository used for your work. We encourage you to clone the most recent commit of the repository.
+  
 
 **Cite the paper:**  
 **Musselman ED**, **Cariello JE**, Grill WM, Pelot NA. ASCENT (Automated Simulations to Characterize Electrical Nerve Thresholds): A Pipeline for Sample-Specific Computational Modeling of Electrical Stimulation of Peripheral Nerves. PLoS Comput Biol [Internet]. 2021; Available from: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009285
