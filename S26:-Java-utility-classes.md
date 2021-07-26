@@ -10,7 +10,7 @@ readability and enable scalability as models increase in geometric
 complexity. We developed a class named `IdentifierManager` that allows the
 user to assign their own String to identify a COMSOL geometry feature
 tag (e.g., `wp<#>`, `cyl<#>`, `rev<#>`, `dif<#>`) or selection
-(i.e., `csel<#>`).
+(i.e., `csel<#>`). 
 
 We use `IdentifierManagers` to name and keep track of identifier labels
 within a `PartPrimitive`. `IdentifierManagers` assigning tags for products
