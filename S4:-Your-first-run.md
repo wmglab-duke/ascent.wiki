@@ -5,7 +5,7 @@ The user provides binary mask inputs for the nerve and saves ***Sample***
 (i.e., `sim.json`) JSON configurations in directories, relative to the
 project path defined in `config/system/env.json`. The directory names must
 use indices that are consistent with the indices of ***Sample***,
-***Model(s)***, and ***Sim(s)*** defined in ***Run***.
+***Model(s)***, and ***Sim(s)*** defined in ***Run***. 
 
 1.  ***Masks:*** User populates `input/<NAME>/` (e.g., “Rat1-1”, which
     must match “sample” parameter in ***Sample***) with binary masks of
