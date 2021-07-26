@@ -8,7 +8,7 @@ object using Java. If the “NerveMode” in ***Sample*** (“nerve”) is
 in `fascicles/` for the sample being modeled, and, for each fascicle,
 assigns a path for the inner(s) and outer in a `HashMap`. The `HashMap` of
 fascicle directories is then passed to the `createNervePartInstance()`
-method in Part which adds fascicles to the COMSOL “model” object.
+method in Part which adds fascicles to the COMSOL “model” object. 
 
 ###  1.1.1 Part.createNervePartInstance()
 
