@@ -17,7 +17,7 @@
 We store parameters in JSON configuration files because the JSON format
 is accessible, readable, and well-documented for metadata interchange.
 The configuration files inform the pipeline in its operations and
-provide a traceable history of the parameters used to generate data.
+provide a traceable history of the parameters used to generate data. 
 
 For each JSON file, we provide a brief overview, a statement of where
 the file must be placed in the directory structure, and a description of
