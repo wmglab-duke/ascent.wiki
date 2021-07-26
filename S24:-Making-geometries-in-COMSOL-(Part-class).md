@@ -14,7 +14,7 @@ accessed instead with the key “MEDIUM” in the `IdentifierManager`, thereby
 improving readability and accessibility when materials and boundary
 conditions are assigned in the `createEnvironmentPartInstance()` method.
 Furthermore, if the operations of a part primitive are modified, the
-indexing of the `csel<#>` labels are automatically handled.
+indexing of the `csel<#>` labels are automatically handled. 
 
 ###  1.2 Part.createCuffPartPrimitive()
 
