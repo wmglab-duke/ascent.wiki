@@ -14,7 +14,7 @@ memory. Configurable has built-in exceptions that it throws which are
 indexed negatively (-1 and below by convention) because it is
 intrinsically unable to inherit from Exceptionable (errors indexed +1
 and above by convention), which, in turn, (Exceptionable) is configured
-by inheriting the Configurable class.
+by inheriting the Configurable class. 
 
 Configurable is an important class for developers to understand because
 it is the mechanism by which instances of our Python classes inherit
