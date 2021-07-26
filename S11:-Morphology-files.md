@@ -5,7 +5,7 @@ field of view, be the same size, and be the same resolution. To convert
 between pixels of the input masks to dimensioned length (micrometers), a
 mask for the scale bar (`s.tif`) of known length (oriented horizontally)
 must be provided (see “Scale Bar” in Fig 2) and the length of the scale
-bar must be indicated in ***Sample*** ([S7](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S8](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide) Text).
+bar must be indicated in ***Sample*** ([S7](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S8](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide) Text). 
 
 The user is required to set the “MaskInputMode” in ***Sample***
 (`“mask_input”`) to communicate the contents of the segmented histology
