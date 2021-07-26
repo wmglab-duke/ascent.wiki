@@ -15,7 +15,7 @@ The general usage of Query is as follows:
 
 3.  The search results are in the form of a hierarchy of ***Sample***,
     ***Model***, and ***Sim*** indices, which can be accessed using the
-    `summary()` method.
+    `summary()` method. 
 
 Using this “summary” of results, the user is then able to use various
 convenience methods provided by the Query class to build paths to
