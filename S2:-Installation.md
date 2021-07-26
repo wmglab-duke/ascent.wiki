@@ -1,6 +1,6 @@
 # 1.1 Installing commercial software
 
-First, these software packages must be manually installed:
+First, these software packages must be manually installed: 
 * [Python 3.7](https://www.python.org/downloads/) (or later; choose 32/64 bit depending on operating system; if not using Miniconda, check "add Python to PATH")
     - If you already have Python added to your PATH and that installation is version 3.7 or later, there is no need to reinstall 
 Python, and you may use your own preferred Python environment rather than Miniconda. Otherwise, we recommend that you install Miniconda and select the "add to path" option. 
