@@ -12,7 +12,7 @@
 - [1.12 Analysis](https://github.com/wmglab-duke/ascent/wiki/S5:-Template-for-methods-reporting#112-analysis)
 - [1.13 References](https://github.com/wmglab-duke/ascent/wiki/S5:-Template-for-methods-reporting#113-references)
 
-For uses of ASCENT, either stand-alone in its publicly available form, as a starting point upon which further work is developed, or as a component of a system (e.g., connected with other organ models or engineering optimization techniques), we ask that the author(s) cite the ASCENT publication and indicate the release of ASCENT used (e.g., ASCENT v1.0.0). 
+For uses of ASCENT, either stand-alone in its publicly available form, as a starting point upon which further work is developed, or as a component of a system (e.g., connected with other organ models or engineering optimization techniques), we ask that the author(s) cite the ASCENT publication and indicate the release of ASCENT used (e.g., ASCENT v1.0.0).  
 
 The following guidelines are to help users adhere to FAIR principles when using ASCENT and thereby enable model reproducibility and reduce duplication of efforts \[1\]. With published modeling studies using ASCENT, we ask that users provide all code and input files required to reproduce their work.
 
