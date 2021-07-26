@@ -16,5 +16,5 @@ Musselman ED, Cariello JE, Grill WM, Pelot NA. ASCENT (Automated Simulations to 
 </div>
 <br/><br/>
 
-![Inline image](uploads/ascent_media_release_v2.png)
+![Inline image](uploads/ascent_media_release_v2.png) 
 
