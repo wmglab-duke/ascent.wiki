@@ -11,4 +11,4 @@ We store our Enums in `src/utils/enums.py`. While programming in Python,
 Enums are used to make interfacing with our JSON parameter input and
 storage files easier. We recommend that as users expand upon ASCENT’s
 functionality that they continue to use Enums, adding to existing
-classes or creating new classes when appropriate.
+classes or creating new classes when appropriate. 
