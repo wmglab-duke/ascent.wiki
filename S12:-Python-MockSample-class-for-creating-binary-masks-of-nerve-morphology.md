@@ -15,7 +15,7 @@ and the scale bar in `input/<NAME>/` (NAME is analogous to the
 convention ([S7](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S8](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide) Text)), which allow the pipeline to function as if binary
 images of segmented histology were provided. The
 `<mock_sample_index>.json` file and the resulting segmented nerve
-morphology files are automatically saved in `input/<NAME>/`.
+morphology files are automatically saved in `input/<NAME>/`. 
 
 MockSample is Exceptionable, Configurable, and has instance attributes
 of “nerve” and a list “fascicles”. After the MockSample class is
