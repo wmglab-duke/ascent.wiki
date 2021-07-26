@@ -92,4 +92,4 @@ block thresholds ([S22 Text](https://github.com/wmglab-duke/ascent/wiki/S22:-Sim
 
 At the end of the NEURON simulation, the program saves state variables
 as indicated with saveflags, CPU time, and threshold values. Output
-files are saved to the ```data/outputs/``` directory within its ```n_sim``` folder.
+files are saved to the ```data/outputs/``` directory within its ```n_sim``` folder. 
