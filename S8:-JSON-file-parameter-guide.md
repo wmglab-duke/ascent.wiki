@@ -11,7 +11,7 @@
 - [1.11 mesh_dependent_model.json](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#111-mesh_dependent_modeljson)
 - [1.12 References](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide#112-references)
 
-Notes:
+Notes: 
 
 See [S7 Text](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) for a general overview of the contents and usage of each of the following JSON files used in ASCENT.
 
