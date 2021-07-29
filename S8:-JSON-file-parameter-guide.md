@@ -1625,20 +1625,20 @@ length of the fiber). Required.
     pairs to instruct the system in seeding fibers along the length of
     the nerve. Required.
     
-      - `“diameter”`: The value can take multiple forms to define the fiber diameter that the user is simulating in NEURON ([S21](https://github.com/wmglab-duke/ascent/wiki/S21:-Implementation-of-NEURON-fiber-models) and [S32](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc) Text). The value can control simulation of either fixed diameter fibers or fibers chosen from a distribution of diameters (note: simulating a distribution of fiber diameters is only compatible with “MRG_INTERPOLATION” myelinated or unmyelinated fiber types, not “MRG_DISCRETE”). In ***Sim***, only one mode of defining fiber diameters can be used. Required.
-         - Fixed diameter: the value (Double or List[Double], units: micrometer) is the diameter of the fiber models. If using with “MRG_DISCRETE”, the diameters must be members of the set of published diameters.
-	 - Distribution of diameters: the value is a dictionary of key-value pairs to define the distribution of diameters based on the “mode” parameter, which can be either “TRUNCNORM” or “UNIFORM”.
-            - “TRUNCNORM”
-               - “mode”: “TRUNCNORM” (String). Required.
-               - “mu”: The value (Double, units micrometer) is the mean diameter of the truncated normal distribution. Required.
-               - “std”: The value (Double, units micrometer) is the diameter standard deviation of the truncated normal distribution. Required.
-               - “n_std_limit”: The value (Double) is the number of standard deviations from the mean to bound the truncated normal distribution. Required.
-               - “seed”: The value (Integer, unitless) seeds the random number generator before sampling fiber diameters.
-            - “UNIFORM”
-               - “mode”: “UNIFORM” (String). Required.
-               - “upper”: The value (Double, units micrometer) is the upper limit on the distribution of diameters. Required.
-               - “lower”: The value (Double, units micrometer) is the lower limit on the distribution of diameters. Required.
-               - “seed”: The value (Integer) seeds the random number generator before sampling fiber diameters.
+      - `“diameter”`: The value can take multiple forms to define the fiber diameter that the user is simulating in NEURON ([S21](https://github.com/wmglab-duke/ascent/wiki/S21:-Implementation-of-NEURON-fiber-models) and [S32](https://github.com/wmglab-duke/ascent/wiki/S32:-NEURON-Wrapper.hoc) Text). The value can control simulation of either fixed diameter fibers or fibers chosen from a distribution of diameters (note: simulating a distribution of fiber diameters is only compatible with `“MRG_INTERPOLATION”`myelinated or unmyelinated fiber types, not `“MRG_DISCRETE”`). In ***Sim***, only one mode of defining fiber diameters can be used. Required.
+         - Fixed diameter: the value (Double or List[Double], units: micrometer) is the diameter of the fiber models. If using with `“MRG_DISCRETE”`, the diameters must be members of the set of published diameters.
+         - Distribution of diameters: the value is a dictionary of key-value pairs to define the distribution of diameters based on the `“mode”` parameter, which can be either `“TRUNCNORM”` or `“UNIFORM”`.
+             - `“TRUNCNORM”`
+                - `“mode”`: “TRUNCNORM” (String). Required.
+                - `“mu”`: The value (Double, units micrometer) is the mean diameter of the truncated normal distribution. Required.
+                - `“std”`: The value (Double, units micrometer) is the diameter standard deviation of the truncated normal distribution. Required.                 
+                - `“n_std_limit”`: The value (Double) is the number of standard deviations from the mean to bound the truncated normal distribution. Required.
+                - `“seed”`: The value (Integer, unitless) seeds the random number generator before sampling fiber diameters.
+             - `“UNIFORM”`
+                - `“mode”`: `UNIFORM”` (String). Required.
+                - `“upper”`: The value (Double, units micrometer) is the upper limit on the distribution of diameters. Required.
+                - `“lower”`: The value (Double, units micrometer) is the lower limit on the distribution of diameters. Required.
+                - `“seed”`: The value (Integer) seeds the random number generator before sampling fiber diameters.
 
       - `“min”`: the value (Double or List\[Double\], units: micrometer)
         is the distal extent of the seeded fiber along the length of the
