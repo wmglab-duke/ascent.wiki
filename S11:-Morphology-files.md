@@ -69,7 +69,7 @@ naming convention in the `input/` directory.
         forms the boundary between the perineurium and the epineurium or
         extraneural medium.
 
-  - Scale bar: `s.tif` (scale bar oriented horizontally, required).
+  - Scale bar: `s.tif` (scale bar oriented horizontally, required unless scale input mode is set to ratio).
 
   - Nerve: `n.tif` (optional for monofascicular nerves).
 
