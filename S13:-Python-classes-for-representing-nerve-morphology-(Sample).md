@@ -229,10 +229,10 @@ details). Sample’s `populate()` method packages instances of Nerve and
 Fascicle(s) into an instance of Slide.
 
 Sample’s `scale()` method is used to convert Trace points from pixel
-coordinates to coordinates with units of distance based on the length of
+coordinates to coordinates with units of distance based either on the length of
 the horizontal scale bar as defined in ***Sample*** (micrometers) and
-the width of the scale bar (pixels) in the input binary image (`s.tif`) ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
-The scale bar needs to be a perfectly horizontal line. Sample’s scale()
+the width of the scale bar (pixels) in the input binary image (`s.tif`), or on the explicitly specified scale ratio defined in ***Sample*** ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)).
+If using a scale bar for scale input, it must be a perfectly horizontal line. Sample’s scale()
 method is also used within `populate()` to correct for shrinkage that may
 have occurred during the histological tissue processing. The percentage
 increase for shrinkage correction in the slide's 2D geometry is stored
