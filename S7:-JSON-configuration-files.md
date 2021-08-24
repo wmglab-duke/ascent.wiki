@@ -68,8 +68,8 @@ fascicle separation (`“boundary_separation”`), presence of epineurium
 deformation method (“deform”), reshaped nerve profile
 (`“reshape_nerve”`), and parameters for specifying CAD geometry input
 file formats for nerve morphology (“write”). ***Sample*** also contains
-information about the binary image of the scale bar (i.e.,
-`“scale_bar_length”` or, if no scale bar image, `“scale_ratio”`).
+information about the mask scaling (i.e.
+`“scale_bar_length”` if supplying a binary image of a scale bar or, if no scale bar image, `“scale_ratio”`).
 
 The value of the `“ci_perineurium_thickness”` in ***Sample*** refers to a
 JSON Object in `config/system/ci_peri_thickness.json` that contains
