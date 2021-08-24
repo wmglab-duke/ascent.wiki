@@ -2,10 +2,9 @@ Each mask must be binary (i.e., white pixels (‘1’) for the segmented
 tissue and black pixels (‘0’) elsewhere) and must use Tagged Image File
 Format (i.e., `.tif`, or `.tiff`). All masks must be defined within the same
 field of view, be the same size, and be the same resolution. To convert
-between pixels of the input masks to dimensioned length (micrometers), a
-mask for the scale bar (`s.tif`) of known length (oriented horizontally)
-must be provided (see “Scale Bar” in Fig 2) and the length of the scale
-bar must be indicated in ***Sample*** ([S7](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S8](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide) Text). 
+between pixels of the input masks to dimensioned length (micrometers), the user must specify
+a “ScaleInputMode” in ***Sample*** ([S7](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S8](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide) Text). If using the mask input mode, a mask for the scale bar (`s.tif`) of known length (oriented horizontally) must be provided (see “Scale Bar” in Fig 2) and the length of the scale
+bar must be indicated in ***Sample*** ([S7](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S8](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide) Text). If using the ratio input mode, the user explicitly specifies the micrometers/pixel of the input masks in ***Sample*** ([S7](https://github.com/wmglab-duke/ascent/wiki/S7:-JSON-configuration-files) and [S8](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide) Text), and no scale bar image is required.
 
 The user is required to set the “MaskInputMode” in ***Sample***
 (`“mask_input”`) to communicate the contents of the segmented histology
