@@ -35,7 +35,8 @@ use indices that are consistent with the indices of ***Sample***,
     `“scale_bar_length”` parameter for `s.tif` (i.e., length in microns
     of your scale bar, which is oriented horizontally), and
     `“mask\_input”` in ***Sample*** accordingly ([S8 Text](https://github.com/wmglab-duke/ascent/wiki/S8:-JSON-file-parameter-guide)). You have now created
-    the directory for your first sample: `sample #<sample_index>`.
+    the directory for your first sample: `sample #<sample_index>`. Note: in lieu of a scale bar image, the user may optionally specify the microns/pixel ratio for the sample mask(s).
+
 
 3.  ***For each Model:*** User copies `model.json` from `config/templates/`
     to `samples/<sample_index>/models/<model_index>/` as `model.json`
