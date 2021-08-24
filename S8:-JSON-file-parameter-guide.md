@@ -211,6 +211,7 @@ defined.
   ],  
   "scale": {  
     "scale_bar_length": Double,  
+    "scale_ratio": Double,
     "shrinkage": Double  
   },  
   "boundary_separation": {  
@@ -222,7 +223,8 @@ defined.
     "nerve": String,  
     "deform": String,  
     "ci_perineurium_thickness": String,  
-    "reshape_nerve": String  
+    "reshape_nerve": String,
+    "scale_input": String
   },
   "morph_count": Integer,
   "deform_ratio": Double,  
@@ -280,7 +282,12 @@ project. Required.
   - `“scale_bar_length”`: The value (Double, units: micrometer) is the
     length of the scale bar in the binary image of the scale bar
     provided (`s.tif`, note that the scale bar must be oriented
-    horizontally). Required.
+    horizontally). Required if scale_input = "MASK".
+
+  - `“scale_ratio”`: The value (Double, units: micrometers/pixel) is 
+    the ratio of micrometers per pixel for the input mask(s).
+    Required if scale_input = "RATIO".
+
 
 <!-- end list -->
 
@@ -387,8 +394,6 @@ project. Required.
           - `“RAT_VN_INHOUSE_200601”`
           - `“HUMAN_VN_INHOUSE_200601”`
 
-<!-- end list -->
-
   - `“reshape_nerve”`: The value (String) is the `“ReshapeNerveMode”`
     that tells the program which final nerve profile
     (post-deformation) to use when “deform” is set to `“PHYSICS”`.
@@ -398,7 +403,18 @@ project. Required.
         
           - `“CIRCLE”`: The program creates a circular nerve boundary
             with a preserved cross-sectional area (i.e., for multifascicular nerves/nerves that have epineurium).
-          - `"NONE"`: The program does not deform the nerve boundary (i.e., for monofascicular nerves/nerves that do not have epineurium). 
+          - `“NONE”`: The program does not deform the nerve boundary (i.e., for monofascicular nerves/nerves that do not have epineurium). 
+
+  - `“scale_input”`: The value (String) is the `“ScaleInputMode”`
+    that tells the program which type of scale input to look for.
+    
+      - As listed in Enums ([S6 Text](https://github.com/wmglab-duke/ascent/wiki/S6:-Enums)), known `“ScaleInputModes”` include:
+        
+          - `“MASK”`: The program will determine image scale from the user's scale bar mask image and the `scale_bar_length` parameter.
+          - `“RATIO”`: The program will use the scale directly specified in `scale_ratio`. If using this option, a scale bar image need not be 
+           provided.
+
+<!-- end list -->
 
 `“morph_count”`: The value (Integer) can be used to set the number of
 intermediately deformed nerve traces between the `boundary_start` and
@@ -437,6 +453,7 @@ manually set these values. Automatically populated.
   ],  
   "scale": {  
     "scale_bar_length": 500,  
+    "scale_ratio": 12.5,
     "shrinkage": 0.2  
   },  
   "modes": {  
@@ -444,7 +461,8 @@ manually set these values. Automatically populated.
     "nerve": "NOT_PRESENT",  
     "deform": "NONE",  
     "ci_perineurium_thickness": "MEASURED",  
-    "reshape_nerve": "NONE"
+    "reshape_nerve": "NONE",
+    "scale_input": "MASK"
   },  
   "Morphology": {  
     "Nerve": null,  
