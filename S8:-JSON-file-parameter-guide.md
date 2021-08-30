@@ -2442,8 +2442,7 @@ pipeline will save NEURON simulation directories to submit.
 [
   {
     "code": Integer,
-    "text": String,
-    "source": String
+    "text": String
   },
   ...
 ]
@@ -2460,16 +2459,12 @@ to indexing), but any number will work as long as its value is unique.
 `“text”`: The value (String) is a message to the user explaining why the
 pipeline failed.
 
-`“source”`: The value (String) is a message to the user telling them where
-the error occurred.
-
 5.  Example:
 ```
 [
   {
     "code": 0,
-    "text": "Invalid code (out of bounds, starting at index 1).",
-    "source": "src.utils.Exceptionable"
+    "text": "Invalid code (out of bounds, starting at index 1)."
   },
   ...
 ]
