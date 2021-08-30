@@ -69,8 +69,8 @@ from Configurable. Exceptionable, like Configurable, is initialized with
 Exceptionable are specifically a list of exceptions stored in
 `config/system/exceptions.json`. The contents of the exceptions
 configuration file is a list of numbered errors with an associated text
-description and error location that are printed to the console in the
-event of a raised exception.
+description. These contents, along with the path of the script which called 
+exceptionable, are listed in the event of a raised exception.
 
 ###  1.3 Saveable
 
