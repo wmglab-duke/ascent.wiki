@@ -1,7 +1,5 @@
-<br/>
+## Our documentation has moved to Read the Docs 
 
-<div align="center">
-Our documentation has moved! Access the new documentation at the link below:
-<br/><br/>
+Click to access the new documentation:
 
-[https://wmglab-duke-ascent.readthedocs.io/en/latest/](https://wmglab-duke-ascent.readthedocs.io/en/latest/)
+[![RTD Badge](https://img.shields.io/static/v1?style=for-the-badge&message=ReadTheDocs&color=5885AF&logo=read-the-docs&logoColor=FFFFFF&label=)](https://wmglab-duke-ascent.readthedocs.io/en/latest/)
