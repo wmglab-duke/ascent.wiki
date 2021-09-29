@@ -1,4 +1,4 @@
-## Our documentation has moved to Read the Docs 
+## Our documentation moved to Read the Docs 
 
 Click to access the new documentation:
 
